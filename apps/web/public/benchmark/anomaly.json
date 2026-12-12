@@ -1,0 +1,336 @@
+{
+  "version": "screen-1",
+  "methods": [
+    {
+      "id": "mad",
+      "label": "Annual MAD",
+      "definition": "Investigator monthly trigger. Compare annual log growth with its earlier median and scaled MAD."
+    },
+    {
+      "id": "growth",
+      "label": "Compound growth",
+      "definition": "FAO-inspired adaptation. Blend same-month standardized 3- and 12-month compound growth (40/60)."
+    },
+    {
+      "id": "seasonal",
+      "label": "Seasonal residual",
+      "definition": "WFP-inspired adaptation. Compare price with a linear trend plus month effects in residual SDs."
+    }
+  ],
+  "scope": "Monthly nominal screens. Neither official FAO/WFP indicators nor estimates of humanitarian risk.",
+  "intervention": "Multiply months 121 to 123 by 1.30. Control flags concern absence of this specific change.",
+  "denominators": "Use common for onset detection and control flags, balanced for delays, trials for withheld.",
+  "threshold": 3.0,
+  "seed": 231017,
+  "trials": 500,
+  "synthetic": [
+    {
+      "regime": "Stable",
+      "method": "mad",
+      "common": 500,
+      "withheld": 0,
+      "detected": 494,
+      "false_alarms": 0,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        494,
+        6,
+        0
+      ]
+    },
+    {
+      "regime": "Stable",
+      "method": "growth",
+      "common": 500,
+      "withheld": 0,
+      "detected": 489,
+      "false_alarms": 0,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        489,
+        11,
+        0
+      ]
+    },
+    {
+      "regime": "Stable",
+      "method": "seasonal",
+      "common": 500,
+      "withheld": 0,
+      "detected": 500,
+      "false_alarms": 3,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        500,
+        0,
+        0
+      ]
+    },
+    {
+      "regime": "Seasonal",
+      "method": "mad",
+      "common": 500,
+      "withheld": 0,
+      "detected": 489,
+      "false_alarms": 3,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        489,
+        10,
+        1
+      ]
+    },
+    {
+      "regime": "Seasonal",
+      "method": "growth",
+      "common": 500,
+      "withheld": 0,
+      "detected": 485,
+      "false_alarms": 5,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        485,
+        15,
+        0
+      ]
+    },
+    {
+      "regime": "Seasonal",
+      "method": "seasonal",
+      "common": 500,
+      "withheld": 0,
+      "detected": 500,
+      "false_alarms": 1,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        500,
+        0,
+        0
+      ]
+    },
+    {
+      "regime": "Volatile",
+      "method": "mad",
+      "common": 500,
+      "withheld": 0,
+      "detected": 17,
+      "false_alarms": 1,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        17,
+        19,
+        17
+      ]
+    },
+    {
+      "regime": "Volatile",
+      "method": "growth",
+      "common": 500,
+      "withheld": 0,
+      "detected": 32,
+      "false_alarms": 4,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        32,
+        36,
+        35
+      ]
+    },
+    {
+      "regime": "Volatile",
+      "method": "seasonal",
+      "common": 500,
+      "withheld": 0,
+      "detected": 90,
+      "false_alarms": 4,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        90,
+        72,
+        67
+      ]
+    },
+    {
+      "regime": "Inflation",
+      "method": "mad",
+      "common": 500,
+      "withheld": 0,
+      "detected": 490,
+      "false_alarms": 1,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        490,
+        10,
+        0
+      ]
+    },
+    {
+      "regime": "Inflation",
+      "method": "growth",
+      "common": 500,
+      "withheld": 0,
+      "detected": 490,
+      "false_alarms": 4,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        490,
+        10,
+        0
+      ]
+    },
+    {
+      "regime": "Inflation",
+      "method": "seasonal",
+      "common": 500,
+      "withheld": 0,
+      "detected": 500,
+      "false_alarms": 132,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        500,
+        0,
+        0
+      ]
+    },
+    {
+      "regime": "Sparse",
+      "method": "mad",
+      "common": 160,
+      "withheld": 209,
+      "detected": 157,
+      "false_alarms": 0,
+      "balanced": 27,
+      "first_detection_by_lag": [
+        27,
+        0,
+        0
+      ]
+    },
+    {
+      "regime": "Sparse",
+      "method": "growth",
+      "common": 160,
+      "withheld": 319,
+      "detected": 155,
+      "false_alarms": 3,
+      "balanced": 27,
+      "first_detection_by_lag": [
+        27,
+        0,
+        0
+      ]
+    },
+    {
+      "regime": "Sparse",
+      "method": "seasonal",
+      "common": 160,
+      "withheld": 176,
+      "detected": 160,
+      "false_alarms": 0,
+      "balanced": 27,
+      "first_detection_by_lag": [
+        27,
+        0,
+        0
+      ]
+    },
+    {
+      "regime": "Prior break",
+      "method": "mad",
+      "common": 500,
+      "withheld": 0,
+      "detected": 500,
+      "false_alarms": 500,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        500,
+        0,
+        0
+      ]
+    },
+    {
+      "regime": "Prior break",
+      "method": "growth",
+      "common": 500,
+      "withheld": 0,
+      "detected": 500,
+      "false_alarms": 392,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        500,
+        0,
+        0
+      ]
+    },
+    {
+      "regime": "Prior break",
+      "method": "seasonal",
+      "common": 500,
+      "withheld": 0,
+      "detected": 500,
+      "false_alarms": 454,
+      "balanced": 500,
+      "first_detection_by_lag": [
+        500,
+        0,
+        0
+      ]
+    }
+  ],
+  "historical": {
+    "source": "WFP Global Food Prices Database via HDX HAPI, CC BY-IGO. Adapted without endorsement.",
+    "source_id": "hdx:67cde873-1e30-4f24-a4f2-77e753e99f29",
+    "warning": "Descriptive agreement only. Maradi was selected in earlier work using an alert.",
+    "label": "Maradi Commune, Niger · imported rice, retail (XOF/kg)",
+    "series_id": "ps_f0d5ea3ff6ef122d",
+    "snapshot": "20261118T020240_33e3d9",
+    "sha256": "97194793ca4b1f032b1980ffa473c9345600b51b0325cd37c459d2aa36364e46",
+    "start": "2022-06",
+    "end": "2025-06",
+    "months": 37,
+    "common": 37,
+    "unanimous": 29,
+    "all_flag": 2,
+    "methods": [
+      {
+        "method": "mad",
+        "flags": 7,
+        "withheld": 0
+      },
+      {
+        "method": "growth",
+        "flags": 3,
+        "withheld": 0
+      },
+      {
+        "method": "seasonal",
+        "flags": 7,
+        "withheld": 0
+      }
+    ],
+    "niger_panel": {
+      "series": 68,
+      "months": 2516,
+      "common": 653,
+      "unanimous": 529,
+      "all_flag": 60,
+      "methods": [
+        {
+          "method": "mad",
+          "flags": 150,
+          "withheld": 1727
+        },
+        {
+          "method": "growth",
+          "flags": 101,
+          "withheld": 1284
+        },
+        {
+          "method": "seasonal",
+          "flags": 107,
+          "withheld": 656
+        }
+      ]
+    }
+  }
+}

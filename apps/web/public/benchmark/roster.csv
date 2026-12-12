@@ -1,0 +1,1878 @@
+series_id,country,commodity,currency,market_code,market_name,lat,lon,months,cpi_changes,reason
+ps_00028745e1c48f5f,TCD,Rice (imported),XAF,1962,Am Timan,11.04,20.28,42,67,short_or_gappy
+ps_002356a5dbfab6bd,BEN,Rice (imported),XOF,2781,Zinvié,6.61,2.36,38,67,short_or_gappy
+ps_00268f6d95c3b561,MDG,Rice (imported),MGA,6564,Belafike Haut,-24.3,44.67,0,67,short_or_gappy
+ps_0026b2bdff38e279,BEN,Rice (imported),XOF,2765,Covè,7.22,2.34,37,67,short_or_gappy
+ps_0037fe97227da995,MRT,Rice (imported),MRU,1620,Mbagne,16.15,-13.78,26,67,short_or_gappy
+ps_0065f68b4dbd4a69,COD,Rice (imported),CDF,152,Goma,-1.68,29.22,0,0,short_or_gappy
+ps_006bd3d16ac00318,MLI,Rice (imported),XOF,882,Koulikoro Gare,12.89,-7.54,71,67,eligible
+ps_009a1ac24f6f72cd,MDG,Rice (imported),MGA,733,Ampanihy,-24.7,44.75,0,67,short_or_gappy
+ps_009b52048b9d044e,MLI,Rice (imported),XOF,249,Kayes Centre,14.44,-11.43,61,67,eligible
+ps_00ba8d9c7052e463,COD,Rice (imported),CDF,2415,Kahemba,-7.29,18.96,5,0,short_or_gappy
+ps_00f50db857811cdd,COD,Maize,CDF,2793,Mambasa,1.22,29.45,0,0,short_or_gappy
+ps_011fe30231371d62,RWA,Maize,RWF,2375,Ntungaruze,-1.6,30.27,0,67,short_or_gappy
+ps_01983de7647c048d,YEM,Rice (imported),YER,1938,Al Bayda City,13.98,45.58,71,0,insufficient_cpi
+ps_02027b4471d750eb,RWA,Maize,RWF,2355,Gihembe (Camp),-1.6,30.08,0,67,short_or_gappy
+ps_022e4c6d87dc4dd8,COD,Rice (imported),CDF,2795,Komanda,1.22,29.45,0,0,short_or_gappy
+ps_026332be91906509,MLI,Rice (imported),XOF,2011,Anderamboukane,15.42,3.02,56,67,eligible
+ps_02dd74b972065bd0,MDG,Maize,MGA,4640,Fotadrevo,-24.05,45.02,0,67,short_or_gappy
+ps_02e8f1b4139159c5,MLI,Rice (imported),XOF,2515,Abeibara,18.44,1.42,36,67,short_or_gappy
+ps_0349ceb568019e3a,COD,Rice (imported),CDF,145,Lubumbashi,-11.67,27.47,23,0,short_or_gappy
+ps_0430bdd5d9144e28,COD,Rice (imported),CDF,2313,Nyanzale,-1.02,29.11,22,0,short_or_gappy
+ps_045ce4358eccda1e,COD,Rice (imported),CDF,3037,Birere,-1.68,29.24,0,0,short_or_gappy
+ps_045efdb367507a41,ZWE,Maize,USD,2158,Neshuro,-20.95,30.65,10,67,short_or_gappy
+ps_04666d8b745e86a7,MLI,Maize,XOF,901,Ségou Centre,13.45,-6.27,71,67,eligible
+ps_0477dcee046b48e5,MLI,Rice (imported),XOF,907,Sokolo,14.73,-6.12,9,67,short_or_gappy
+ps_04ec34d7f6c87724,MWI,Maize,MWK,804,Nchalo,-16.27,34.87,0,67,short_or_gappy
+ps_052469095eee726e,MLI,Rice (imported),XOF,2023,Tessalit,20.2,1.02,57,67,eligible
+ps_053a94bba3822965,SOM,Rice (imported),SOS,1420,Qardho,9.5,49.09,25,67,short_or_gappy
+ps_05695e1d343f0e96,TCD,Maize,XAF,234,Ndjamena,12.11,15.04,35,67,short_or_gappy
+ps_0572a8bd281cabe8,COD,Rice (imported),CDF,3034,Boyabu,3.72,18.77,0,0,short_or_gappy
+ps_05bdfeee283ba9db,NER,Rice (imported),XOF,581,Guidan Roumdji,13.66,6.7,69,67,eligible
+ps_05c487c64c3789bf,MWI,Maize,MWK,833,Tsangano turnoff,-14.82,34.63,5,67,short_or_gappy
+ps_05c683fcc1119bf7,GMB,Maize,GMD,919,Ndugu Kebbeh,13.54,-16.32,32,67,short_or_gappy
+ps_061ccf8188b70ff3,ZWE,Maize,USD,1905,Rutenga,-21.23,30.73,13,67,short_or_gappy
+ps_0630fa55398ab319,SEN,Rice (imported),XOF,416,Gouille Mbeuth,15.67,-16.03,60,67,eligible
+ps_066e923e27f61f44,ZWE,Maize,USD,2166,Nyamukoho,-17.07,32.32,1,67,short_or_gappy
+ps_0685e84caefd4fbf,COD,Maize,CDF,3034,Boyabu,3.72,18.77,0,0,short_or_gappy
+ps_0686a6b2303935ec,COD,Maize,CDF,2267,Kamalenga,-6.46,20.79,0,0,short_or_gappy
+ps_06f0a5ff258a560e,MWI,Rice (imported),SOS,2128,Marka,-17.12,35.23,30,67,currency_review
+ps_07449a98c13543ca,GNB,Rice (imported),XOF,4592,Cosse,11.95,-14.64,28,67,short_or_gappy
+ps_07d54df55ee24d0d,MRT,Maize,MRU,696,Aoujeft,19.96,-13.06,0,67,short_or_gappy
+ps_07f866698d025fcd,GNB,Rice (imported),XOF,4593,Pirada,12.67,-14.15,27,67,short_or_gappy
+ps_0810570825f2c354,COD,Maize,CDF,2795,Komanda,1.22,29.45,0,0,short_or_gappy
+ps_0834a320ef2a6e1b,MWI,Maize,MWK,772,Chintheche,-11.83,34.17,0,67,short_or_gappy
+ps_084e86b566aa424a,NER,Rice (imported),XOF,556,Bonkaney,13.52,2.12,71,67,eligible
+ps_086ea47cb32b7c53,COD,Rice (imported),CDF,151,Bunia,1.57,30.25,24,0,short_or_gappy
+ps_087350105fbf3a3a,MDG,Maize,MGA,7199,Beroy Atsimo,-24.0,44.67,0,67,short_or_gappy
+ps_091ecf11dcccbf07,GMB,Maize,GMD,913,Sibanor,13.21,-16.2,32,67,short_or_gappy
+ps_09268841b4e476e8,JOR,Rice (imported),JOD,2085,Ajloun,32.32,35.72,71,67,eligible
+ps_0941a2dcaca40c8d,MWI,Maize,MWK,826,Lizulu,-14.52,34.47,1,67,short_or_gappy
+ps_09541423c2c82fd0,MWI,Maize,MWK,787,Mangochi Boma,-14.48,35.26,0,67,short_or_gappy
+ps_09816f0aa602e744,RWA,Maize,RWF,2374,Mugera,-1.6,30.28,0,67,short_or_gappy
+ps_09b4a8d8ba94d95d,MWI,Maize,MWK,818,Rumphi Boma,-11.02,33.87,0,67,short_or_gappy
+ps_0a1cc7388a68bf26,CIV,Rice (imported),XOF,834,Adjame,5.36,-4.02,45,67,short_or_gappy
+ps_0a362c2a3a043455,MDG,Rice (imported),MGA,7202,Esira,-24.33,46.7,0,67,short_or_gappy
+ps_0a3719c0fad40eb8,JOR,Rice (imported),JOD,2087,Amman,31.91,35.97,71,67,eligible
+ps_0a405326a9dc23df,NER,Rice (imported),XOF,620,Tillaberi,14.21,1.45,35,67,short_or_gappy
+ps_0a69192d6ead9f2f,MLI,Rice (imported),XOF,3643,Bafoulabé,13.8,-10.83,3,67,short_or_gappy
+ps_0a715344c6ccf14c,GNB,Rice (imported),XOF,3106,Bolama,11.58,-15.48,30,67,short_or_gappy
+ps_0ad7203091697861,MWI,Maize,MWK,806,Ngabu,-16.47,34.87,0,67,short_or_gappy
+ps_0b75f69fd6c0b7b9,COD,Maize,CDF,3216,Luebo,-5.35,21.42,0,0,short_or_gappy
+ps_0ba5271bc00bfa5d,ZWE,Maize,ZWL,5422,Munyuki,-17.89,30.99,0,67,short_or_gappy
+ps_0babfc4c9a763eab,GHA,Maize,GHS,2802,Hohoe,7.15,0.47,0,67,short_or_gappy
+ps_0bc3d79a0b1b7d4b,MLI,Maize,XOF,2016,Forgho,16.51,-0.07,49,67,eligible
+ps_0bf8a92361fcb696,MWI,Maize,MWK,2127,Mangamba,-14.79,35.44,0,67,short_or_gappy
+ps_0c0698d293b4e108,SEN,Rice (imported),XOF,439,Sare Yoba,12.77,-15.11,47,67,short_or_gappy
+ps_0c46761b0f55102c,MWI,Maize,MWK,821,Sharpevaley,-14.62,34.73,11,67,short_or_gappy
+ps_0c6d9dce950457f2,TLS,Maize,USD,4157,Lautem,-8.37,126.9,28,67,short_or_gappy
+ps_0d34ab88a6a36e21,MLI,Maize,XOF,905,Sirakorola,13.29,-7.57,14,67,short_or_gappy
+ps_0d40279e42ac6618,TCD,Rice (imported),XAF,4517,Amdjarass,16.17,22.83,12,67,short_or_gappy
+ps_0d695714db576fc8,SOM,Rice (imported),SLS,2096,Owdweyne,9.41,45.06,5,67,currency_review
+ps_0d9c2088ec982130,BEN,Rice (imported),XOF,2779,Tchaourou,8.89,2.6,35,67,short_or_gappy
+ps_0dc703c562d80b06,MOZ,Rice (imported),MZN,335,Nacala,-14.55,40.62,3,67,short_or_gappy
+ps_0de4b38da704b7c3,COD,Maize,CDF,2275,Mwetshi,-4.73,22.64,19,0,short_or_gappy
+ps_0df67288d04e1760,MOZ,Rice (imported),MZN,340,Xai Xai,-25.05,33.64,45,67,short_or_gappy
+ps_0e2f1965410ec1ec,SEN,Rice (imported),XOF,441,Tambacounda,13.75,-13.76,71,67,eligible
+ps_0e45ede4ac536112,DJI,Rice (imported),DJF,1829,Ali Addeh,11.13,42.89,1,67,short_or_gappy
+ps_0e83e22c363f3768,NER,Rice (imported),XOF,596,Koundoumaoua,13.66,8.36,69,67,eligible
+ps_0e9e16055e0310bc,COD,Maize,CDF,150,Nyawera,-2.51,28.86,0,0,short_or_gappy
+ps_0eb4bd897bf02372,SOM,Rice (imported),SOS,2097,Jariiban,7.21,48.85,7,67,short_or_gappy
+ps_0ef364360fbf89e9,NER,Maize,XOF,556,Bonkaney,13.52,2.12,71,67,eligible
+ps_0f02eb77bdbfc2d8,MLI,Rice (imported),XOF,878,Fatiné,13.57,-5.39,19,67,short_or_gappy
+ps_0f0c8183917e3ee7,RWA,Maize,RWF,2356,Gicumbi,-1.58,30.07,53,67,eligible
+ps_0f279290d46f044a,MOZ,Rice (imported),MZN,330,Massinga,-23.1,35.34,65,67,eligible
+ps_0f4582cec943b07c,RWA,Maize,RWF,2376,Kiziba (Camp),-2.13,29.36,0,67,short_or_gappy
+ps_0f483d5a182e6fea,MDG,Maize,MGA,733,Ampanihy,-24.7,44.75,0,67,short_or_gappy
+ps_0f53bc3deb31f296,MWI,Maize,MWK,2111,Area 23,-14.03,33.49,0,67,short_or_gappy
+ps_0f53ffcc9f581a7d,MDG,Rice (imported),MGA,6857,Ikongo,-21.88,47.44,0,67,short_or_gappy
+ps_0f7e0369933eb9aa,MLI,Rice (imported),XOF,875,Fadjiguila,12.65,-8.0,71,67,eligible
+ps_0fb87cffaf22666c,MLI,Maize,XOF,3632,N'tillit,15.52,-0.48,2,67,short_or_gappy
+ps_0fcd8bc96e0e8701,COD,Maize,CDF,2420,Mutena,-6.46,20.79,13,0,short_or_gappy
+ps_0ff37fd0aaebac4f,MLI,Maize,XOF,2034,Bourem Inaly,16.69,-2.85,8,67,short_or_gappy
+ps_104861568da41551,GIN,Rice (imported),GNF,1639,Boke,10.93,-14.3,70,67,eligible
+ps_10556c6235e6dedb,GMB,Maize,GMD,912,Serrekunda,13.44,-16.68,68,67,eligible
+ps_1086706abf62ca88,MDG,Rice (imported),MGA,6569,Lazarivo,-23.9,44.96,0,67,short_or_gappy
+ps_10ba5c54ec545272,ZWE,Maize,USD,2180,Nemane,-19.8,27.53,4,67,short_or_gappy
+ps_10bb678487570677,GHA,Maize,GHS,211,Sekondi/Takoradi,4.93,-1.7,0,67,short_or_gappy
+ps_10f008a61d402113,COD,Rice (imported),CDF,2315,Banga Lubaka,-5.46,20.47,3,0,short_or_gappy
+ps_10ff065b216564ba,CIV,Maize,XOF,2807,Ferkessedougou,9.59,-5.2,0,67,short_or_gappy
+ps_1120b5c247c5cc1e,MLI,Maize,XOF,2015,Djebok,16.34,0.28,6,67,short_or_gappy
+ps_112ac9cff49f60bb,CIV,Maize,XOF,834,Adjame,5.36,-4.02,0,67,short_or_gappy
+ps_114189e80138c21b,GHA,Maize,GHS,214,Mankessim,5.27,-1.02,0,67,short_or_gappy
+ps_11458ab0b40939de,ZWE,Maize,USD,726,Checheche,-20.19,32.62,5,67,short_or_gappy
+ps_11628296da64ea8b,MDG,Rice (imported),MGA,6849,Bevitiky,-24.61,45.38,0,67,short_or_gappy
+ps_116b42d94ee500c4,RWA,Rice (imported),RWF,2378,Mubuga,-2.14,29.31,0,67,short_or_gappy
+ps_11c74fbdb8498419,GNB,Maize,XOF,227,Bissau-Bandim,11.85,-15.6,63,67,eligible
+ps_1206826cd46566e1,MDG,Rice (imported),MGA,6575,Tameantsoa,-23.54,44.3,0,67,short_or_gappy
+ps_1263cd0926396f84,MLI,Rice (imported),XOF,3633,Agazrahane,15.91,2.4,5,67,short_or_gappy
+ps_127b77e7bbb95661,BEN,Rice (imported),XOF,124,Dantokpa,6.37,2.43,64,67,eligible
+ps_128a9b1801bcbda2,KEN,Maize,KES,3250,HongKong (Kakuma),3.75,34.84,0,67,short_or_gappy
+ps_128e9d9c8a541d0a,MDG,Maize,MGA,6579,Sakamasay,-23.97,44.61,0,67,short_or_gappy
+ps_12a82a5648e9d241,MDG,Rice (imported),MGA,4644,Antanimora Atsimo,-24.82,45.65,0,67,short_or_gappy
+ps_133559bbafbd2557,COD,Rice (imported),CDF,2265,Dibumba,-6.41,20.79,10,0,short_or_gappy
+ps_13421e1b7f717d1f,MWI,Maize,MWK,794,Mpamba,-11.55,34.19,11,67,short_or_gappy
+ps_13493f1b0c66d694,RWA,Rice (imported),RWF,2360,Nyamugari,-2.28,30.77,5,67,short_or_gappy
+ps_139537092c73a0b4,MLI,Rice (imported),XOF,250,Kidal,18.44,1.41,60,67,eligible
+ps_1395e931c1e60f13,COD,Rice (imported),CDF,2271,Aba,3.87,30.23,0,0,short_or_gappy
+ps_13c03f57ad162d07,GHA,Rice (imported),GHS,214,Mankessim,5.27,-1.02,0,67,short_or_gappy
+ps_13d8c404040c2c01,MWI,Maize,MWK,803,Nanjiri,-14.07,33.84,7,67,short_or_gappy
+ps_14032ec5cbb3294a,COD,Rice (imported),CDF,143,Kalemie,-5.92,29.19,28,0,short_or_gappy
+ps_1424cecc78644255,MRT,Rice (imported),MRU,1623,Ndiago,16.17,-16.5,0,67,short_or_gappy
+ps_1458960d2cae7c1e,MLI,Rice (imported),XOF,866,Dibida,12.65,-8.0,71,67,eligible
+ps_14815f49caf12061,CAF,Maize,XAF,2217,Boganangone,4.89,17.15,2,67,short_or_gappy
+ps_14af888a767791f8,MRT,Rice (imported),MRU,693,Nouakchott,18.12,-16.02,44,67,short_or_gappy
+ps_151b095be1af4b3d,TCD,Rice (imported),XAF,2710,Bodo,8.29,17.14,1,67,short_or_gappy
+ps_157ead4a78f9f99b,BFA,Rice (imported),XOF,130,Bousse,12.66,-1.89,32,67,short_or_gappy
+ps_15818f0191cff0fb,NER,Maize,XOF,553,Bankilare,14.58,0.73,36,67,short_or_gappy
+ps_15b1b3f6db6f6689,ZWE,Maize,ZWL,5586,Rutenga (Mwenenzi),-21.24,30.73,0,67,short_or_gappy
+ps_16560b8813c52bd2,MWI,Maize,MWK,817,Phalombe Boma,-15.81,35.65,0,67,short_or_gappy
+ps_16878743cfaea5ae,MLI,Maize,XOF,862,Bla,12.95,-5.76,71,67,eligible
+ps_16a8de111c2fd312,MLI,Maize,XOF,868,Dioïla,12.48,-6.79,71,67,eligible
+ps_16a903dfc0206727,ZWE,Maize,USD,708,Mbare,-17.86,31.04,7,67,short_or_gappy
+ps_16d58090a3da8197,MWI,Maize,MWK,2131,Nayuchi,-14.98,35.87,0,67,short_or_gappy
+ps_16d7dc734deeb224,MWI,Maize,MWK,789,Mchinji Boma,-13.8,32.9,0,67,short_or_gappy
+ps_16dd7cbb0be64cc9,YEM,Rice (imported),YER,1943,Dhamar City,14.54,44.39,71,0,insufficient_cpi
+ps_16ea8981af5994f7,CAF,Maize,XAF,2070,Bossemptélé,5.67,16.65,38,67,short_or_gappy
+ps_1705b1c4edd25cf6,MWI,Maize,MWK,778,Jali,-15.5,35.47,0,67,short_or_gappy
+ps_172258c18bbca453,NER,Maize,XOF,608,Ourno,14.3,6.45,23,67,short_or_gappy
+ps_1724fab983eaf490,MDG,Maize,MGA,4618,Ankililoaka,-22.77,43.62,0,67,short_or_gappy
+ps_1733649ee4ca1f6f,MDG,Maize,MGA,4619,Manakara,-22.15,48.0,0,67,short_or_gappy
+ps_1779a940480f52f1,MWI,Maize,MWK,823,Thondwe,-15.49,35.24,0,67,short_or_gappy
+ps_178d389f0f919646,MLI,Rice (imported),XOF,897,Niono,14.25,-5.99,4,67,short_or_gappy
+ps_17acd66108d4acc4,MLI,Maize,XOF,906,Sogoniko,12.61,-7.96,56,67,eligible
+ps_17cfdb1b92da4222,MWI,Maize,MWK,795,Mponela,-13.52,33.72,0,67,short_or_gappy
+ps_17fda15b46bff676,NER,Rice (imported),XOF,605,Mokko,13.18,3.27,70,67,eligible
+ps_1803a9d2da51b63d,MLI,Maize,XOF,891,Medine,12.65,-8.0,70,67,eligible
+ps_1847bba46a39d2d8,MLI,Rice (imported),XOF,893,Mopti Guangal,14.49,-4.19,16,67,short_or_gappy
+ps_18679687f63368fe,ZWE,Maize,USD,2173,Mary Mount Business Center,-16.65,32.42,1,67,short_or_gappy
+ps_18c8e66d49ab6e03,MLI,Rice (imported),XOF,879,Kayes N'Dy,14.44,-11.43,60,67,eligible
+ps_190a640df6bb7183,KEN,Maize,KES,3244,Kalobeyei (Village 1),3.77,34.73,0,67,short_or_gappy
+ps_1912f7703fe484d0,BFA,Rice (imported),XOF,3361,Arbinda,14.23,-0.86,71,67,eligible
+ps_1939b3c9cebb3834,MWI,Maize,MWK,780,Kasungu Boma,-13.03,33.48,0,67,short_or_gappy
+ps_193dafff68c5b0e3,MRT,Rice (imported),MRU,1612,Aleg,17.05,-13.91,6,67,short_or_gappy
+ps_1948adf9bb275100,KEN,Maize,KES,3355,Marigat town (Baringo),0.47,35.98,0,67,short_or_gappy
+ps_1960cf584b35a916,ZWE,Maize,ZWL,5442,Gweru Urban,-19.45,29.82,0,67,short_or_gappy
+ps_198e19b95cfbf9c8,SOM,Rice (imported),SOS,2109,Balcad,2.36,45.39,34,67,short_or_gappy
+ps_1994e4aeb18aa952,MLI,Maize,XOF,911,Macina,14.0,-5.73,71,67,eligible
+ps_19c3de29bae482f1,RWA,Rice (imported),RWF,2376,Kiziba (Camp),-2.13,29.36,0,67,short_or_gappy
+ps_19ccdc304a14664f,RWA,Rice (imported),RWF,2376,Kiziba (Camp),-2.13,29.36,43,67,short_or_gappy
+ps_19eb17e80cff213b,GHA,Maize,GHS,219,Ho,6.6,0.47,0,67,short_or_gappy
+ps_1a18780b34a540be,BEN,Rice (imported),XOF,2556,Comé,6.4,1.88,41,67,short_or_gappy
+ps_1a3e87b5e4551554,COD,Maize,CDF,2417,Kamako,-7.24,20.89,13,0,short_or_gappy
+ps_1aceb68e1062b5e2,MOZ,Rice (imported),MZN,337,Quelimane,-17.88,36.89,50,67,eligible
+ps_1b316b21159053f8,YEM,Rice (imported),YER,195,Alduhamih,14.79,42.95,71,0,insufficient_cpi
+ps_1b3859aafe39f4f1,COD,Maize,CDF,2415,Kahemba,-7.29,18.96,5,0,short_or_gappy
+ps_1b6c422475caa8ae,RWA,Rice (imported),RWF,2377,Karongi,-2.07,29.35,44,67,short_or_gappy
+ps_1b83b0e2071e70d9,ZWE,Maize,ZWL,5446,Ascot Shopping Centre,-19.44,29.79,0,67,short_or_gappy
+ps_1bbd63935b25cb35,MLI,Maize,XOF,903,Shiango,14.4,-5.98,56,67,eligible
+ps_1c02a2a5a33c5b10,BEN,Rice (imported),XOF,1764,Ouando,6.5,2.59,41,67,short_or_gappy
+ps_1c35f4dd289f86b2,MLI,Rice (imported),XOF,2014,Bourem,16.95,-0.35,67,67,eligible
+ps_1c38f6d3c45b9e09,MWI,Maize,MWK,800,Mzimba,-11.9,33.6,52,67,eligible
+ps_1c7f0a828bc58751,MLI,Rice (imported),XOF,868,Dioïla,12.48,-6.79,71,67,eligible
+ps_1cec90e41fa3d86b,MWI,Maize,MWK,775,Dwangwa,-12.57,34.15,15,67,short_or_gappy
+ps_1d1156d4c992636d,COD,Rice (imported),CDF,2792,Largu,1.44,30.33,0,0,short_or_gappy
+ps_1d1187c2b7e67291,CAF,Maize,XAF,2198,Birao,10.3,22.78,8,67,short_or_gappy
+ps_1d22d6aa9629a12c,GHA,Maize,GHS,221,Bolga,10.79,-0.85,0,67,short_or_gappy
+ps_1d5f407fc4c72a31,SOM,Rice (imported),SOS,2098,Eyl,7.98,49.82,0,67,short_or_gappy
+ps_1e2e9404fb3d7fc1,RWA,Maize,RWF,2365,Munini,-2.31,30.82,3,67,short_or_gappy
+ps_1e38475e13601eff,MRT,Maize,MRU,693,Nouakchott,18.12,-16.02,6,67,short_or_gappy
+ps_1e458b7693b079d4,GNB,Maize,XOF,4569,Quebo,11.54,-14.77,19,67,short_or_gappy
+ps_1e5fbf8e8955cbec,NER,Rice (imported),XOF,553,Bankilare,14.58,0.73,62,67,eligible
+ps_1e9070b54d2e6fdf,CAF,Maize,XAF,1793,Paoua,7.25,16.43,59,67,eligible
+ps_1eae0f1d33dacfdc,MLI,Maize,XOF,2024,Diafarabé,14.14,-5.02,6,67,short_or_gappy
+ps_1ec2926b18a53fa9,BFA,Rice (imported),XOF,3371,Faramana,12.05,-4.67,69,67,eligible
+ps_1ec36a3aeb5f29f9,ZWE,Maize,USD,2190,Mola,-16.93,28.3,11,67,short_or_gappy
+ps_1ec9a4f05a6f8b45,CAF,Maize,XAF,2207,Damara,4.96,18.7,11,67,short_or_gappy
+ps_1f11304714d90d85,RWA,Maize,RWF,2371,Kigeme (Camp),-2.48,29.52,0,67,short_or_gappy
+ps_1f17d1a7c5c8fa99,MRT,Maize,MRU,1616,Kaedi,16.15,-13.5,6,67,short_or_gappy
+ps_1f21e73d9565795f,MDG,Maize,MGA,6855,Ifotaka,-24.8,46.14,0,67,short_or_gappy
+ps_1f87f76bf5c62651,MOZ,Rice (imported),MZN,2740,Macanga,-11.94,37.81,8,67,short_or_gappy
+ps_1f93d727c421bb58,TJK,Maize,TJS,304,Khorog,37.49,71.56,0,67,short_or_gappy
+ps_1fd8eb907d0eebe2,MLI,Maize,XOF,866,Dibida,12.65,-8.0,71,67,eligible
+ps_1fe2fbf8c905b795,BFA,Rice (imported),XOF,132,Djibo,14.1,-1.63,30,67,short_or_gappy
+ps_1fec7bd763e9775d,MDG,Rice (imported),MGA,7201,Ankazombalala,-23.59,44.69,0,67,short_or_gappy
+ps_20066321ac598983,SEN,Rice (imported),XOF,423,Kouthiaba,14.18,-14.47,62,67,eligible
+ps_20200f453e94a7d4,MLI,Maize,XOF,878,Fatiné,13.57,-5.39,1,67,short_or_gappy
+ps_202fc8ff1e35acee,NER,Maize,XOF,549,Ayorou,14.73,0.92,66,67,eligible
+ps_203506d23b53a91e,RWA,Rice (imported),RWF,2375,Ntungaruze,-1.6,30.27,36,67,short_or_gappy
+ps_203fe83ab54988ee,MWI,Maize,MWK,3628,Makanjira,-13.71,35.04,0,67,short_or_gappy
+ps_206a4d5a95af3f09,MLI,Rice (imported),XOF,248,Gao,16.27,-0.04,71,67,eligible
+ps_20c75cb5e472782c,BFA,Rice (imported),XOF,133,Dori,14.03,-0.03,32,67,short_or_gappy
+ps_21178cbe77e480f3,YEM,Rice (imported),YER,1944,Jihana Almarkazi,15.23,44.48,71,0,insufficient_cpi
+ps_2149b3ff663bc942,MLI,Rice (imported),XOF,2022,Temera,17.0,-0.95,64,67,eligible
+ps_215fe86b91292acb,MLI,Maize,XOF,883,Koulogon,13.74,-3.63,1,67,short_or_gappy
+ps_21a123b2be7bfae9,KEN,Maize,KES,3253,Ethiopia (Kakuma),3.72,34.85,0,67,short_or_gappy
+ps_21bbb1774db1e770,MWI,Maize,MWK,802,Namwera,-14.36,35.5,4,67,short_or_gappy
+ps_224ce8fa500fcad5,COD,Maize,CDF,3035,Virunga,-1.67,29.23,0,0,short_or_gappy
+ps_2255c43456d273f1,GNB,Maize,XOF,4579,Farim,12.48,-15.22,20,67,short_or_gappy
+ps_2270e021d184571f,MRT,Maize,MRU,1613,Atar,20.51,-13.05,6,67,short_or_gappy
+ps_228945e45e032179,NER,Maize,XOF,620,Tillaberi,14.21,1.45,33,67,short_or_gappy
+ps_22be4a88bed1481b,MLI,Maize,XOF,874,Dougouolo,12.93,-5.57,56,67,eligible
+ps_22bfa1d155785e7b,MWI,Maize,MWK,799,Mwanza Boma,-15.6,34.52,0,67,short_or_gappy
+ps_22c3e7daf7da1320,MWI,Maize,MWK,2122,Chinamwali,-15.38,35.36,0,67,short_or_gappy
+ps_22c69c3aa1137566,RWA,Maize,RWF,1057,Gasarenda,-2.51,29.48,0,67,short_or_gappy
+ps_22d6b198a5086d58,MWI,Maize,MWK,2236,Ulongwe,-14.85,35.17,0,67,short_or_gappy
+ps_22d740a7e44f91a1,MWI,Maize,MWK,3629,Mtowe,-17.08,35.22,0,67,short_or_gappy
+ps_22fa21805001c549,TJK,Maize,TJS,305,Khujand,40.28,69.63,31,67,short_or_gappy
+ps_2317890eb0adfcf2,GHA,Maize,GHS,212,Koforidua,6.08,-0.25,0,67,short_or_gappy
+ps_2385d3b980012914,MWI,Maize,MWK,781,Limbe,-15.82,35.05,9,67,short_or_gappy
+ps_238e8f2d2e31c5c0,MWI,Maize,MWK,2130,Mulanje Boma,-16.03,35.5,0,67,short_or_gappy
+ps_23a982e92c698106,MWI,Maize,MWK,2131,Nayuchi,-14.98,35.87,0,67,short_or_gappy
+ps_23aebf71b67dabe1,MLI,Maize,XOF,877,Fana,13.19,-7.67,68,67,eligible
+ps_23c8f8d2a02ccf02,MWI,Maize,MWK,766,Bowe,-13.3,33.72,1,67,short_or_gappy
+ps_23dc438c591e5242,SLE,Maize,SLL,350,Pujehun,7.36,-11.72,30,67,currency_review
+ps_23eadde18d8c25cb,MWI,Maize,MWK,824,Zomba Boma,-15.39,35.32,1,67,short_or_gappy
+ps_24065ef28edbce50,MDG,Rice (imported),MGA,6557,Ampamata,-24.47,45.64,0,67,short_or_gappy
+ps_2486917a65588f75,MLI,Rice (imported),XOF,870,Diré,16.27,-3.4,8,67,short_or_gappy
+ps_24a87fed091a8b25,NER,Rice (imported),XOF,615,Tanout,14.97,8.89,68,67,eligible
+ps_24a991302655c289,SEN,Rice (imported),XOF,427,Mbafaye,14.57,-16.78,59,67,eligible
+ps_24b22071b05c2400,TJK,Maize,TJS,6435,Ishkoshim,36.72,71.62,0,67,short_or_gappy
+ps_24e8fd4e5eaa3f7a,NER,Rice (imported),XOF,600,Maine Soroa,13.21,12.02,67,67,eligible
+ps_251672f1abbe6f02,MLI,Rice (imported),XOF,863,Bougouni,11.42,-7.48,71,67,eligible
+ps_25365de65abf5abc,TLS,Maize,USD,1360,Baucau,-8.47,126.46,20,67,short_or_gappy
+ps_2574259f2339d031,COD,Rice (imported),CDF,143,Kalemie,-5.92,29.19,0,0,short_or_gappy
+ps_258b6c82c13fcd54,YEM,Rice (imported),YER,1939,Al Hawtah- Main road - Back Street,13.06,44.88,71,0,insufficient_cpi
+ps_259cd10e35f1323f,MDG,Maize,MGA,6570,Maroarivo,-23.8,44.1,0,67,short_or_gappy
+ps_25daeef5747c64d4,MOZ,Rice (imported),MZN,336,Nhamatanda,-19.27,34.21,50,67,eligible
+ps_25ef384d607faf7a,RWA,Maize,RWF,2379,Kivuruga,-2.16,29.39,43,67,short_or_gappy
+ps_25f601ea3e65cf4c,NER,Rice (imported),XOF,560,Dan Issa,13.2,7.26,67,67,eligible
+ps_261c5881d6c26ff9,MLI,Rice (imported),XOF,2518,Annefif,18.45,1.4,24,67,short_or_gappy
+ps_26702c8aaf4ff2c5,NER,Maize,XOF,544,Abalak,15.45,6.28,66,67,eligible
+ps_268f53dcffd72607,BEN,Rice (imported),XOF,2768,Dasso,7.01,2.46,36,67,short_or_gappy
+ps_2693a94106ab5a36,COD,Maize,CDF,2314,Tshibamba,-4.91,22.51,0,0,short_or_gappy
+ps_269d39fac0de788f,COD,Rice (imported),CDF,2671,Mosantu premier,-6.19,26.89,1,0,short_or_gappy
+ps_26b39049620ccd8e,RWA,Rice (imported),RWF,2356,Gicumbi,-1.58,30.07,53,67,eligible
+ps_26cd4fde1706e0e8,SLE,Maize,SLL,1774,Bonthe,7.53,-12.5,30,67,currency_review
+ps_2714f3ea56ddfb83,MLI,Maize,XOF,3637,Ber,16.84,-2.52,1,67,short_or_gappy
+ps_271833dd40340765,GNB,Maize,XOF,4571,Bula,12.11,-15.71,19,67,short_or_gappy
+ps_2741735976269a33,SLE,Rice (imported),SLL,342,Kenema,7.88,-11.19,71,67,currency_review
+ps_274175f548b27580,KEN,Maize,KES,4626,Kangemi (Nairobi),-1.27,36.74,0,67,short_or_gappy
+ps_27581e4d3dc61c22,MLI,Rice (imported),XOF,252,Mopti Digue,14.49,-4.19,70,67,eligible
+ps_27afac3c7ff259a6,COD,Maize,CDF,3217,Bunkonde Centre,-6.31,22.52,0,0,short_or_gappy
+ps_27cdba6ace4f5c31,MLI,Rice (imported),XOF,858,Badalabougou,12.62,-7.98,71,67,eligible
+ps_27d6801ef6b17fb9,MLI,Maize,XOF,896,Niamakoro,12.58,-7.96,71,67,eligible
+ps_27ea41055bd4b4b0,MLI,Maize,XOF,898,Nioro,15.23,-9.59,71,67,eligible
+ps_27f4cf2d58f43507,KEN,Maize,KES,3245,Mogadishu (Kakuma),3.72,34.85,0,67,short_or_gappy
+ps_2806b3cfe7955988,GNB,Rice (imported),XOF,4597,Bedanda,11.28,-15.12,27,67,short_or_gappy
+ps_285c5178882443fa,MWI,Maize,MWK,785,Madisi,-13.42,33.6,2,67,short_or_gappy
+ps_286557a6e05a4a21,NER,Rice (imported),XOF,622,Torodi,13.12,1.8,36,67,short_or_gappy
+ps_287d442a23c00f89,MDG,Rice (imported),MGA,4643,Ambondro,-25.25,45.83,0,67,short_or_gappy
+ps_28a7258afb314cb6,SEN,Rice (imported),XOF,429,Mereto,13.82,-14.45,61,67,eligible
+ps_290db9136c012f01,GNB,Rice (imported),XOF,4589,Mercado Central-Bissau-Velho,11.86,-15.58,28,67,short_or_gappy
+ps_292276ca8d28d5ce,ZWE,Maize,USD,2146,Ingwizi,-21.12,27.87,3,67,short_or_gappy
+ps_29445cc44c3eec11,SEN,Rice (imported),XOF,443,Thies,14.79,-16.93,71,67,eligible
+ps_2962ab03739d5d17,MDG,Rice (imported),MGA,6872,Ampasimanjeva,-21.74,48.03,0,67,short_or_gappy
+ps_29a85742828c9c9e,RWA,Rice (imported),RWF,1095,Nyakarambi,-2.27,30.68,35,67,short_or_gappy
+ps_29c3eb0d3b964ecd,ZWE,Maize,USD,2183,Matenda,-20.0,30.06,3,67,short_or_gappy
+ps_2a0e290b10238d6c,SOM,Rice (imported),SOS,2570,Buale,1.08,42.58,46,67,short_or_gappy
+ps_2a1f4fbb494990e7,MRT,Maize,MRU,1612,Aleg,17.05,-13.91,6,67,short_or_gappy
+ps_2a2ed4bbcae9fb9d,SOM,Rice (imported),SOS,1417,Gaalkacyo,6.77,47.42,0,67,short_or_gappy
+ps_2a44019058cf3976,COD,Maize,CDF,2262,Inke,4.08,20.76,0,0,short_or_gappy
+ps_2a6a5001d4780df2,CAF,Maize,XAF,2062,Bouca,6.5,18.28,48,67,eligible
+ps_2ab657f82137e767,MDG,Maize,MGA,4643,Ambondro,-25.25,45.83,0,67,short_or_gappy
+ps_2ae05883eff5bafc,ZWE,Maize,USD,2159,Sarahuro,-20.99,30.55,5,67,short_or_gappy
+ps_2ae57e9cfe66e0d4,JOR,Rice (imported),JOD,2084,Al Mafraq,32.34,36.2,71,67,eligible
+ps_2b06a92a68de6ac0,RWA,Maize,RWF,2377,Karongi,-2.07,29.35,0,67,short_or_gappy
+ps_2b06e84999f96bcb,MLI,Rice (imported),XOF,3632,N'tillit,15.52,-0.48,19,67,short_or_gappy
+ps_2b269985d138773e,MOZ,Rice (imported),MZN,2724,Bela Vista,-26.34,32.67,3,67,short_or_gappy
+ps_2b6c1c1f90909ffd,GHA,Rice (imported),GHS,216,Obuasi,6.2,-1.67,0,67,short_or_gappy
+ps_2b810b996a0f7c97,GNB,Maize,XOF,1923,Nhambane,12.17,-14.65,14,67,short_or_gappy
+ps_2b8cf4380920a4f9,ZWE,Maize,USD,2174,Chomutukutu Business Centre,-16.54,32.2,2,67,short_or_gappy
+ps_2bce595a84b3e877,ZWE,Maize,ZWL,5540,Norton,-17.87,30.69,0,67,short_or_gappy
+ps_2bfe40f12a0f6a94,SOM,Rice (imported),SOS,6634,Bakaara,2.05,45.32,48,67,eligible
+ps_2c1c35fb0b13f78f,GHA,Rice (imported),GHS,217,Sunyani,7.33,-2.33,0,67,short_or_gappy
+ps_2c22a50a9f3a229e,TJK,Maize,TJS,303,Gharm,39.02,70.38,0,67,short_or_gappy
+ps_2c342b6a9724f7ba,CAF,Maize,XAF,2200,Ngaoundaye,6.99,15.62,44,67,short_or_gappy
+ps_2c45c00b0996855f,MWI,Maize,MWK,2114,Nsikawanjala,-14.39,34.34,0,67,short_or_gappy
+ps_2c4f45b70fae9968,MRT,Maize,MRU,1635,Twil,15.52,-10.13,0,67,short_or_gappy
+ps_2c567e77655c78b2,SOM,Rice (imported),SOS,2105,Kismayo,-0.36,42.55,45,67,short_or_gappy
+ps_2c6a3cd5cd61e421,GHA,Rice (imported),GHS,211,Sekondi/Takoradi,4.93,-1.7,0,67,short_or_gappy
+ps_2c7cfebdb15b59bb,SLE,Rice (imported),SLL,350,Pujehun,7.36,-11.72,71,67,currency_review
+ps_2ccd79d34cf53dd6,MRT,Rice (imported),MRU,690,Magta-lahjar,17.52,-13.1,24,67,short_or_gappy
+ps_2ccdb61da25cb8e1,MWI,Maize,MWK,820,Santhe,-13.93,33.43,3,67,short_or_gappy
+ps_2cd045585fdb96f1,ZWE,Maize,USD,2148,Mambale,-21.48,28.28,7,67,short_or_gappy
+ps_2d017705c53e2d5d,YEM,Rice (imported),YER,193,Amran City,15.66,43.94,71,0,insufficient_cpi
+ps_2d528f08a03fb3bf,NER,Rice (imported),XOF,591,Kazoe,14.22,9.97,71,67,eligible
+ps_2d6982590955abc6,NER,Rice (imported),XOF,574,Galmi,13.96,5.67,68,67,eligible
+ps_2d71d4483b7908db,MLI,Rice (imported),XOF,2032,Toguere Coumbe,14.92,-4.59,3,67,short_or_gappy
+ps_2dd16fb572f8a62c,GNB,Rice (imported),XOF,1922,Kirintim,12.18,-14.65,67,67,eligible
+ps_2e0d08b674841fe5,MWI,Maize,MWK,797,Muloza,-16.08,35.73,0,67,short_or_gappy
+ps_2e387a8c31e9da25,NER,Maize,XOF,554,Birnin Gaoure,13.08,2.91,68,67,eligible
+ps_2e51af8d3fc4bab5,MOZ,Rice (imported),MZN,329,Inhambane,-23.86,35.38,66,67,eligible
+ps_2ebbd232e7efd9c2,MDG,Maize,MGA,7209,Ambatosola,-24.09,45.33,0,67,short_or_gappy
+ps_2f075c10be60f587,MLI,Maize,XOF,2037,Goundam,16.42,-3.66,47,67,short_or_gappy
+ps_2f0a675bd11d7c2d,MWI,Maize,MWK,2129,Mpita,-15.19,35.47,0,67,short_or_gappy
+ps_2f192312ae3be141,KEN,Maize,KES,3271,Wajir town,1.75,40.06,0,67,short_or_gappy
+ps_2f3b133cc7c7f4a3,MRT,Rice (imported),MRU,1623,Ndiago,16.17,-16.5,0,67,short_or_gappy
+ps_2f3f613b071eb644,MDG,Maize,MGA,732,Betioky,-23.72,44.38,0,67,short_or_gappy
+ps_2f607f6a2b162d47,COD,Maize,CDF,2796,Tchomia,1.45,30.46,0,0,short_or_gappy
+ps_2f9f918ce34d690d,ZWE,Maize,USD,2164,Nyamande,-17.22,32.72,2,67,short_or_gappy
+ps_2fb0c877fb0ff96e,MWI,Maize,MWK,817,Phalombe Boma,-15.81,35.65,0,67,short_or_gappy
+ps_2fc2345f6a136905,MWI,Maize,MWK,815,Ntchisi Boma,-13.37,33.92,0,67,short_or_gappy
+ps_300008b91a9d9f06,MWI,Maize,MWK,2132,Nsanama,-15.0,35.49,0,67,short_or_gappy
+ps_3005951bb82acec8,MLI,Rice (imported),XOF,895,Nara,15.17,-7.28,54,67,eligible
+ps_30086ff755706c36,MDG,Maize,MGA,6857,Ikongo,-21.88,47.44,0,67,short_or_gappy
+ps_300c30e3c5e6a9be,MRT,Rice (imported),MRU,1627,Ould Yenge,15.52,-11.72,1,67,short_or_gappy
+ps_3028e74e22836bfa,MWI,Maize,MWK,828,Jenda,-12.35,33.55,0,67,short_or_gappy
+ps_30678a5163f1d85a,RWA,Maize,RWF,2360,Nyamugari,-2.28,30.77,16,67,short_or_gappy
+ps_306afc960d72a228,BFA,Rice (imported),XOF,3367,Diapaga,12.03,1.82,1,67,short_or_gappy
+ps_307816dcc5646a8b,ZWE,Maize,ZWL,5418,Takavarasha,-20.33,30.55,0,67,short_or_gappy
+ps_3080255b66f346a6,BEN,Rice (imported),XOF,2767,Dassa-Zoumè,7.78,2.2,40,67,short_or_gappy
+ps_30ce3f32f91eba3f,SLE,Maize,SLL,1788,Kono,8.65,-10.98,30,67,currency_review
+ps_30d960483e7eb9a4,MWI,Maize,MWK,2233,Mulomba,-15.76,35.52,0,67,short_or_gappy
+ps_3139931a9ae79b51,MOZ,Rice (imported),MZN,332,Mocuba,-16.84,36.99,61,67,eligible
+ps_31417b223f75b3e9,COD,Rice (imported),CDF,1607,Beni,0.5,29.47,0,0,short_or_gappy
+ps_31506cef1a958eef,SEN,Rice (imported),XOF,1542,Salémata,12.63,-12.82,53,67,eligible
+ps_315494af35d3d8e3,BEN,Maize,XOF,124,Dantokpa,6.37,2.43,30,67,short_or_gappy
+ps_318e8cccb85625f0,MLI,Rice (imported),XOF,2017,Haoussa Foulane,15.99,0.13,68,67,eligible
+ps_319445103536bc18,GHA,Maize,GHS,218,Techiman,7.58,-1.93,0,67,short_or_gappy
+ps_31975892141166d8,SLE,Rice (imported),SLL,1775,Moyamba,8.16,-12.44,71,67,currency_review
+ps_31a15eaf95ad8885,BFA,Rice (imported),XOF,138,Koudougou,12.25,-2.37,32,67,short_or_gappy
+ps_31cb60e882aafd0a,MDG,Rice (imported),MGA,4972,Andalatanosy,-24.67,45.6,0,67,short_or_gappy
+ps_320c99d51a640e6c,NER,Rice (imported),XOF,601,Mangaize,14.68,1.95,69,67,eligible
+ps_3230b034d8db3660,MWI,Maize,MWK,2124,Dyelatu,-16.04,34.8,0,67,short_or_gappy
+ps_325987e4ddb4eceb,MLI,Maize,XOF,3642,Banamba,13.55,-7.45,2,67,short_or_gappy
+ps_327cfe16d0b18896,MOZ,Rice (imported),MZN,2730,Chibuto,-24.69,33.53,18,67,short_or_gappy
+ps_3302f53802f4004c,GHA,Maize,GHS,215,Kumasi,6.68,-1.62,0,67,short_or_gappy
+ps_3308159625f41989,TCD,Rice (imported),XAF,2302,Abdi,12.81,21.3,46,67,short_or_gappy
+ps_3308acc258af0587,NER,Maize,XOF,595,Kornaka,14.1,6.9,24,67,short_or_gappy
+ps_334ce5aee42b3d08,MDG,Rice (imported),MGA,6855,Ifotaka,-24.8,46.14,0,67,short_or_gappy
+ps_336e6412b4ede0ae,GNB,Rice (imported),XOF,4570,Caio,11.93,-16.2,28,67,short_or_gappy
+ps_337ec6d5f4598e02,SOM,Rice (imported),SOS,2102,Doolow,4.16,42.08,0,67,short_or_gappy
+ps_33a524447d60b0c4,ZWE,Maize,USD,2156,Homestead,-21.25,28.55,1,67,short_or_gappy
+ps_33c8e1ccad4c3c4e,NER,Maize,XOF,618,Tera,14.01,0.75,66,67,eligible
+ps_33cf040d021cffc1,ZWE,Maize,ZWL,5573,Chidyzmugwamu,-17.13,28.36,0,67,short_or_gappy
+ps_33e2eeda49b20a23,YEM,Rice (imported),YER,194,Haradh Town,16.41,43.06,39,0,short_or_gappy
+ps_3441151e6376a16c,SEN,Rice (imported),XOF,450,Zigiunchor,12.58,-16.27,18,67,short_or_gappy
+ps_34836f4055fcd10b,MLI,Rice (imported),XOF,2031,Tenenkou,14.45,-4.92,6,67,short_or_gappy
+ps_34b74d18da696ff7,ZWE,Maize,USD,710,Murombedzi,,,0,67,identity_review
+ps_34d0bccb3931a33a,SOM,Rice (imported),SOS,2103,Xudur,4.12,43.89,0,67,short_or_gappy
+ps_34e0a39e21b65e57,MDG,Maize,MGA,7208,Mikaikarivo Ambatomainty,-24.16,45.16,0,67,short_or_gappy
+ps_34e319abe4f7a90e,MWI,Maize,MWK,774,Chitipa Boma,-9.72,33.27,0,67,short_or_gappy
+ps_351804ff75596cb4,RWA,Maize,RWF,2375,Ntungaruze,-1.6,30.27,0,67,short_or_gappy
+ps_35235d4b1f5ef6e2,MLI,Rice (imported),XOF,877,Fana,13.19,-7.67,67,67,eligible
+ps_3545f32f207490e7,NER,Maize,XOF,624,Wadata,13.52,2.12,71,67,eligible
+ps_35497e4d7106c148,ZWE,Maize,ZWL,5487,Kwekwe CBD,-18.93,29.81,0,67,short_or_gappy
+ps_354c5a980ad2d921,BFA,Rice (imported),XOF,3388,Orodara,10.98,-4.91,48,67,eligible
+ps_3560b744a9608b38,MLI,Rice (imported),XOF,255,Tombouctou,16.77,-3.01,9,67,short_or_gappy
+ps_357e8ee920d60f89,KEN,Maize,KES,184,Nairobi,-1.28,36.82,1,67,short_or_gappy
+ps_35bf6f9bbf437e39,YEM,Rice (imported),YER,1946,Al Hazum,16.17,44.78,71,0,insufficient_cpi
+ps_35d1bbc0d2349d5b,MLI,Rice (imported),XOF,861,Bankass,14.08,-3.52,70,67,eligible
+ps_3629ba00f20b3282,GNB,Maize,XOF,4600,Xitole,11.73,-14.81,1,67,short_or_gappy
+ps_3636478d1e2cbb49,GHA,Maize,GHS,217,Sunyani,7.33,-2.33,0,67,short_or_gappy
+ps_3648b656c1a7fa72,MWI,Maize,MWK,1921,Mangochi Turn Off,-15.04,35.19,0,67,short_or_gappy
+ps_3658f79b177e2495,TCD,Rice (imported),XAF,2719,Bitkine,11.98,18.21,40,67,short_or_gappy
+ps_365d348c59882867,COD,Maize,CDF,143,Kalemie,-5.92,29.19,19,0,short_or_gappy
+ps_36817b187b09b462,TCD,Rice (imported),XAF,233,Moussoro,13.64,16.49,58,67,eligible
+ps_368d58f936a1d8e4,RWA,Maize,RWF,1057,Gasarenda,-2.51,29.48,42,67,short_or_gappy
+ps_36bb3bb8ce44c51e,NER,Rice (imported),XOF,627,Tillaberi Commune,14.21,1.45,69,67,eligible
+ps_36d39b1b245ab885,GHA,Maize,GHS,1739,Yendi,9.45,-0.01,0,67,short_or_gappy
+ps_36e281fceac154f7,GIN,Maize,GNF,1574,Koundara,12.48,-13.3,44,67,short_or_gappy
+ps_37107ef0b2561ce0,RWA,Maize,RWF,2366,Rushonga,-2.19,30.83,2,67,short_or_gappy
+ps_372038e5b5c8655d,GIN,Rice (imported),GNF,1769,Faranah,10.05,-10.75,26,67,short_or_gappy
+ps_37401382f02c4696,SEN,Rice (imported),XOF,419,Kedougou,12.48,-11.95,62,67,eligible
+ps_3764f6f2b42de9c2,SEN,Rice (imported),XOF,434,Ourossogui,15.6,-13.32,62,67,eligible
+ps_378e63589ad1d76f,TCD,Rice (imported),XAF,231,Mongo,12.18,18.69,48,67,eligible
+ps_37a54a7701f6e2ee,RWA,Rice (imported),RWF,2381,Mugombwa,-2.68,29.85,0,67,short_or_gappy
+ps_37abc8838f726011,MWI,Maize,MWK,784,Lunzu,-15.65,35.02,0,67,short_or_gappy
+ps_37aca6c2383e2525,MDG,Rice (imported),MGA,6568,Ankazomanga Ouest,-23.65,44.13,0,67,short_or_gappy
+ps_37b7d94abe1da5fb,RWA,Rice (imported),RWF,2357,Kageyo,-1.6,30.08,0,67,short_or_gappy
+ps_37cd0c15387abefb,RWA,Maize,RWF,2373,Bubare,-1.6,30.25,22,67,short_or_gappy
+ps_37d44758c88fea43,RWA,Rice (imported),RWF,2379,Kivuruga,-2.16,29.39,0,67,short_or_gappy
+ps_37d457052acd3502,ZWE,Maize,ZWL,708,Mbare,-17.86,31.04,0,67,short_or_gappy
+ps_3836e6f3a688ae5b,MWI,Maize,MWK,2116,Waliranji,-13.98,33.28,0,67,short_or_gappy
+ps_385d38ff2b074e53,GHA,Maize,GHS,1720,Garu,10.85,-0.18,0,67,short_or_gappy
+ps_387d8a9c814d9f6a,GMB,Maize,GMD,278,Banjul,13.45,-16.58,69,67,eligible
+ps_389127fc2e1c70c5,MLI,Rice (imported),XOF,2039,Niafunké,15.93,-3.98,15,67,short_or_gappy
+ps_3892a34956249634,RWA,Maize,RWF,2355,Gihembe (Camp),-1.6,30.08,42,67,short_or_gappy
+ps_38ce82a80e963f2d,MLI,Rice (imported),XOF,862,Bla,12.95,-5.76,71,67,eligible
+ps_38e33fce9e11e93a,MLI,Maize,XOF,894,M'Pèssoba,12.67,-5.72,58,67,eligible
+ps_38ed25e98388dce1,TJK,Maize,TJS,305,Khujand,40.28,69.63,0,67,short_or_gappy
+ps_390c5a191abac2af,SLE,Maize,SLL,342,Kenema,7.88,-11.19,30,67,currency_review
+ps_393a2c4082dd46b2,COD,Rice (imported),CDF,2417,Kamako,-7.24,20.89,0,0,short_or_gappy
+ps_393a9cfb6c0706fd,RWA,Maize,RWF,1060,Gatore,-2.28,30.59,20,67,short_or_gappy
+ps_393e9a37c75a839f,MRT,Rice (imported),MRU,1626,Ouadane,20.93,-11.62,0,67,short_or_gappy
+ps_39524580ecc51b1a,SEN,Rice (imported),XOF,437,Porokhane,13.7,-15.83,61,67,eligible
+ps_3952e5c5befa11f8,MDG,Rice (imported),MGA,7209,Ambatosola,-24.09,45.33,0,67,short_or_gappy
+ps_397315cfd82e2beb,GNB,Rice (imported),XOF,3105,Cacheu,12.28,-16.16,30,67,short_or_gappy
+ps_398c9723e2403735,BFA,Rice (imported),XOF,139,Ouagadougo (Sankaryare),12.36,-1.53,30,67,short_or_gappy
+ps_39da54137d1b98e1,MLI,Rice (imported),XOF,3640,Gossi,15.82,-1.31,14,67,short_or_gappy
+ps_3a0c6573e2f0db5b,CAF,Maize,XAF,2079,Obo,5.4,26.49,21,67,short_or_gappy
+ps_3a304aca95d57483,MLI,Maize,XOF,3641,Dangha,16.47,-3.14,2,67,short_or_gappy
+ps_3a35160f4707b90a,MOZ,Rice (imported),MZN,2737,Inharrime,-24.47,35.02,24,67,short_or_gappy
+ps_3a4f7f3ee34e5b88,SEN,Rice (imported),XOF,5233,Touba Mourid,13.8,-16.33,5,67,short_or_gappy
+ps_3a7f7ff3028bf062,MWI,Maize,MWK,772,Chintheche,-11.83,34.17,14,67,short_or_gappy
+ps_3a8a086c20f1501c,KEN,Maize,KES,4235,Junda (Mombasa),-4.01,39.68,0,67,short_or_gappy
+ps_3a8b2714856fcfc9,MDG,Maize,MGA,6569,Lazarivo,-23.9,44.96,0,67,short_or_gappy
+ps_3aa9bde44ff29ca1,ZWE,Maize,ZWL,5484,Mbizo 4,-18.9,29.85,0,67,short_or_gappy
+ps_3ab627c6d2399d0e,TGO,Rice (imported),XOF,2660,Amegnran,6.47,1.57,65,67,eligible
+ps_3ab6b3469c4d92c3,YEM,Rice (imported),YER,1935,Al Ghaidha,16.21,52.18,71,0,insufficient_cpi
+ps_3ad43a2821b910ca,MWI,Maize,MWK,830,Migowi,-15.72,35.68,0,67,short_or_gappy
+ps_3aec9e4b6b41600e,SOM,Rice (imported),SOS,1418,Garowe,8.4,48.48,35,67,short_or_gappy
+ps_3b3512362b9c6ef1,MWI,Maize,MWK,2231,Thekerani,-16.32,35.2,0,67,short_or_gappy
+ps_3b5a93532e268e86,YEM,Rice (imported),YER,198,Soqatra (Hudaibo),12.65,54.03,71,0,insufficient_cpi
+ps_3bde78743294f72d,TJK,Maize,TJS,6434,Jayhun,37.35,68.67,0,67,short_or_gappy
+ps_3be356daad7dc416,MDG,Maize,MGA,6573,Soamanonga,-23.88,44.79,0,67,short_or_gappy
+ps_3c2c3e6261581ca2,MRT,Rice (imported),MRU,1614,Barkéol,16.64,-12.5,0,67,short_or_gappy
+ps_3c34690763d7aa63,MLI,Rice (imported),XOF,1817,Koro,14.06,-3.08,53,67,eligible
+ps_3c4028a15536d161,RWA,Rice (imported),RWF,2374,Mugera,-1.6,30.28,39,67,short_or_gappy
+ps_3c89e6d4915b923e,COD,Maize,CDF,2276,Mashala,-5.14,22.91,19,0,short_or_gappy
+ps_3c9aec160f0dafe6,TCD,Maize,XAF,2283,Moissala,8.34,17.76,1,67,short_or_gappy
+ps_3cb727ba2ef018c6,RWA,Maize,RWF,2361,Kiyanzi,-2.35,30.76,0,67,short_or_gappy
+ps_3cedcdd86b8933a1,BEN,Rice (imported),XOF,2775,So-Ava,6.47,2.39,36,67,short_or_gappy
+ps_3cf0d2e09a639e57,BFA,Rice (imported),XOF,3370,Fara,11.53,-2.77,1,67,short_or_gappy
+ps_3d24ddbd9200fe7a,MLI,Rice (imported),XOF,903,Shiango,14.4,-5.98,4,67,short_or_gappy
+ps_3d3ec36344dbe6e3,SEN,Rice (imported),XOF,410,Dakar,14.68,-17.45,50,67,eligible
+ps_3d52fda83ec87615,NER,Maize,XOF,590,Katako,13.52,2.12,70,67,eligible
+ps_3dcbbd47e57c54fa,COD,Rice (imported),CDF,2262,Inke,4.08,20.76,0,0,short_or_gappy
+ps_3e1e867f1cee44cd,RWA,Rice (imported),RWF,2378,Mubuga,-2.14,29.31,0,67,short_or_gappy
+ps_3e3295a1f571262d,MLI,Maize,XOF,892,Monimpébougou,14.15,-5.52,2,67,short_or_gappy
+ps_3e536005f965f4f3,MDG,Rice (imported),MGA,739,Fort-Dauphin,-25.03,46.97,0,67,short_or_gappy
+ps_3e673a664df25ea6,RWA,Rice (imported),RWF,1057,Gasarenda,-2.51,29.48,0,67,short_or_gappy
+ps_3e850b0841189041,SEN,Rice (imported),XOF,451,Ndrame Escale,13.8,-16.17,61,67,eligible
+ps_3e8dadf182061d07,MLI,Rice (imported),XOF,2027,Gathi Loumo,15.47,-4.61,6,67,short_or_gappy
+ps_3eeef24c42ff4999,NER,Rice (imported),XOF,588,Kaou,15.6,5.38,23,67,short_or_gappy
+ps_3ef7b54cb240bdf3,MWI,Maize,MWK,2135,Tomali,-16.18,34.77,0,67,short_or_gappy
+ps_3f0ad12731c12d91,ZWE,Maize,ZWL,5399,Chegutu Urban,-18.13,30.15,0,67,short_or_gappy
+ps_3f1ba47108f8cd59,KEN,Maize,KES,3247,Kalobeyei (Village 3),3.75,34.76,0,67,short_or_gappy
+ps_3f442eee43cf1bdd,TCD,Maize,XAF,235,Sarh,9.14,18.39,1,67,short_or_gappy
+ps_3f81715a6e12dc14,MLI,Rice (imported),XOF,3646,Kangaba,11.94,-8.41,3,67,short_or_gappy
+ps_3fbfcd9234b260f8,MLI,Maize,XOF,865,Diallassagou,13.74,-3.63,2,67,short_or_gappy
+ps_3fd6888610b1db1c,GHA,Maize,GHS,213,Cape Coast,5.11,-1.24,0,67,short_or_gappy
+ps_400708e6feef332d,NER,Rice (imported),XOF,589,Karofane,14.31,6.15,69,67,eligible
+ps_401fc2491ac1922c,MLI,Rice (imported),XOF,2015,Djebok,16.34,0.28,43,67,short_or_gappy
+ps_40220ad6e22675ec,NER,Rice (imported),XOF,584,Harobanda,13.52,2.12,71,67,eligible
+ps_403793ac0a2af57b,COD,Rice (imported),CDF,2417,Kamako,-7.24,20.89,13,0,short_or_gappy
+ps_40565b32abb67e66,ZWE,Maize,ZWL,5571,Mayovhe Business Centre,-17.02,28.19,0,67,short_or_gappy
+ps_405a04acdfde48fe,SLE,Maize,SLL,1789,Kambia,9.12,-12.92,30,67,currency_review
+ps_40baed9396dad1b4,NER,Rice (imported),XOF,592,Keita,14.76,5.77,8,67,short_or_gappy
+ps_40dca25aa067eb91,SOM,Rice (imported),SLS,1416,Ceerigaabo,10.62,47.37,0,67,currency_review
+ps_410eeb7d46d675db,SOM,Rice (imported),SOS,2109,Balcad,2.36,45.39,0,67,short_or_gappy
+ps_41620d112ed2dcd5,MLI,Maize,XOF,1812,Kouremalé,11.95,-8.78,56,67,eligible
+ps_418cc162cf9f0ce3,ZWE,Maize,USD,2137,Khame,-19.96,27.45,4,67,short_or_gappy
+ps_41bfdb4e61845980,MWI,Maize,MWK,1920,Makanjila,-13.71,35.04,4,67,short_or_gappy
+ps_41e255b665b3bc04,NER,Maize,XOF,607,Ouallam,14.32,2.09,59,67,eligible
+ps_4212c3cff0577dc4,YEM,Rice (imported),YER,196,Sa'ada City,16.94,43.77,71,0,insufficient_cpi
+ps_423d66387cb6752e,ZWE,Maize,ZWL,5498,Mashava,-20.04,30.47,0,67,short_or_gappy
+ps_424a7914ca00c7b5,COD,Rice (imported),CDF,150,Nyawera,-2.51,28.86,0,0,short_or_gappy
+ps_4255f25f1cc88671,MWI,Maize,MWK,3735,Vigwagwa,-11.44,34.01,0,67,short_or_gappy
+ps_426720c39ca1a725,GMB,Maize,GMD,283,Farafenni,13.57,-15.6,68,67,eligible
+ps_42ba7d53b456f35f,SEN,Rice (imported),XOF,1543,Mako,12.86,-12.35,44,67,short_or_gappy
+ps_42e3c35a0f26239d,BFA,Rice (imported),XOF,3366,Dano,11.15,-3.06,69,67,eligible
+ps_4337915cbd8497fc,ZWE,Maize,USD,2144,Marula,-20.48,28.09,4,67,short_or_gappy
+ps_436aa10e0c7c58e8,MLI,Maize,XOF,2039,Niafunké,15.93,-3.98,7,67,short_or_gappy
+ps_4373a8da1855a9e3,MWI,Maize,MWK,3630,Ntakataka,-14.22,34.51,0,67,short_or_gappy
+ps_437d239fc17d7756,GNB,Maize,XOF,4595,Mansoa,12.07,-15.32,7,67,short_or_gappy
+ps_43890f15efa4cec3,TCD,Rice (imported),XAF,234,Ndjamena,12.11,15.04,70,67,eligible
+ps_438f393fe2b53636,MOZ,Rice (imported),MZN,339,Tete,-16.16,33.59,41,67,short_or_gappy
+ps_439f53d7b374a7a3,SEN,Rice (imported),XOF,447,Tilene,14.68,-17.46,60,67,eligible
+ps_443d833747b3e0d7,NER,Maize,XOF,626,Balayara,13.78,2.95,52,67,eligible
+ps_443eb7a66521f8a6,MWI,Maize,MWK,809,Nkhoma,-12.72,33.4,9,67,short_or_gappy
+ps_448c88e9a42debf8,COD,Rice (imported),CDF,151,Bunia,1.57,30.25,0,0,short_or_gappy
+ps_449d4926a46cd7da,GNB,Rice (imported),XOF,4569,Quebo,11.54,-14.77,28,67,short_or_gappy
+ps_44ae7d1f2464da97,MWI,Maize,MWK,2113,Khuwi,-13.43,33.83,0,67,short_or_gappy
+ps_44c4bbf6b362a189,COD,Rice (imported),CDF,2798,Bele,3.59,30.17,0,0,short_or_gappy
+ps_44cf59bce8a2c663,MWI,Maize,MWK,2130,Mulanje Boma,-16.03,35.5,0,67,short_or_gappy
+ps_44fb119769ac0531,MWI,Maize,MWK,2126,Limbuli,-16.07,35.71,0,67,short_or_gappy
+ps_451b118e4275c262,COD,Maize,CDF,2669,Katutu,-6.22,26.35,8,0,short_or_gappy
+ps_45248ddb8c9df64d,MLI,Maize,XOF,869,Dioro,12.83,-6.5,57,67,eligible
+ps_45253b46819f6bfe,YEM,Rice (imported),YER,1936,Central Ataq - Al Nasib neighbour - Darhim,14.53,46.85,71,0,insufficient_cpi
+ps_4536b71484e25266,GNB,Maize,XOF,4574,Sonaco,12.4,-14.48,3,67,short_or_gappy
+ps_453d8010b39348e4,COD,Rice (imported),CDF,2419,Mukoso,-6.25,19.16,4,0,short_or_gappy
+ps_4541f641bccd44f7,TCD,Rice (imported),XAF,2296,Bokoro,12.38,17.06,32,67,short_or_gappy
+ps_4577a1d0b5e82130,ZWE,Maize,USD,2140,Tjankwa,-20.38,27.89,1,67,short_or_gappy
+ps_458fba1510db2256,RWA,Rice (imported),RWF,2371,Kigeme (Camp),-2.48,29.52,0,67,short_or_gappy
+ps_45b080a89aaf9806,GMB,Maize,GMD,289,Lamin,13.35,-16.43,32,67,short_or_gappy
+ps_45b72808e37fe725,MOZ,Rice (imported),MZN,328,Cuamba,-14.84,36.61,30,67,short_or_gappy
+ps_45b75f4aaa713cb8,GIN,Rice (imported),GNF,358,Grand marché (Nzerekore),7.75,-8.82,71,67,eligible
+ps_45d23008e7e9157f,COD,Maize,CDF,2272,Pweto,-8.47,28.9,0,0,short_or_gappy
+ps_45d5b5bf03a1078a,NER,Maize,XOF,545,Aderbissinat,15.63,7.89,66,67,eligible
+ps_45fbdc88ad2b2049,GNB,Rice (imported),XOF,4595,Mansoa,12.07,-15.32,28,67,short_or_gappy
+ps_4630db9e55e85ab5,MLI,Rice (imported),XOF,1819,Kiffosso,12.5,-4.9,55,67,eligible
+ps_4645b935e193fd73,MOZ,Rice (imported),MZN,2746,Moamba,-25.61,32.24,7,67,short_or_gappy
+ps_46b9fe5fc530b9aa,RWA,Rice (imported),RWF,1095,Nyakarambi,-2.27,30.68,0,67,short_or_gappy
+ps_46cf7e753be9d45e,MWI,Maize,MWK,2226,Thavite,-13.5,34.26,0,67,short_or_gappy
+ps_4704b330611de755,RWA,Rice (imported),RWF,2357,Kageyo,-1.6,30.08,27,67,short_or_gappy
+ps_472fe5e341faac84,SOM,Rice (imported),SLS,1419,Hargeysa,9.56,44.07,11,67,currency_review
+ps_4744b8183d2902e0,KEN,Maize,KES,4245,Kisumu Ndogo (Mombasa),-4.04,39.69,0,67,short_or_gappy
+ps_47552ddec2278d85,COD,Maize,CDF,3037,Birere,-1.68,29.24,0,0,short_or_gappy
+ps_475e76db6b4b0ebd,RWA,Rice (imported),RWF,2381,Mugombwa,-2.68,29.85,35,67,short_or_gappy
+ps_4762a53324319c5f,MDG,Maize,MGA,7110,Nosifeno,-23.59,47.01,0,67,short_or_gappy
+ps_4782260b099ff58c,MWI,Maize,MWK,3627,Luncheza,-16.02,35.31,0,67,short_or_gappy
+ps_4792328669c056fc,MDG,Maize,MGA,7210,Tanandava,-24.21,45.49,0,67,short_or_gappy
+ps_4797aa63c451995c,BEN,Rice (imported),XOF,2772,Klouékanmè,7.07,1.88,30,67,short_or_gappy
+ps_47af75929c9e6192,ZWE,Maize,ZWL,2181,Zvishavane Urban,-20.32,30.05,0,67,short_or_gappy
+ps_47d46688c3d1ef02,KEN,Maize,KES,3254,Hagadera (Daadab),0.01,40.37,0,67,short_or_gappy
+ps_47da5e15391b6735,GMB,Maize,GMD,285,Kerewan,13.49,-16.09,32,67,short_or_gappy
+ps_4802036f6d6211a1,MLI,Maize,XOF,2029,Kikara,15.0,-2.95,2,67,short_or_gappy
+ps_481c1cef183b745a,GNB,Rice (imported),XOF,4590,Safim,11.95,-15.65,28,67,short_or_gappy
+ps_485b3c89784b2b0e,RWA,Maize,RWF,2381,Mugombwa,-2.68,29.85,0,67,short_or_gappy
+ps_487f89b3fd5f5492,MWI,Maize,MWK,2123,Chitakale,-16.01,35.49,0,67,short_or_gappy
+ps_48ccf165509fe0bb,COD,Maize,CDF,152,Goma,-1.68,29.22,0,0,short_or_gappy
+ps_48f9d60f01e68377,COD,Rice (imported),CDF,2416,Kajiji,-7.65,18.49,4,0,short_or_gappy
+ps_490ca274e47e1c2a,ZWE,Maize,USD,729,Dulibadzimu Market,,,0,67,identity_review
+ps_4939b0ed08f2eced,ZWE,Maize,ZWL,5386,Murwira,-19.91,31.65,0,67,short_or_gappy
+ps_49524ac0a61d85b8,MWI,Maize,MWK,822,Thete,-14.3,34.08,7,67,short_or_gappy
+ps_4974f3d18246f822,RWA,Rice (imported),RWF,2367,Mugombwa (Camp),-2.67,29.85,41,67,short_or_gappy
+ps_498ba3a104a26b6b,NER,Rice (imported),XOF,554,Birnin Gaoure,13.08,2.91,68,67,eligible
+ps_4997740c39d97a37,MLI,Maize,XOF,888,Lére,15.72,-4.9,1,67,short_or_gappy
+ps_49b1b513781eab2a,RWA,Rice (imported),RWF,2375,Ntungaruze,-1.6,30.27,0,67,short_or_gappy
+ps_49bcb0730cb576ca,CAF,Maize,XAF,2073,Baoro,5.69,15.95,23,67,short_or_gappy
+ps_49e0f1ca3fd26c43,RWA,Maize,RWF,2374,Mugera,-1.6,30.28,37,67,short_or_gappy
+ps_4a031c3c3300be42,ZWE,Maize,USD,2152,Kezi,-20.91,28.47,1,67,short_or_gappy
+ps_4a1c1a12600c1ffc,ZWE,Maize,USD,2167,Mushumbi,-16.17,30.56,1,67,short_or_gappy
+ps_4a24d14934bc23cb,MDG,Maize,MGA,6567,Maniry,-24.5,44.82,0,67,short_or_gappy
+ps_4a41d12209364a58,SEN,Rice (imported),XOF,452,Sedhiou,12.71,-15.56,60,67,eligible
+ps_4a4cdbba2da7cb09,ZWE,Maize,ZWL,2188,Negande business centre,-17.19,28.19,0,67,short_or_gappy
+ps_4a4ec1d2a0ce9760,NER,Rice (imported),XOF,550,Badaguichiri,14.52,5.37,65,67,eligible
+ps_4a7e02488c119bde,MWI,Maize,MWK,763,Balaka Boma,-14.99,34.96,0,67,short_or_gappy
+ps_4a923ff7f077b576,ZWE,Maize,USD,722,Mandava,,,0,67,identity_review
+ps_4aaf9b81a582b7db,RWA,Rice (imported),RWF,1065,Kabacuzi,-2.47,29.58,29,67,short_or_gappy
+ps_4ac697f94dd036d4,FJI,Maize,FJD,6712,Rakiraki,-17.38,178.15,2,67,short_or_gappy
+ps_4b060a9a258e7994,DJI,Rice (imported),DJF,540,Tadjourah,11.79,42.88,70,67,eligible
+ps_4b0e69ab2f218759,COD,Maize,CDF,2274,Aru,2.86,30.82,0,0,short_or_gappy
+ps_4b5e42b6139dc4c7,SEN,Rice (imported),XOF,424,Louga,15.62,-16.22,70,67,eligible
+ps_4b628d93b02f0949,MLI,Maize,XOF,2013,Boni,15.08,-2.23,1,67,short_or_gappy
+ps_4b750ec56e7849c3,COD,Rice (imported),CDF,2268,Lusenda,-3.78,29.09,3,0,short_or_gappy
+ps_4b7a01e0eb97eae9,BEN,Rice (imported),XOF,1750,Sinendé,10.34,2.38,35,67,short_or_gappy
+ps_4bca99b7c144eb7c,MWI,Maize,MWK,2225,Kamuzu Road,-13.77,34.44,0,67,short_or_gappy
+ps_4bd0b2fe84f5ddea,BEN,Maize,XOF,1757,Natitingou,10.3,1.38,19,67,short_or_gappy
+ps_4bd188c0b6f960a2,RWA,Maize,RWF,2361,Kiyanzi,-2.35,30.76,15,67,short_or_gappy
+ps_4c591d8d646b7eea,SOM,Rice (imported),SOS,2106,Afmadow,0.51,42.07,6,67,short_or_gappy
+ps_4c61042485f71b4d,TCD,Rice (imported),XAF,235,Sarh,9.14,18.39,3,67,short_or_gappy
+ps_4c7c1a3782c0fa78,SOM,Rice (imported),SOS,1894,Beletweyne,4.74,45.2,45,67,short_or_gappy
+ps_4c843354093f36e5,KEN,Maize,KES,3249,Kakuma 4,3.74,34.81,0,67,short_or_gappy
+ps_4c923541dd0433fa,RWA,Rice (imported),RWF,2377,Karongi,-2.07,29.35,0,67,short_or_gappy
+ps_4c9c7ca0fbcc12be,DJI,Rice (imported),DJF,538,Dikhil,11.11,42.37,71,67,eligible
+ps_4cb343107286de58,RWA,Rice (imported),RWF,2373,Bubare,-1.6,30.25,0,67,short_or_gappy
+ps_4cc7ab62bd032997,SLE,Maize,SLL,1775,Moyamba,8.16,-12.44,30,67,currency_review
+ps_4d1d9302028c58d0,MWI,Maize,MWK,2225,Kamuzu Road,-13.77,34.44,0,67,short_or_gappy
+ps_4d27dc8f899f8263,NER,Rice (imported),XOF,544,Abalak,15.45,6.28,67,67,eligible
+ps_4d39a7308ee7edd2,GHA,Rice (imported),GHS,1739,Yendi,9.45,-0.01,0,67,short_or_gappy
+ps_4d58ecef42d47167,YEM,Rice (imported),YER,192,Aden City,12.79,45.02,71,0,insufficient_cpi
+ps_4d75381f4b382806,CIV,Maize,XOF,2809,Ouangolodougou,9.97,-5.15,0,67,short_or_gappy
+ps_4d8b93874a7f797f,ZWE,Maize,ZWL,5387,Mbuyanehanda (Zaka),-20.29,31.44,0,67,short_or_gappy
+ps_4d9f57827af452bc,MWI,Maize,MWK,2229,Bolero,-10.98,33.74,0,67,short_or_gappy
+ps_4dab9cc092d27b8f,MOZ,Rice (imported),MZN,2736,Govuro,-21.27,34.92,28,67,short_or_gappy
+ps_4dafbdb776aaf667,MLI,Maize,XOF,2020,Ouattagouna,15.18,0.72,10,67,short_or_gappy
+ps_4db1225378c3a884,ZWE,Maize,USD,2145,Plumtree town,,,0,67,identity_review
+ps_4db57699662f268a,ZWE,Maize,ZWL,726,Checheche,-20.19,32.62,0,67,short_or_gappy
+ps_4dbc44a3b9846e25,SOM,Rice (imported),SOS,1414,Bossaso,11.26,49.18,38,67,short_or_gappy
+ps_4dcc76e2d4aea509,ZWE,Maize,ZWL,5539,Masvingo Urban,-20.07,30.84,0,67,short_or_gappy
+ps_4de7416e4048138d,MWI,Maize,MWK,804,Nchalo,-16.27,34.87,0,67,short_or_gappy
+ps_4deaab0d71f81fec,COD,Rice (imported),CDF,2312,Mweso,-1.13,29.04,23,0,short_or_gappy
+ps_4ec62cae54b493c9,BFA,Rice (imported),XOF,3397,Titao,13.77,-2.07,71,67,eligible
+ps_4ef60c58f96c7120,MDG,Maize,MGA,7537,Maroalomainty,-25.2,46.19,0,67,short_or_gappy
+ps_4efab58fdb9c59f5,BFA,Rice (imported),XOF,3363,Bogandé,12.97,-0.14,15,67,short_or_gappy
+ps_4f3c4a5a5c83cada,MWI,Maize,MWK,2119,Chikweo,-14.77,35.67,0,67,short_or_gappy
+ps_4f61664432366c72,MLI,Rice (imported),XOF,1682,Kati,12.75,-8.07,71,67,eligible
+ps_4f659692e939f400,FJI,Maize,FJD,6711,Nausori,-18.03,178.53,2,67,short_or_gappy
+ps_4f80c670319f8905,ZWE,Maize,ZWL,5531,Chipinge Urban,-20.2,32.62,0,67,short_or_gappy
+ps_4f97bb0ebb66d24f,MOZ,Rice (imported),MZN,2750,Namuno,-13.62,38.82,14,67,short_or_gappy
+ps_4faf9493886f3ace,MOZ,Rice (imported),MZN,319,Lichinga,-13.31,35.24,60,67,eligible
+ps_4ffe4f6478b1adb5,MDG,Maize,MGA,6564,Belafike Haut,-24.3,44.67,0,67,short_or_gappy
+ps_5020e76dd261716d,MRT,Maize,MRU,1620,Mbagne,16.15,-13.78,0,67,short_or_gappy
+ps_502b50f270c8b943,GIN,Maize,GNF,1770,Kissidougou,9.19,-10.11,65,67,eligible
+ps_507dd4ba1f975695,TCD,Rice (imported),XAF,4498,Faya,17.92,19.11,15,67,short_or_gappy
+ps_50bb10e9d0582b90,MLI,Rice (imported),XOF,890,Magnambougou,12.62,-7.95,56,67,eligible
+ps_50f1b055555de224,GIN,Rice (imported),GNF,1574,Koundara,12.48,-13.3,44,67,short_or_gappy
+ps_50f4f8d1eff995bd,MWI,Maize,MWK,830,Migowi,-15.72,35.68,0,67,short_or_gappy
+ps_50ffe25de87b2020,ZWE,Maize,ZWL,2182,Mabasa,-20.15,30.09,0,67,short_or_gappy
+ps_510f7d3a219944b2,MWI,Maize,MWK,2236,Ulongwe,-14.85,35.17,0,67,short_or_gappy
+ps_513394d631bfb541,ZWE,Maize,USD,2172,Chimhanda Business Centre,-16.63,32.14,6,67,short_or_gappy
+ps_51781439de0ad312,MLI,Maize,XOF,860,Bandiagara,14.35,-3.61,31,67,short_or_gappy
+ps_517e0b66a1cc5af0,TLS,Maize,USD,4153,Ainaro,-8.99,125.5,21,67,short_or_gappy
+ps_51cfacff99d57814,NER,Maize,XOF,603,Matameye,13.42,8.47,71,67,eligible
+ps_51e922c8e78dc281,MWI,Maize,MWK,823,Thondwe,-15.49,35.24,0,67,short_or_gappy
+ps_51e94336c8fad720,GNB,Rice (imported),XOF,227,Bissau-Bandim,11.85,-15.6,70,67,eligible
+ps_51fb485120512915,BFA,Rice (imported),XOF,3380,Kombissiri,12.06,-1.34,25,67,short_or_gappy
+ps_5224c2955faa6bf5,TCD,Rice (imported),XAF,2299,Mandelia,11.73,15.24,31,67,short_or_gappy
+ps_523bf6fecd8beb6e,KEN,Maize,KES,3248,Kakuma 2,3.75,34.82,0,67,short_or_gappy
+ps_526902b594cd3f6f,SOM,Rice (imported),SOS,1417,Gaalkacyo,6.77,47.42,0,67,short_or_gappy
+ps_527aa8763be876fe,CAF,Maize,XAF,2382,Bayanga,2.91,16.27,23,67,short_or_gappy
+ps_527b1e51f771df93,MDG,Maize,MGA,6850,Ebelo,-24.48,46.03,0,67,short_or_gappy
+ps_52827e250d71c0da,GNB,Maize,XOF,3106,Bolama,11.58,-15.48,2,67,short_or_gappy
+ps_52e04e745aed1492,COD,Maize,CDF,147,Uvira,-3.41,29.14,0,0,short_or_gappy
+ps_52ea90e9c61cb140,RWA,Maize,RWF,1065,Kabacuzi,-2.47,29.58,26,67,short_or_gappy
+ps_52f218d39d2ed2d2,MLI,Rice (imported),XOF,872,Djikoroni,12.6,-8.01,56,67,eligible
+ps_53006b2d4f43fa43,NER,Maize,XOF,546,Agadez Commune,16.97,7.99,68,67,eligible
+ps_5343edb96dab8e7f,GNB,Rice (imported),XOF,4588,Contuboel,12.38,-14.56,26,67,short_or_gappy
+ps_53706a4c52f859bb,SOM,Rice (imported),SOS,1894,Beletweyne,4.74,45.2,0,67,short_or_gappy
+ps_537bddb97f19a269,BEN,Rice (imported),XOF,2554,Azowlissè,6.67,2.49,41,67,short_or_gappy
+ps_53a0594c13a3129e,CAF,Maize,XAF,2220,Ndélé,8.41,20.65,41,67,short_or_gappy
+ps_53bdd889211d18d8,RWA,Maize,RWF,2355,Gihembe (Camp),-1.6,30.08,0,67,short_or_gappy
+ps_53d03039a535480d,RWA,Rice (imported),RWF,2371,Kigeme (Camp),-2.48,29.52,0,67,short_or_gappy
+ps_53dfe942f4f22d0c,ZWE,Maize,ZWL,5425,Gokwe,-18.22,28.95,0,67,short_or_gappy
+ps_53eb64b8e100c17f,ZWE,Maize,USD,2179,Tsholotsho Business Centre,-19.77,27.75,7,67,short_or_gappy
+ps_53ef4e4922d031b8,MLI,Rice (imported),XOF,880,Kayes Plateau,14.44,-11.43,60,67,eligible
+ps_5410ea08e5a40505,MWI,Maize,MWK,2192,Nkhate,-16.15,34.96,0,67,short_or_gappy
+ps_543bdd5df14d2a19,NER,Rice (imported),XOF,629,Nguel Kolo,13.32,12.62,12,67,short_or_gappy
+ps_5462cd3c3f59c0b6,MWI,Maize,MWK,794,Mpamba,-11.55,34.19,0,67,short_or_gappy
+ps_546db69dbe98bb37,MLI,Maize,XOF,876,Faladié,12.58,-7.95,71,67,eligible
+ps_54a411ee5701b0f4,MDG,Maize,MGA,6571,Marosavoa,-23.29,44.36,0,67,short_or_gappy
+ps_54b1bac930444c47,TCD,Rice (imported),XAF,2713,Guereda,14.52,22.09,43,67,short_or_gappy
+ps_54c623e792e4f709,MWI,Maize,MWK,2224,Golomoti,-14.43,34.59,0,67,short_or_gappy
+ps_550df566b001cd6c,MOZ,Rice (imported),MZN,2735,Gondola,-19.09,33.66,17,67,short_or_gappy
+ps_554bc80df7893666,COD,Rice (imported),CDF,1650,Butembo,-0.08,28.77,7,0,short_or_gappy
+ps_556d6c1ecb797e66,TCD,Rice (imported),XAF,2707,Am-Zoer,14.22,21.39,41,67,short_or_gappy
+ps_55af64510cf64b82,MDG,Rice (imported),MGA,737,Amboasary Sud,-25.04,46.38,0,67,short_or_gappy
+ps_55bac0cdc250939a,MWI,Maize,MWK,792,Mkanda,-13.52,32.95,0,67,short_or_gappy
+ps_55c79854ca344e34,GHA,Maize,GHS,210,Tema,5.62,-0.02,0,67,short_or_gappy
+ps_55e3526ad257c2d7,MDG,Maize,MGA,7200,Beantake,-23.79,44.31,0,67,short_or_gappy
+ps_5628b73214444ef4,FJI,Maize,FJD,6716,Tavua,-17.44,177.87,1,67,short_or_gappy
+ps_565dc1255bbde9a4,MOZ,Rice (imported),MZN,2743,Manhica,-25.3,32.81,4,67,short_or_gappy
+ps_5664598827468289,MDG,Maize,MGA,736,Ambovombe-androy,-25.18,46.09,0,67,short_or_gappy
+ps_56741c8f10c80eb0,GIN,Maize,GNF,2051,Macenta,8.54,-9.47,65,67,eligible
+ps_56968e0f2753bb10,NER,Maize,XOF,601,Mangaize,14.68,1.95,68,67,eligible
+ps_56b000d9b15e1e1a,RWA,Rice (imported),RWF,2371,Kigeme (Camp),-2.48,29.52,11,67,short_or_gappy
+ps_56d936d9515b2ee4,BEN,Rice (imported),XOF,1749,Banikoara,11.29,2.44,38,67,short_or_gappy
+ps_56de7c4678c022bd,BFA,Rice (imported),XOF,135,Gorom Gorom,14.44,-0.24,31,67,short_or_gappy
+ps_572da259ba85079c,MLI,Rice (imported),XOF,2516,Adjelhoc,18.44,1.41,26,67,short_or_gappy
+ps_5788b487a9071bfa,MWI,Maize,MWK,2125,Kamsonga,-13.28,33.8,0,67,short_or_gappy
+ps_579a8a50fb1eb09f,NER,Rice (imported),XOF,551,Bakin Birgi,14.26,8.79,25,67,short_or_gappy
+ps_5894b02b96f09888,ZWE,Maize,ZWL,5404,Magarage,-21.12,31.41,0,67,short_or_gappy
+ps_58b31f58d37d4b0e,TCD,Rice (imported),XAF,2716,Massaguet,12.48,15.44,30,67,short_or_gappy
+ps_58b523e9406d158b,MDG,Maize,MGA,6572,Masiaboay,-23.9,44.46,0,67,short_or_gappy
+ps_58bf2115dd2b7faa,RWA,Maize,RWF,1068,Kabuga,-2.69,29.85,39,67,short_or_gappy
+ps_58d8158f2c9d2701,MDG,Rice (imported),MGA,6571,Marosavoa,-23.29,44.36,0,67,short_or_gappy
+ps_58e28233cf141d7a,NER,Maize,XOF,602,Maradi Commune,13.5,7.1,71,67,eligible
+ps_58f6417d8c09a884,GNB,Maize,XOF,4573,Cacine,11.13,-15.02,10,67,short_or_gappy
+ps_592114ea853e2e98,MWI,Maize,MWK,1710,Chamama,-12.93,33.8,12,67,short_or_gappy
+ps_595298865723b570,BEN,Rice (imported),XOF,2559,Kpedekpo,7.23,2.5,43,67,short_or_gappy
+ps_59637126c4881b37,MLI,Maize,XOF,2014,Bourem,16.95,-0.35,13,67,short_or_gappy
+ps_5977eec68594f2bf,COD,Maize,CDF,152,Goma,-1.68,29.22,38,0,short_or_gappy
+ps_59b37cdf7fe761b5,COD,Maize,CDF,2276,Mashala,-5.14,22.91,0,0,short_or_gappy
+ps_59cd3be250a3139c,NER,Maize,XOF,623,Tounfafi,14.29,6.42,65,67,eligible
+ps_59ce28edc079892d,MRT,Rice (imported),MRU,1620,Mbagne,16.15,-13.78,0,67,short_or_gappy
+ps_5a2cb0eb524a2484,ZWE,Maize,ZWL,2190,Mola,-16.93,28.3,0,67,short_or_gappy
+ps_5a2df4c3876765f8,MOZ,Rice (imported),MZN,2729,Changara,-16.96,32.92,12,67,short_or_gappy
+ps_5a33e44df482791f,RWA,Maize,RWF,1068,Kabuga,-2.69,29.85,0,67,short_or_gappy
+ps_5a553b6c641cac74,NER,Maize,XOF,594,Konni,13.79,5.25,63,67,eligible
+ps_5ab589b509e34e9d,COD,Maize,CDF,145,Lubumbashi,-11.67,27.47,23,0,short_or_gappy
+ps_5b064f005b257bc6,ZWE,Maize,USD,2171,Rushinga Growth Point,-16.64,32.02,7,67,short_or_gappy
+ps_5b28eda857421a16,ZWE,Maize,ZWL,5482,Mbizo Extension,-18.54,29.5,0,67,short_or_gappy
+ps_5b2943259dd51991,TLS,Maize,USD,4155,Ermera,-8.73,125.43,26,67,short_or_gappy
+ps_5b9de135f16c911c,BEN,Rice (imported),XOF,1757,Natitingou,10.3,1.38,53,67,eligible
+ps_5bc8ab9f873e060c,MWI,Maize,MWK,795,Mponela,-13.52,33.72,0,67,short_or_gappy
+ps_5bde919cc3a6d6d9,MWI,Maize,MWK,782,Liwonde,-15.07,35.23,0,67,short_or_gappy
+ps_5be0517585101ecb,SEN,Rice (imported),XOF,430,Mpal,15.91,-16.26,60,67,eligible
+ps_5c034dd21d86e5c9,MWI,Maize,MWK,2133,Nserema,-14.72,35.55,0,67,short_or_gappy
+ps_5c1984b0cd4a2286,RWA,Rice (imported),RWF,2368,Mahama (Camp),-2.31,30.84,0,67,short_or_gappy
+ps_5c4dc460c1daa575,GNB,Rice (imported),XOF,4576,Bigene,12.44,-15.54,28,67,short_or_gappy
+ps_5c54a8d564137f66,GNB,Rice (imported),XOF,4582,Uno,11.25,-16.17,28,67,short_or_gappy
+ps_5c64092861ff3854,SEN,Rice (imported),XOF,411,Diakhao,14.47,-16.3,54,67,eligible
+ps_5c68151e5da0dfbb,MLI,Maize,XOF,882,Koulikoro Gare,12.89,-7.54,71,67,eligible
+ps_5c820baa951e1692,NER,Rice (imported),XOF,590,Katako,13.52,2.12,71,67,eligible
+ps_5c88f4faba9e1d79,KEN,Maize,KES,4627,Kibra (Nairobi),-1.32,36.78,0,67,short_or_gappy
+ps_5c95abc719c8ac28,MLI,Maize,XOF,250,Kidal,18.44,1.41,26,67,short_or_gappy
+ps_5caf0b4682289c18,SEN,Rice (imported),XOF,454,Dodel,16.49,-14.43,1,67,short_or_gappy
+ps_5cc6e67579ae4d68,ZWE,Maize,ZWL,5385,Chirorwe Business Centre (Gutu),-19.53,31.54,0,67,short_or_gappy
+ps_5cd047e59750584c,MLI,Rice (imported),XOF,2517,Amachach,18.44,1.41,39,67,short_or_gappy
+ps_5cd8c997a5421257,ZWE,Maize,ZWL,5537,Harare South,-17.82,31.06,0,67,short_or_gappy
+ps_5cfffa624f2c452b,GHA,Rice (imported),GHS,209,Accra,5.55,-0.22,0,67,short_or_gappy
+ps_5d131373c073f0dd,COD,Maize,CDF,3219,Luiza Centre,-7.2,22.4,0,0,short_or_gappy
+ps_5d515e2c29797d08,MWI,Maize,MWK,787,Mangochi Boma,-14.48,35.26,0,67,short_or_gappy
+ps_5d54647ffba60ea4,MWI,Maize,MWK,767,Bvumbwe,-15.93,35.08,0,67,short_or_gappy
+ps_5d60bc7f90ac0232,GMB,Maize,GMD,284,Kaur Wharf Town,13.7,-15.32,66,67,eligible
+ps_5dca981ba9a2e22f,ZWE,Maize,USD,2154,Saint Joseph,-21.25,28.27,1,67,short_or_gappy
+ps_5e0f54f63f4d79fb,YEM,Rice (imported),YER,1933,Sayoun City,15.95,48.79,71,0,insufficient_cpi
+ps_5e33c38c4ec608f3,ZWE,Maize,USD,2160,Kotwa,-16.99,32.67,8,67,short_or_gappy
+ps_5e6b6038be62de97,NER,Rice (imported),XOF,568,Dungass,13.06,9.34,68,67,eligible
+ps_5e71a90d32be1ff8,ZWE,Maize,ZWL,5591,Gonye,-18.9,28.75,0,67,short_or_gappy
+ps_5eb1272439a4d6d5,GIN,Maize,GNF,358,Grand marché (Nzerekore),7.75,-8.82,66,67,eligible
+ps_5eb64c25d5b1ef1e,SEN,Rice (imported),XOF,415,Gossas,14.5,-16.23,48,67,eligible
+ps_5ebb7bd904fc1c59,TCD,Maize,XAF,236,Gore,7.92,16.63,1,67,short_or_gappy
+ps_5ed42a7bccefaa5b,COD,Maize,CDF,150,Nyawera,-2.51,28.86,13,0,short_or_gappy
+ps_5f4399e8640bae6a,NER,Rice (imported),XOF,543,Abala,14.94,3.43,63,67,eligible
+ps_5f52a09ce2a2164c,MLI,Rice (imported),XOF,3635,Diguiciré,14.67,-5.07,5,67,short_or_gappy
+ps_5f6837a9a3c4007d,SEN,Rice (imported),XOF,697,N'Doffane,13.92,-15.93,60,67,eligible
+ps_5f6912a2fb8d7be7,SLE,Rice (imported),SLL,1774,Bonthe,7.53,-12.5,71,67,currency_review
+ps_5f804a0988b9adfe,GMB,Maize,GMD,914,Soma,13.43,-15.53,60,67,eligible
+ps_5fa16ac920101929,MLI,Rice (imported),XOF,881,Kita,13.03,-9.49,71,67,eligible
+ps_5fac75728337c654,COD,Maize,CDF,148,Kabalo,-6.05,26.92,27,0,short_or_gappy
+ps_5fb04a06921ae47b,RWA,Rice (imported),RWF,2374,Mugera,-1.6,30.28,0,67,short_or_gappy
+ps_5fcd2c9d0319810f,RWA,Rice (imported),RWF,1086,Mulindi,-1.95,30.06,3,67,short_or_gappy
+ps_5feea856468fc23f,GMB,Maize,GMD,920,Wassu,13.68,-14.88,32,67,short_or_gappy
+ps_5fef99d2c645da19,NER,Maize,XOF,576,Garhanga,14.56,5.76,6,67,short_or_gappy
+ps_601ed8e7fa0720c8,MLI,Rice (imported),XOF,869,Dioro,12.83,-6.5,4,67,short_or_gappy
+ps_60596e9680b3a72c,TCD,Rice (imported),XAF,2301,Amdam,12.76,20.47,11,67,short_or_gappy
+ps_607360339de372f0,COD,Maize,CDF,1649,Gbadolite,4.28,21.02,0,0,short_or_gappy
+ps_609385c0a09662a7,SOM,Rice (imported),SOS,1420,Qardho,9.5,49.09,0,67,short_or_gappy
+ps_60a0dc005f3092b5,SEN,Rice (imported),XOF,1544,Missirah,13.68,-16.5,56,67,eligible
+ps_60a689cc72c32545,RWA,Rice (imported),RWF,2367,Mugombwa (Camp),-2.67,29.85,0,67,short_or_gappy
+ps_60ae909b2c513e27,MWI,Maize,MWK,764,Bangula,-16.57,35.12,0,67,short_or_gappy
+ps_60b80c20e3d8d248,MLI,Rice (imported),XOF,884,Koumantou,11.41,-6.85,65,67,eligible
+ps_60c9276214bc2f1d,ZWE,Maize,ZWL,5477,Mahombekombe,-16.53,28.78,0,67,short_or_gappy
+ps_611f757f6514402c,NER,Maize,XOF,578,Gotheye,13.86,1.57,65,67,eligible
+ps_6176df106633de9a,MDG,Maize,MGA,6853,Farafangana,-22.82,47.83,0,67,short_or_gappy
+ps_617e4c5fcf1d49b9,GNB,Rice (imported),XOF,4578,Mansaba,12.29,-15.17,28,67,short_or_gappy
+ps_619482710f6bb29b,MWI,Maize,MWK,2234,Mbela,-14.91,35.06,0,67,short_or_gappy
+ps_61d1b9c77d39f8ec,ZWE,Maize,USD,713,Bindura,-17.3,31.33,8,67,short_or_gappy
+ps_620196a79a317d95,MDG,Rice (imported),MGA,6864,Nosy Varika,-20.58,48.53,0,67,short_or_gappy
+ps_620c96f1b2d3751c,MLI,Rice (imported),XOF,2028,Hombori,15.28,-1.7,62,67,eligible
+ps_62184b0074eca55f,CIV,Maize,XOF,2808,Boundiali,9.52,-6.48,0,67,short_or_gappy
+ps_62273da76eaf4861,MWI,Maize,MWK,2194,Ntowe,-17.09,35.22,4,67,short_or_gappy
+ps_6248991758ea75a4,TCD,Rice (imported),XAF,2280,Oum Hadjer,,,0,67,identity_review
+ps_62aaead6ca79dfcd,COD,Maize,CDF,2417,Kamako,-7.24,20.89,0,0,short_or_gappy
+ps_62ba1d33f4cdb83e,MLI,Maize,XOF,875,Fadjiguila,12.65,-8.0,71,67,eligible
+ps_62f0a4d8f096f237,NER,Maize,XOF,596,Koundoumaoua,13.66,8.36,67,67,eligible
+ps_62f9d16ed471300b,ZWE,Maize,ZWL,5553,Siabuwa,-17.47,28.05,0,67,short_or_gappy
+ps_6327987050725a1b,CAF,Maize,XAF,1790,Kaga-Bandoro,7.0,19.18,60,67,eligible
+ps_638ddca3984f8507,CAF,Maize,XAF,2383,Ippy,6.26,21.2,16,67,short_or_gappy
+ps_63bf6f6624cf2d0a,RWA,Maize,RWF,2377,Karongi,-2.07,29.35,0,67,short_or_gappy
+ps_63d03a4147d32bbd,MOZ,Rice (imported),MZN,2726,Buzi,-19.89,34.59,4,67,short_or_gappy
+ps_63eb862c97915dce,GHA,Rice (imported),GHS,222,Wa,10.05,-2.48,0,67,short_or_gappy
+ps_64125314b5b73bd5,MWI,Maize,MWK,765,Bembeke turn off,-14.4,34.39,6,67,short_or_gappy
+ps_641bb49021b00600,COD,Rice (imported),CDF,1610,Dungu,-11.08,24.51,0,0,short_or_gappy
+ps_642eb5f2f0b06593,MOZ,Rice (imported),MZN,2725,Boane,-26.04,32.33,4,67,short_or_gappy
+ps_644fe466b381e212,COD,Maize,CDF,2315,Banga Lubaka,-5.46,20.47,3,0,short_or_gappy
+ps_6484cc373f264ed3,SEN,Rice (imported),XOF,455,Saint-Maur,12.58,-16.27,60,67,eligible
+ps_64929d0610ef30cd,MWI,Maize,MWK,2134,Songani,-15.32,35.39,0,67,short_or_gappy
+ps_649c5a86970236ac,MDG,Rice (imported),MGA,7204,Mahabo,-24.6,46.26,0,67,short_or_gappy
+ps_6505f261253c0de0,COD,Maize,CDF,2668,Centrale,-6.05,26.92,0,0,short_or_gappy
+ps_651314c7e631ce7e,RWA,Rice (imported),RWF,2365,Munini,-2.31,30.82,2,67,short_or_gappy
+ps_651a162c743173b6,CAF,Maize,XAF,2082,Sibut,5.73,19.08,47,67,short_or_gappy
+ps_6539c1cdd09f948f,MWI,Maize,MWK,2191,Mbonechela,-14.89,35.48,0,67,short_or_gappy
+ps_6581db44ebeb0cec,MOZ,Rice (imported),MZN,317,Chokwe,-24.53,32.98,40,67,short_or_gappy
+ps_65969a5d70c35d17,SOM,Rice (imported),SLS,1413,Borama,9.94,43.18,0,67,currency_review
+ps_65a8c3fd2718e3bf,NER,Maize,XOF,579,Goudoumaria,13.71,11.19,6,67,short_or_gappy
+ps_65ab5e5a4ae0e0d3,MDG,Rice (imported),MGA,735,Tsihombe,-25.32,45.48,0,67,short_or_gappy
+ps_65b54e1e2d2b3716,NER,Rice (imported),XOF,616,Tchadoua,13.55,7.45,68,67,eligible
+ps_65be0832b422adba,TCD,Rice (imported),XAF,229,Bol,13.5,14.68,51,67,eligible
+ps_65f57ea5d746c694,MDG,Maize,MGA,7859,Marotsiraka,-24.28,45.99,0,67,short_or_gappy
+ps_65fd54fea2c91dc5,MWI,Maize,MWK,764,Bangula,-16.57,35.12,0,67,short_or_gappy
+ps_66056c5c53b72c6f,ZWE,Maize,USD,717,Gwanda town,-20.94,29.01,5,67,short_or_gappy
+ps_661c6d53b815986d,TCD,Maize,XAF,233,Moussoro,13.64,16.49,36,67,short_or_gappy
+ps_6626c7fadec34778,MDG,Rice (imported),MGA,6560,Amboropotsy,-24.8,44.8,0,67,short_or_gappy
+ps_6661b6ec3dc27a91,YEM,Rice (imported),YER,1940,Zungubar City,13.13,45.38,71,0,insufficient_cpi
+ps_66733dfb283e9714,KEN,Maize,KES,3356,Garissa town (Garissa),-0.46,39.64,0,67,short_or_gappy
+ps_6682a4f34e87b59c,GNB,Maize,XOF,4581,Fulacunda,11.77,-15.17,1,67,short_or_gappy
+ps_6688f017d931ae60,MLI,Maize,XOF,2035,Douekire,16.57,-3.37,5,67,short_or_gappy
+ps_66acba309b74174d,ZWE,Maize,ZWL,5538,Marondera CBD,-18.19,31.55,0,67,short_or_gappy
+ps_66c6c2199c38bd1c,MLI,Rice (imported),XOF,2036,Gounanbougou,15.95,-3.58,3,67,short_or_gappy
+ps_66c7512063e930a8,MRT,Maize,MRU,1614,Barkéol,16.64,-12.5,0,67,short_or_gappy
+ps_66e1397e9c60c1d6,BEN,Rice (imported),XOF,1755,Kérou,10.83,2.11,40,67,short_or_gappy
+ps_66f71e0085db1edd,NER,Maize,XOF,557,Bouza,14.42,6.04,60,67,eligible
+ps_6716a1b43f4462c1,NER,Rice (imported),XOF,613,Tahoua Commune,14.89,5.27,47,67,short_or_gappy
+ps_67815af0f5e96694,MDG,Rice (imported),MGA,6567,Maniry,-24.5,44.82,0,67,short_or_gappy
+ps_67d39e3a3ceadf50,NER,Maize,XOF,543,Abala,14.94,3.43,62,67,eligible
+ps_67e36d2b1ac07b58,COD,Maize,CDF,2673,Pongo,-6.06,26.94,8,0,short_or_gappy
+ps_6829ad596d3f135b,GMB,Maize,GMD,3736,Fatoto,13.4,-13.89,32,67,short_or_gappy
+ps_685deaf011670ab9,MLI,Rice (imported),XOF,1816,Yorosso,12.36,-4.78,71,67,eligible
+ps_68640b6b1bce5374,GHA,Rice (imported),GHS,210,Tema,5.62,-0.02,0,67,short_or_gappy
+ps_68800ae0f5a2d92e,MLI,Rice (imported),XOF,2037,Goundam,16.42,-3.66,12,67,short_or_gappy
+ps_68a76e22309f1f8d,MWI,Maize,MWK,808,Nkhatabay Boma,-11.61,34.3,0,67,short_or_gappy
+ps_690ad3addff18547,GIN,Rice (imported),GNF,1770,Kissidougou,9.19,-10.11,66,67,eligible
+ps_690dfe119a489621,MWI,Maize,MWK,2227,Euthini,-11.45,33.42,0,67,short_or_gappy
+ps_691d82fb094b9189,TLS,Maize,USD,3770,Liquica,-8.59,125.33,28,67,short_or_gappy
+ps_693c587cbc537406,SEN,Rice (imported),XOF,449,Touba Toul,14.82,-16.67,59,67,eligible
+ps_69543bc76faf4aec,MWI,Maize,MWK,2118,Uliwa,-10.45,34.21,0,67,short_or_gappy
+ps_696454e84814dea5,BFA,Rice (imported),XOF,131,Diebougou,10.97,-3.25,31,67,short_or_gappy
+ps_697a5a91a6cf51fb,COD,Rice (imported),CDF,3036,Alanine,-1.66,29.2,0,0,short_or_gappy
+ps_699fdd62fdf80cf1,ZWE,Maize,USD,2142,Nyele,-20.28,27.69,1,67,short_or_gappy
+ps_69c73161f9ae4b09,MOZ,Rice (imported),MZN,323,Pemba,-12.96,40.51,44,67,short_or_gappy
+ps_69fad5802881d9b1,NER,Maize,XOF,610,Sabon Machi,13.99,6.59,68,67,eligible
+ps_6a04e2bd4080cdeb,RWA,Maize,RWF,2371,Kigeme (Camp),-2.48,29.52,0,67,short_or_gappy
+ps_6a1c3cf0eacce67a,YEM,Rice (imported),YER,199,Taiz City,13.58,44.02,71,0,insufficient_cpi
+ps_6a468f0501f430b8,COD,Maize,CDF,1650,Butembo,-0.08,28.77,7,0,short_or_gappy
+ps_6a63252bfdc9eca5,RWA,Rice (imported),RWF,2377,Karongi,-2.07,29.35,0,67,short_or_gappy
+ps_6aa2370f7a74701f,BFA,Rice (imported),XOF,136,Gourcy,13.21,-2.36,32,67,short_or_gappy
+ps_6aa56f10acdd78d5,NER,Maize,XOF,604,Mayahi,13.96,7.67,70,67,eligible
+ps_6aab6f400481b870,SEN,Rice (imported),XOF,440,Saint-Louis,16.02,-16.49,71,67,eligible
+ps_6ab04a940633e11d,MLI,Maize,XOF,2025,Diondiori,14.92,-4.59,4,67,short_or_gappy
+ps_6adc444d508f0738,ZWE,Maize,USD,2147,Brunaperg,-21.16,28.03,1,67,short_or_gappy
+ps_6aff3e95bec2eae9,SLE,Rice (imported),SLL,1776,Bombali,9.25,-12.16,71,67,currency_review
+ps_6b1bfa9aa4330ff1,MDG,Maize,MGA,7201,Ankazombalala,-23.59,44.69,0,67,short_or_gappy
+ps_6b265dd84b812c94,GMB,Maize,GMD,282,Essau / Barra,13.48,-16.55,32,67,short_or_gappy
+ps_6b7afdbd339f187d,COD,Maize,CDF,2669,Katutu,-6.22,26.35,0,0,short_or_gappy
+ps_6bd45b157c8bd01b,GIN,Maize,GNF,2050,Beyla,8.69,-8.64,65,67,eligible
+ps_6c513f0b65693b7a,MLI,Rice (imported),XOF,2019,Ouani,16.72,-0.26,6,67,short_or_gappy
+ps_6c55e06f55e6d824,ZWE,Maize,USD,2163,Nyamapanda,-16.96,32.86,3,67,short_or_gappy
+ps_6c667ffd47ae2285,TCD,Rice (imported),XAF,1964,Bongor,10.28,15.39,3,67,short_or_gappy
+ps_6ca92d461e1b2717,MWI,Maize,MWK,2123,Chitakale,-16.01,35.49,0,67,short_or_gappy
+ps_6cadaaf68e498d96,KEN,Maize,KES,3251,Kakuma 3,3.77,34.82,0,67,short_or_gappy
+ps_6cb6487d9de1a1c8,GHA,Rice (imported),GHS,212,Koforidua,6.08,-0.25,0,67,short_or_gappy
+ps_6d01b9effb6078af,RWA,Rice (imported),RWF,2379,Kivuruga,-2.16,29.39,41,67,short_or_gappy
+ps_6d33f79a351efcf7,COD,Maize,CDF,2277,Kajiba,-5.69,22.99,14,0,short_or_gappy
+ps_6d6b5b108d218fc9,SOM,Rice (imported),SOS,2104,Karaan,2.07,45.39,0,67,short_or_gappy
+ps_6d7570f496b2d0e4,MWI,Maize,MWK,2115,Nsungwi,-13.53,33.46,0,67,short_or_gappy
+ps_6d7612da098c96c9,MWI,Maize,MWK,796,Mtakataka,-14.23,34.52,6,67,short_or_gappy
+ps_6d92de5865c041a7,NER,Rice (imported),XOF,557,Bouza,14.42,6.04,63,67,eligible
+ps_6da2f8b336e5a7e6,MLI,Maize,XOF,1816,Yorosso,12.36,-4.78,71,67,eligible
+ps_6db1a21d15458170,SOM,Rice (imported),SOS,2098,Eyl,7.98,49.82,34,67,short_or_gappy
+ps_6e1c9343deefdad0,FJI,Maize,FJD,6707,Ba,-17.54,177.69,2,67,short_or_gappy
+ps_6e24ca73e8c2ca44,RWA,Maize,RWF,2357,Kageyo,-1.6,30.08,0,67,short_or_gappy
+ps_6e2852bcaad10605,GMB,Maize,GMD,918,Sare Bojo,13.32,-14.53,32,67,short_or_gappy
+ps_6e51682c2512dab8,CAF,Maize,XAF,2068,Zemio,5.02,25.13,16,67,short_or_gappy
+ps_6e81b14aecaba1ef,TLS,Maize,USD,4156,SAR-Oecusse,-9.2,124.35,23,67,short_or_gappy
+ps_6e9b022a2c26c538,MDG,Rice (imported),MGA,4640,Fotadrevo,-24.05,45.02,0,67,short_or_gappy
+ps_6f10237e05b13514,MWI,Maize,MWK,2128,Marka,-17.12,35.23,0,67,short_or_gappy
+ps_6f308ecaa5061af4,GNB,Maize,XOF,3099,Catio,11.28,-15.26,2,67,short_or_gappy
+ps_6fd30044f315e246,MLI,Maize,XOF,904,Sikasso Médine,11.31,-5.67,71,67,eligible
+ps_6fdb3c1926007820,COD,Maize,CDF,3215,Kamonia,-6.88,20.92,0,0,short_or_gappy
+ps_6fe042b57aac44be,KEN,Maize,KES,4629,Mukuru (Nairobi),-1.3,36.88,0,67,short_or_gappy
+ps_6feeecb9d09bcf08,MDG,Rice (imported),MGA,6563,Ankilimivory,-24.47,44.97,0,67,short_or_gappy
+ps_70169aa00c98092d,MWI,Maize,MWK,778,Jali,-15.5,35.47,0,67,short_or_gappy
+ps_7051f72942c355e8,MLI,Maize,XOF,1814,Kolokani,13.58,-8.03,67,67,eligible
+ps_705ddfa1d66804c8,TGO,Rice (imported),XOF,2661,Cinkassé,11.1,0.02,63,67,eligible
+ps_70a7797eda481a82,GIN,Maize,GNF,1571,Conakry-Madina,9.54,-13.66,63,67,eligible
+ps_70b619385219577f,SEN,Rice (imported),XOF,432,Ndindy,14.88,-16.22,43,67,short_or_gappy
+ps_712014313e9c5a52,SOM,Rice (imported),SOS,2110,Baidoa,3.12,43.65,45,67,short_or_gappy
+ps_713460dd4152d622,MLI,Maize,XOF,2516,Adjelhoc,18.44,1.41,1,67,short_or_gappy
+ps_7136ff1b9bb8ab76,RWA,Maize,RWF,2380,Gatunda,-2.74,29.85,24,67,short_or_gappy
+ps_716eb3143f2240a1,TCD,Rice (imported),XAF,232,Moundou,8.57,16.08,4,67,short_or_gappy
+ps_7181a13ac4b317a4,MRT,Rice (imported),MRU,1613,Atar,20.51,-13.05,6,67,short_or_gappy
+ps_719c745135bacff2,ZWE,Maize,USD,2185,Vhugwi,-20.48,30.18,1,67,short_or_gappy
+ps_71a45e876bb11d2d,MRT,Maize,MRU,1626,Ouadane,20.93,-11.62,0,67,short_or_gappy
+ps_71e7120277ecd5fd,RWA,Maize,RWF,2372,Nyabiheke (Camp),-1.6,30.26,42,67,short_or_gappy
+ps_72198b8aab3d08d7,GNB,Rice (imported),XOF,4598,Nhacra,11.96,-15.54,27,67,short_or_gappy
+ps_724f9be0e348ef9d,COD,Maize,CDF,2672,Ngwena gare,-6.4,26.72,0,0,short_or_gappy
+ps_7288a672abe7669e,CIV,Maize,XOF,1807,Korhogo,9.46,-5.63,0,67,short_or_gappy
+ps_72e269805edf9ba9,RWA,Maize,RWF,1057,Gasarenda,-2.51,29.48,0,67,short_or_gappy
+ps_72ea5f9eed0cc8b1,MOZ,Rice (imported),MZN,316,Beira,-19.84,34.84,40,67,short_or_gappy
+ps_730be23ea66bb317,ZWE,Maize,USD,730,Hwange Town Bus Terminus,-18.37,26.48,16,67,short_or_gappy
+ps_7323dd6ec4d70aee,NER,Maize,XOF,564,Dogon Kiria,14.06,4.35,35,67,short_or_gappy
+ps_732d1db6f153fa0d,RWA,Rice (imported),RWF,1060,Gatore,-2.28,30.59,15,67,short_or_gappy
+ps_7355810f6db6e01b,TCD,Rice (imported),XAF,2295,Massakory,13.0,15.73,32,67,short_or_gappy
+ps_7357ef66cda81dc6,COD,Maize,CDF,2267,Kamalenga,-6.46,20.79,16,0,short_or_gappy
+ps_735f251dcce8856c,MDG,Maize,MGA,7205,Ambatomivary,-23.84,45.57,0,67,short_or_gappy
+ps_73620d481876d615,NER,Rice (imported),XOF,565,Dogondoutchi,13.64,4.03,69,67,eligible
+ps_73806bd33109f85b,MWI,Maize,MWK,2191,Mbonechela,-14.89,35.48,0,67,short_or_gappy
+ps_7380d8d786570cad,MLI,Maize,XOF,909,Touna,13.12,-5.83,66,67,eligible
+ps_73a49516633f6d54,COD,Maize,CDF,2274,Aru,2.86,30.82,5,0,short_or_gappy
+ps_73ae01d2a5176e7a,MDG,Rice (imported),MGA,6576,Beheloka,-23.91,43.68,0,67,short_or_gappy
+ps_73af36124d831b55,NER,Rice (imported),XOF,567,Dosso Commune,13.05,3.19,70,67,eligible
+ps_73c925d1033434b8,MLI,Rice (imported),XOF,883,Koulogon,13.74,-3.63,50,67,eligible
+ps_73d4894225b7c458,MWI,Maize,MWK,833,Tsangano turnoff,-14.82,34.63,0,67,short_or_gappy
+ps_741edd87cc4da996,RWA,Maize,RWF,2381,Mugombwa,-2.68,29.85,26,67,short_or_gappy
+ps_7432c2f8bb515319,NER,Maize,XOF,566,Dole,13.8,8.99,38,67,short_or_gappy
+ps_749ed838d7c86b94,MWI,Maize,MWK,807,Nkhamenya,-12.57,33.52,3,67,short_or_gappy
+ps_74b12c7d41f9d612,GNB,Rice (imported),XOF,4579,Farim,12.48,-15.22,28,67,short_or_gappy
+ps_74c4bfff8e687fca,COD,Maize,CDF,2271,Aba,3.87,30.23,3,0,short_or_gappy
+ps_75378d7a884f6891,TGO,Rice (imported),XOF,2664,Kara,9.55,1.19,65,67,eligible
+ps_754aed03c685b96f,MDG,Maize,MGA,7860,Maromby,-24.36,46.57,0,67,short_or_gappy
+ps_755f38fed63b5ad1,MLI,Rice (imported),XOF,3634,Bamba,17.0,-0.96,26,67,short_or_gappy
+ps_759a306b6c036017,CAF,Maize,XAF,2066,Berbérati,4.26,15.79,70,67,eligible
+ps_7628ba15fe047f2b,MRT,Maize,MRU,1623,Ndiago,16.17,-16.5,0,67,short_or_gappy
+ps_76338f33a109559a,MWI,Maize,MWK,2120,Chilinga,-15.78,35.77,0,67,short_or_gappy
+ps_769d363295777dae,MRT,Rice (imported),MRU,1614,Barkéol,16.64,-12.5,0,67,short_or_gappy
+ps_76d5e7d8be4986c5,MLI,Maize,XOF,867,Diéma,14.54,-9.19,55,67,eligible
+ps_770873e1a66679b6,MLI,Maize,XOF,2021,Taboye,16.72,-0.26,10,67,short_or_gappy
+ps_770e26bfd8e45970,BEN,Rice (imported),XOF,1761,Bohicon,7.18,2.07,41,67,short_or_gappy
+ps_771871c8891aa1cb,YEM,Rice (imported),YER,2370,Alsuail,15.7,43.61,53,0,insufficient_cpi
+ps_77289225079f867c,GMB,Maize,GMD,1355,Gunjur,13.18,-16.76,32,67,short_or_gappy
+ps_77309f2560950ce1,MDG,Maize,MGA,6840,Ambatry Mitsinjo,-23.85,44.41,0,67,short_or_gappy
+ps_7746d0880cb7d15b,MDG,Rice (imported),MGA,6559,Jafaro,-24.92,45.44,0,67,short_or_gappy
+ps_7748a50aae3756af,COD,Maize,CDF,2312,Mweso,-1.13,29.04,23,0,short_or_gappy
+ps_77762491fc306ed4,COD,Rice (imported),CDF,2304,Baraka,-4.1,29.1,2,0,short_or_gappy
+ps_77964db201fea5cb,MDG,Rice (imported),MGA,736,Ambovombe-androy,-25.18,46.09,0,67,short_or_gappy
+ps_77ad6a04b6934325,MWI,Maize,MWK,776,Embangweni,-12.17,33.47,30,67,short_or_gappy
+ps_77b0eeff0b66e29f,MWI,Maize,MWK,763,Balaka Boma,-14.99,34.96,0,67,short_or_gappy
+ps_77ccccf41d00a215,MLI,Maize,XOF,3635,Diguiciré,14.67,-5.07,19,67,short_or_gappy
+ps_77edebdcc693bb29,MWI,Maize,MWK,812,Nsundwe,-13.38,33.95,0,67,short_or_gappy
+ps_781d669c8b3f4211,MLI,Maize,XOF,871,Djenne,13.9,-4.56,50,67,eligible
+ps_784dac9e62858cc4,NER,Maize,XOF,582,Guidiguir,13.67,9.83,22,67,short_or_gappy
+ps_78a9a7d565138bfa,GIN,Maize,GNF,1769,Faranah,10.05,-10.75,26,67,short_or_gappy
+ps_78d4a2d67107e339,MOZ,Rice (imported),MZN,333,Montepuez,-13.13,39.0,63,67,eligible
+ps_78dbc21dc535657a,ZWE,Maize,USD,719,Mucheke,,,0,67,identity_review
+ps_78e5fef44eed549e,MLI,Maize,XOF,3631,N'gouma,15.64,-3.37,1,67,short_or_gappy
+ps_790aa617d4c0be96,MLI,Maize,XOF,900,San,13.3,-4.9,71,67,eligible
+ps_7925d4312ef30630,SEN,Rice (imported),XOF,421,Kolda,12.88,-14.95,70,67,eligible
+ps_794ec67992ed52f3,MLI,Rice (imported),XOF,889,Loulouni,10.92,-5.67,67,67,eligible
+ps_79503416256a4d34,RWA,Rice (imported),RWF,2375,Ntungaruze,-1.6,30.27,0,67,short_or_gappy
+ps_795b0eb2d40f8eb5,NER,Maize,XOF,619,Tessaoua,13.76,7.99,66,67,eligible
+ps_7964b683aec9acda,NER,Maize,XOF,562,Diffa Commune,13.32,12.61,70,67,eligible
+ps_79806d84d2228cfe,COD,Maize,CDF,2791,Bule,1.55,30.3,0,0,short_or_gappy
+ps_798def47a25848bd,MLI,Rice (imported),XOF,867,Diéma,14.54,-9.19,56,67,eligible
+ps_79d8b92c73f4f52d,MLI,Maize,XOF,887,Lafiabougou,12.64,-8.04,56,67,eligible
+ps_7a342b3bd9ef9b68,MOZ,Rice (imported),MZN,2731,Cidade da Matola,-25.94,32.49,3,67,short_or_gappy
+ps_7a39b735ff203784,MLI,Maize,XOF,1818,Kourouma,14.65,-6.0,2,67,short_or_gappy
+ps_7a62df8edf491476,RWA,Rice (imported),RWF,1065,Kabacuzi,-2.47,29.58,0,67,short_or_gappy
+ps_7a7f0164718f1571,MLI,Rice (imported),XOF,873,Dogofri,14.81,-6.02,12,67,short_or_gappy
+ps_7b2a29faee10c55b,GNB,Maize,XOF,4599,Bissau-Bairro Militar,11.87,-15.62,28,67,short_or_gappy
+ps_7b8c5c9f3b0196fd,ZWE,Maize,USD,2153,Tshelanyemba,-21.35,28.49,4,67,short_or_gappy
+ps_7b95b941b9471da0,MLI,Rice (imported),XOF,860,Bandiagara,14.35,-3.61,59,67,eligible
+ps_7b9c5437b483d87d,ZWE,Maize,ZWL,5686,Mutema,-20.14,32.37,0,67,short_or_gappy
+ps_7bc6d268aa8ab5ef,MWI,Maize,MWK,810,Nkhotakota Boma,-12.92,34.3,0,67,short_or_gappy
+ps_7bee944301718a1e,GHA,Rice (imported),GHS,218,Techiman,7.58,-1.93,0,67,short_or_gappy
+ps_7bef701078443506,MOZ,Rice (imported),MZN,2738,Inhassoro,-21.54,35.2,28,67,short_or_gappy
+ps_7bf0b1cb93012416,RWA,Maize,RWF,2358,Ruyaga,-1.59,30.08,28,67,short_or_gappy
+ps_7bfff99b79c36aff,MRT,Rice (imported),MRU,696,Aoujeft,19.96,-13.06,0,67,short_or_gappy
+ps_7c037de7c5a28a8b,BEN,Rice (imported),XOF,2764,Bembèrèkè,10.22,2.67,40,67,short_or_gappy
+ps_7c303ecddc338177,TJK,Maize,TJS,303,Gharm,39.02,70.38,31,67,short_or_gappy
+ps_7c5e91215c6b2544,SLE,Rice (imported),SLL,344,Kailahun,8.28,-10.57,71,67,currency_review
+ps_7c7516d80a97abde,TJK,Maize,TJS,302,Dushanbe,38.65,68.77,31,67,short_or_gappy
+ps_7cabf341f6bbecde,MDG,Rice (imported),MGA,6566,Itampolo,-24.68,43.95,0,67,short_or_gappy
+ps_7cffad4ee5e05b1b,MOZ,Rice (imported),MZN,327,Chimoio,-19.12,33.48,45,67,short_or_gappy
+ps_7d07ed33ba9a0558,GNB,Maize,XOF,4572,Canchungo,12.07,-16.03,27,67,short_or_gappy
+ps_7d1174d4b2ad51a7,MWI,Maize,MWK,777,Hewe,-11.2,33.47,12,67,short_or_gappy
+ps_7d272691f3fc6763,COD,Maize,CDF,3038,Mugunga3,-1.61,29.16,0,0,short_or_gappy
+ps_7d2be68e24eed026,RWA,Rice (imported),RWF,1068,Kabuga,-2.69,29.85,0,67,short_or_gappy
+ps_7d9ff21ab83d9a0c,MWI,Maize,MWK,771,Chimbiya,-15.08,34.58,0,67,short_or_gappy
+ps_7da9473debbd21bc,MWI,Maize,MWK,813,Ntaja,-14.87,35.53,2,67,short_or_gappy
+ps_7df38313d3190e6e,BFA,Rice (imported),XOF,1806,Nieneta,11.2,-4.29,32,67,short_or_gappy
+ps_7e026953bd723577,SLE,Rice (imported),SLL,341,Bo,7.54,-12.26,71,67,currency_review
+ps_7e64094d40c16bfb,TCD,Rice (imported),XAF,2708,Bebedja,8.67,16.57,1,67,short_or_gappy
+ps_7e6d8f178ab843e4,KEN,Maize,KES,3358,Marsabit town,2.33,37.99,0,67,short_or_gappy
+ps_7e92172f65f3991f,GHA,Rice (imported),GHS,213,Cape Coast,5.11,-1.24,0,67,short_or_gappy
+ps_7f164e884086116d,MDG,Rice (imported),MGA,7861,Analamary,-23.23,45.84,0,67,short_or_gappy
+ps_7f2d6e733ef07381,MLI,Maize,XOF,253,Niarela,12.65,-8.0,71,67,eligible
+ps_7f71e2660447d642,RWA,Maize,RWF,2361,Kiyanzi,-2.35,30.76,0,67,short_or_gappy
+ps_7f959c8d9ff2aa74,MWI,Maize,MWK,814,Ntcheu Boma,-14.82,34.63,0,67,short_or_gappy
+ps_7fb7833ef00a55cc,MWI,Maize,MWK,811,Sorgin,-16.54,35.01,0,67,short_or_gappy
+ps_7fecc989741e45e5,ZWE,Maize,USD,2187,Murowa,-20.53,30.38,1,67,short_or_gappy
+ps_7fed5807fb30fe9e,MDG,Maize,MGA,6561,Anavoha,-24.0,44.92,0,67,short_or_gappy
+ps_7ff1fd7c6fe025b7,FJI,Maize,FJD,6715,Suva,-18.14,178.42,2,67,short_or_gappy
+ps_7ff45067483a67e4,MDG,Rice (imported),MGA,7208,Mikaikarivo Ambatomainty,-24.16,45.16,0,67,short_or_gappy
+ps_7ff750ec4b3b31a7,MRT,Rice (imported),MRU,1635,Twil,15.52,-10.13,0,67,short_or_gappy
+ps_7ff8a94dba131254,RWA,Rice (imported),RWF,2372,Nyabiheke (Camp),-1.6,30.26,0,67,short_or_gappy
+ps_8008e54efb43c2e0,GNB,Maize,XOF,4591,Pitche,12.33,-13.95,8,67,short_or_gappy
+ps_805227178cf976ec,CAF,Maize,XAF,685,Bangui,4.37,18.58,68,67,eligible
+ps_8055ab49da543c03,MDG,Rice (imported),MGA,7859,Marotsiraka,-24.28,45.99,0,67,short_or_gappy
+ps_805972d6a7ec558e,NER,Rice (imported),XOF,580,Goure,13.98,10.27,71,67,eligible
+ps_8082889d104ad25e,NER,Maize,XOF,589,Karofane,14.31,6.15,67,67,eligible
+ps_8090f7023d443060,RWA,Maize,RWF,1052,Byumba,-1.58,30.06,0,67,short_or_gappy
+ps_80ad84f1c56819ab,BEN,Rice (imported),XOF,2766,Dangbo,6.59,2.55,40,67,short_or_gappy
+ps_80b1363b3246c047,MWI,Maize,MWK,799,Mwanza Boma,-15.6,34.52,0,67,short_or_gappy
+ps_80b8eb074de68be6,NER,Rice (imported),XOF,623,Tounfafi,14.29,6.42,67,67,eligible
+ps_80e77818bb4e42e0,MWI,Maize,MWK,2118,Uliwa,-10.45,34.21,0,67,short_or_gappy
+ps_80f4698d5fb61648,RWA,Rice (imported),RWF,2363,Kabeza,-2.31,30.83,23,67,short_or_gappy
+ps_8104287d32963079,MRT,Maize,MRU,1627,Ould Yenge,15.52,-11.72,0,67,short_or_gappy
+ps_8106f86f75b94a70,TCD,Maize,XAF,2288,Pala,9.37,14.91,1,67,short_or_gappy
+ps_811bd9779d00b84c,NER,Maize,XOF,622,Torodi,13.12,1.8,35,67,short_or_gappy
+ps_813681ed81d52634,MWI,Maize,MWK,827,Lilongwe,-13.98,33.78,64,67,eligible
+ps_814426c7b74d8e0d,RWA,Rice (imported),RWF,2381,Mugombwa,-2.68,29.85,0,67,short_or_gappy
+ps_8146e2fe3df17670,MRT,Rice (imported),MRU,1357,Kankossa,15.94,-11.53,21,67,short_or_gappy
+ps_8189e86e6e2031af,MWI,Maize,MWK,807,Nkhamenya,-12.57,33.52,0,67,short_or_gappy
+ps_8193355f50a02d58,MRT,Rice (imported),MRU,1625,Nouadhibou,20.91,-17.05,0,67,short_or_gappy
+ps_819aeb45696e76b1,GNB,Rice (imported),XOF,4591,Pitche,12.33,-13.95,28,67,short_or_gappy
+ps_81a4f104508c7e91,CAF,Maize,XAF,2063,Mbaïki,3.87,17.99,35,67,short_or_gappy
+ps_81a8d6b99e2ac28b,MDG,Maize,MGA,7203,Ianabinda,-23.52,45.94,0,67,short_or_gappy
+ps_81b523b727bf5d80,GNB,Rice (imported),XOF,3101,Bissora,12.22,-15.45,31,67,short_or_gappy
+ps_81bd9f82f6aedfb7,ZWE,Maize,USD,724,Sakubva,-19.0,32.64,5,67,short_or_gappy
+ps_81c3e769ad1ec673,MLI,Rice (imported),XOF,2038,Gourma Rharous,16.88,-1.92,29,67,short_or_gappy
+ps_81dc46a27dc82d20,GNB,Rice (imported),XOF,4566,Bissau-Plack,11.88,-15.65,27,67,short_or_gappy
+ps_81f3b5decb943593,TLS,Maize,USD,1366,Bobonaro,-8.99,125.22,30,67,short_or_gappy
+ps_81ff22e0eda1b774,MWI,Maize,MWK,2127,Mangamba,-14.79,35.44,0,67,short_or_gappy
+ps_8209460ad25caf62,MWI,Maize,MWK,2223,Kamwendo,-13.82,34.02,0,67,short_or_gappy
+ps_822ea4f8bd25fb50,ZWE,Maize,ZWL,2177,Kasenzi Business Center,-16.59,32.25,0,67,short_or_gappy
+ps_82391e75f2e0c59d,NER,Rice (imported),XOF,562,Diffa Commune,13.32,12.61,70,67,eligible
+ps_823db493b7912535,MRT,Maize,MRU,1628,Rosso,16.51,-15.81,6,67,short_or_gappy
+ps_825eb97f60bb7fe3,TCD,Rice (imported),XAF,2720,Haraze Mangueigne,9.95,20.91,30,67,short_or_gappy
+ps_826850a21d51097e,MLI,Rice (imported),XOF,3636,Djoulouna,15.01,-2.95,15,67,short_or_gappy
+ps_82e1cbd03b7eba96,BEN,Rice (imported),XOF,1754,Parakou,9.35,2.61,52,67,eligible
+ps_830e5d97f4910d52,MLI,Maize,XOF,893,Mopti Guangal,14.49,-4.19,70,67,eligible
+ps_830f1d87f512e069,SLE,Maize,SLL,341,Bo,7.54,-12.26,30,67,currency_review
+ps_832361a2f204736d,SOM,Rice (imported),SLS,1415,Burco,9.53,45.54,9,67,currency_review
+ps_833b1eeae615f65d,BEN,Rice (imported),XOF,2774,Péhunco,10.23,2.0,39,67,short_or_gappy
+ps_8353a77621b5b874,COD,Maize,CDF,2420,Mutena,-6.46,20.79,0,0,short_or_gappy
+ps_8374831c4e2255ab,TCD,Rice (imported),XAF,6104,Fada,17.18,21.58,12,67,short_or_gappy
+ps_837f45bd41e52a0a,GMB,Maize,GMD,917,Sare Ngai,13.5,-14.43,32,67,short_or_gappy
+ps_838ea5196ea79681,MRT,Rice (imported),MRU,689,Boghé,16.6,-14.26,24,67,short_or_gappy
+ps_83f8105e2f2f2e2a,MLI,Maize,XOF,2017,Haoussa Foulane,15.99,0.13,12,67,short_or_gappy
+ps_842383dacc5a1467,COD,Rice (imported),CDF,2796,Tchomia,1.45,30.46,0,0,short_or_gappy
+ps_842efebc3a4e3e74,MOZ,Rice (imported),MZN,2747,Morrumbene,-23.66,35.34,25,67,short_or_gappy
+ps_843e442f58e1f7a8,SEN,Rice (imported),XOF,442,Thiaroye,14.74,-17.38,55,67,eligible
+ps_844003bae34455b0,MWI,Maize,MWK,808,Nkhatabay Boma,-11.61,34.3,27,67,short_or_gappy
+ps_84538bc4b71c4a52,MDG,Rice (imported),MGA,7205,Ambatomivary,-23.84,45.57,0,67,short_or_gappy
+ps_849a2dd3b49604ba,COD,Rice (imported),CDF,2797,Kasenyi,1.39,30.44,0,0,short_or_gappy
+ps_84a4da9f22c7de48,MRT,Rice (imported),MRU,1617,Kiffa,16.62,-11.4,6,67,short_or_gappy
+ps_84c9c43e2eb62579,BEN,Maize,XOF,2562,Abomey,7.18,1.99,11,67,short_or_gappy
+ps_84cce9a517d76128,COD,Rice (imported),CDF,147,Uvira,-3.41,29.14,0,0,short_or_gappy
+ps_84d39114be75b624,RWA,Maize,RWF,2374,Mugera,-1.6,30.28,0,67,short_or_gappy
+ps_850220701359f8cf,GIN,Rice (imported),GNF,2052,Gueckedou,8.57,-10.13,63,67,eligible
+ps_858025be9717a2d3,TCD,Maize,XAF,2281,Kyabe,9.45,18.94,1,67,short_or_gappy
+ps_85a33539a2587046,COD,Maize,CDF,2314,Tshibamba,-4.91,22.51,12,0,short_or_gappy
+ps_85be0fe623a044ee,COD,Rice (imported),CDF,2274,Aru,2.86,30.82,0,0,short_or_gappy
+ps_85e56e6ed90d2b24,TJK,Maize,TJS,306,Bokhtar,37.84,68.78,31,67,short_or_gappy
+ps_8604311392c0e5c0,MLI,Rice (imported),XOF,2033,Bankoma,16.81,-2.06,29,67,short_or_gappy
+ps_863d4f1d89094636,MLI,Rice (imported),XOF,908,Tonka,16.13,-3.75,26,67,short_or_gappy
+ps_86bf38ac85f546e6,GNB,Maize,XOF,4567,Bissau-Pefine,11.87,-15.59,8,67,short_or_gappy
+ps_86c0cb9af206cebe,GIN,Rice (imported),GNF,2572,Conakry-Niger,9.51,-13.71,61,67,eligible
+ps_86e2be3a07b4d44b,SLE,Rice (imported),SLL,345,Port Loko,8.77,-12.78,71,67,currency_review
+ps_86e6549affcd7bf4,TCD,Rice (imported),XAF,228,Abeche,13.82,20.82,52,67,eligible
+ps_86e773daa5460951,GNB,Rice (imported),XOF,4572,Canchungo,12.07,-16.03,28,67,short_or_gappy
+ps_8737ad87b95b7f0b,NER,Rice (imported),XOF,593,Kirtachi,12.79,2.48,69,67,eligible
+ps_874b4b44900a8daf,GNB,Maize,XOF,1922,Kirintim,12.18,-14.65,36,67,short_or_gappy
+ps_87b72bcd2278d0e4,MLI,Rice (imported),XOF,1813,Ouelessebougou,11.99,-7.91,68,67,eligible
+ps_87b814d1bff7c20c,MWI,Maize,MWK,2226,Thavite,-13.5,34.26,0,67,short_or_gappy
+ps_87c1aab06b2e7242,COD,Maize,CDF,2414,Bipongo,-5.78,20.74,1,0,short_or_gappy
+ps_88137562435191ac,ZWE,Maize,ZWL,2159,Sarahuro,-20.99,30.55,0,67,short_or_gappy
+ps_881eedb49a6f83d2,MDA,Maize,MDL,2631,Chisinau,47.03,28.84,13,67,short_or_gappy
+ps_8828fe1d407802d1,BFA,Rice (imported),XOF,3399,Yako,12.96,-2.26,52,67,eligible
+ps_8862e3a6c6f4a145,MWI,Maize,MWK,832,Ntonda,-14.98,34.75,1,67,short_or_gappy
+ps_888f646b38660208,BEN,Rice (imported),XOF,1758,Djougou,9.71,1.67,42,67,short_or_gappy
+ps_88b025843cf0b5c5,SLE,Maize,SLL,345,Port Loko,8.77,-12.78,30,67,currency_review
+ps_88e76f139ceff3e7,GNB,Rice (imported),XOF,4585,Prabis,11.8,-15.74,26,67,short_or_gappy
+ps_88ec314449135f7a,COD,Rice (imported),CDF,150,Nyawera,-2.51,28.86,30,0,short_or_gappy
+ps_88f410453af4922b,MDG,Maize,MGA,4645,Manambahy Bekitro,-24.56,45.3,0,67,short_or_gappy
+ps_890066b77425408f,GNB,Rice (imported),XOF,4580,Komo,11.19,-15.33,8,67,short_or_gappy
+ps_890d1ff960cc8ae7,CAF,Maize,XAF,2080,Bégoua,4.45,18.54,57,67,eligible
+ps_892043479f28a962,COD,Maize,CDF,152,Goma,-1.68,29.22,0,0,short_or_gappy
+ps_898c747ed622812d,TCD,Rice (imported),XAF,6103,Bardai,21.35,17.0,12,67,short_or_gappy
+ps_89ab05849a13cb62,MDG,Maize,MGA,7206,Bekorobo,-23.73,45.77,0,67,short_or_gappy
+ps_89af26c74fdd9c02,NER,Rice (imported),XOF,607,Ouallam,14.32,2.09,59,67,eligible
+ps_8a000f4608efc27a,MWI,Maize,MWK,2230,Lirangwe,-15.53,35.02,0,67,short_or_gappy
+ps_8a063982d8af2bfb,SOM,Rice (imported),SOS,1413,Borama,9.94,43.18,25,67,short_or_gappy
+ps_8a15310f2e5b6e95,MDG,Maize,MGA,735,Tsihombe,-25.32,45.48,0,67,short_or_gappy
+ps_8a41151df4e97835,NER,Rice (imported),XOF,577,Gaya,11.88,3.45,69,67,eligible
+ps_8a516b026742d056,MWI,Maize,MWK,784,Lunzu,-15.65,35.02,0,67,short_or_gappy
+ps_8a7f7676ab355480,ZWE,Maize,ZWL,2160,Kotwa,-16.99,32.67,0,67,short_or_gappy
+ps_8a999ef4eee7b38b,MOZ,Rice (imported),MZN,2751,Panda,-24.06,34.73,30,67,short_or_gappy
+ps_8ac6aa3b73f9f65a,BEN,Rice (imported),XOF,2762,Ahidahomè (Porto-Novo),6.5,2.62,38,67,short_or_gappy
+ps_8acd477ad9179c4f,COD,Maize,CDF,143,Kalemie,-5.92,29.19,0,0,short_or_gappy
+ps_8ad0e2f19d74ad3e,MOZ,Rice (imported),MZN,320,Manica,-18.93,32.88,59,67,eligible
+ps_8ad7e366a57a5335,MLI,Maize,XOF,897,Niono,14.25,-5.99,70,67,eligible
+ps_8af37662777f8ca0,COD,Maize,CDF,145,Lubumbashi,-11.67,27.47,0,0,short_or_gappy
+ps_8afd67b215fff160,MLI,Rice (imported),XOF,2013,Boni,15.08,-2.23,59,67,eligible
+ps_8b5118621491c684,BEN,Rice (imported),XOF,1044,Malanville (CBM),11.86,3.38,41,67,short_or_gappy
+ps_8b681a9a21717893,JOR,Rice (imported),JOD,2094,Jarash,32.26,35.87,71,67,eligible
+ps_8b6e9afdb0e0b9ef,MLI,Maize,XOF,252,Mopti Digue,14.49,-4.19,71,67,eligible
+ps_8ba818943fc6aede,BFA,Rice (imported),XOF,3374,Gassan,12.82,-3.2,68,67,eligible
+ps_8bb5c73035c58e8b,MWI,Maize,MWK,783,Luchenza,-16.01,35.31,0,67,short_or_gappy
+ps_8bc6b413eb2ffe28,MLI,Maize,XOF,3645,Kolondièba,11.08,-6.88,2,67,short_or_gappy
+ps_8bfd7463c40fafb7,MDG,Rice (imported),MGA,6558,Imanombo,-24.44,45.82,0,67,short_or_gappy
+ps_8c03a148bad9b932,ZWE,Maize,USD,2178,Siphepha,-19.29,27.66,6,67,short_or_gappy
+ps_8c5336923184f3fb,RWA,Maize,RWF,2373,Bubare,-1.6,30.25,0,67,short_or_gappy
+ps_8c7ca59f6e29361f,SLE,Maize,SLL,1777,Tonkolili,8.98,-11.79,30,67,currency_review
+ps_8c92754f544ccfaf,MWI,Maize,MWK,770,Chilumba,-11.1,33.68,9,67,short_or_gappy
+ps_8c976ac00b28c52f,YEM,Rice (imported),YER,197,Sana'a City,15.35,44.2,71,0,insufficient_cpi
+ps_8cefdd66a4b28909,NER,Maize,XOF,628,Dakoro,14.5,6.75,67,67,eligible
+ps_8cf0410d43284fac,RWA,Maize,RWF,2373,Bubare,-1.6,30.25,0,67,short_or_gappy
+ps_8d353b9b4e0b8053,TCD,Maize,XAF,2282,Koumra,8.92,17.55,1,67,short_or_gappy
+ps_8d57bad2f89d9ad6,MWI,Maize,MWK,2133,Nserema,-14.72,35.55,0,67,short_or_gappy
+ps_8d6b2fdb56041c15,KEN,Maize,KES,4239,Kalahari (Mombasa),-4.03,39.63,0,67,short_or_gappy
+ps_8e164facab201ba2,MWI,Maize,MWK,2128,Marka,-17.12,35.23,0,67,short_or_gappy
+ps_8e4f20c39f24ff54,COD,Rice (imported),CDF,2794,Mahagi,1.98,30.58,0,0,short_or_gappy
+ps_8e577bf812f620c1,BEN,Rice (imported),XOF,2558,Kassoua-Allah,9.67,1.37,43,67,short_or_gappy
+ps_8e6b77559dd6e6a6,MWI,Maize,MWK,2228,Manyamula,-11.94,33.45,0,67,short_or_gappy
+ps_8ec15314ddebaada,GNB,Maize,XOF,3102,Quinhamel,11.89,-15.86,1,67,short_or_gappy
+ps_8f4f2dd7c00e9ac3,MLI,Maize,XOF,2521,Échelle,16.27,-3.94,19,67,short_or_gappy
+ps_8f6594d17d5ae9e1,MOZ,Rice (imported),MZN,326,Angónia,-14.72,34.36,58,67,eligible
+ps_8f72c800b1698447,MLI,Rice (imported),XOF,2020,Ouattagouna,15.18,0.72,59,67,eligible
+ps_9035f2ad1f359e53,MWI,Maize,MWK,790,Misuku,-9.67,33.52,6,67,short_or_gappy
+ps_905c52f9d0dd2a76,BEN,Rice (imported),XOF,2560,Ouesse,8.49,2.42,44,67,short_or_gappy
+ps_906f708f2eca556d,SOM,Rice (imported),SLS,1413,Borama,9.94,43.18,12,67,currency_review
+ps_909620c0bfdd729d,NER,Rice (imported),XOF,566,Dole,13.8,8.99,39,67,short_or_gappy
+ps_90dbe635e81af69f,MLI,Maize,XOF,872,Djikoroni,12.6,-8.01,56,67,eligible
+ps_9102a765ecdfb3f6,MLI,Maize,XOF,1813,Ouelessebougou,11.99,-7.91,68,67,eligible
+ps_9121edfa4d422730,MWI,Maize,MWK,816,Nthalire,-10.35,33.65,0,67,short_or_gappy
+ps_9129cf3c5cdc026a,MDG,Maize,MGA,6566,Itampolo,-24.68,43.95,0,67,short_or_gappy
+ps_9159ef6118bade1d,DJI,Rice (imported),DJF,537,Ali Sabieh,11.15,42.71,71,67,eligible
+ps_916cd1734cb10fb6,KEN,Maize,KES,3246,Kalobeyei (Village 2),3.76,34.75,0,67,short_or_gappy
+ps_9181940022d7c3ae,TCD,Rice (imported),XAF,230,Mao,14.12,15.31,57,67,eligible
+ps_918d62689169d7d4,MRT,Maize,MRU,1625,Nouadhibou,20.91,-17.05,0,67,short_or_gappy
+ps_91908857cf881cc9,MWI,Maize,MWK,812,Nsundwe,-13.38,33.95,0,67,short_or_gappy
+ps_91cd8c2045e607e7,ZWE,Maize,ZWL,5423,Domboramwari,-17.91,31.15,0,67,short_or_gappy
+ps_91fa34054493033d,MLI,Rice (imported),XOF,874,Dougouolo,12.93,-5.57,56,67,eligible
+ps_920d01ce38fdab78,NER,Maize,XOF,592,Keita,14.76,5.77,3,67,short_or_gappy
+ps_922f42928740581c,RWA,Maize,RWF,2378,Mubuga,-2.14,29.31,0,67,short_or_gappy
+ps_9260489de98a1398,GHA,Maize,GHS,209,Accra,5.55,-0.22,0,67,short_or_gappy
+ps_927d48e9df535027,TCD,Rice (imported),XAF,6102,Zouar,20.46,16.53,12,67,short_or_gappy
+ps_928d9c75bb7e844e,MWI,Maize,MWK,779,Karonga Boma,-9.93,33.93,0,67,short_or_gappy
+ps_92ad5d1097240929,GNB,Maize,XOF,4587,Bubaque,11.3,-15.83,9,67,short_or_gappy
+ps_92ca49fb35679eac,MDG,Rice (imported),MGA,4639,Ejeda,-24.35,44.52,0,67,short_or_gappy
+ps_92ec74d8c1daf49c,RWA,Rice (imported),RWF,2366,Rushonga,-2.19,30.83,3,67,short_or_gappy
+ps_930ad356b747e3df,JOR,Rice (imported),JOD,2090,Madaba,31.72,35.79,71,67,eligible
+ps_9315b0bf0f07318b,COD,Rice (imported),CDF,1650,Butembo,-0.08,28.77,0,0,short_or_gappy
+ps_93466b35f6df4528,MLI,Maize,XOF,3646,Kangaba,11.94,-8.41,3,67,short_or_gappy
+ps_935314c8e1d16979,SEN,Rice (imported),XOF,425,Mabo,13.92,-15.68,53,67,eligible
+ps_9358f0e06cda5e65,MLI,Maize,XOF,902,Ségou Château,13.43,-6.22,71,67,eligible
+ps_93e9a2ed7c8709f1,GIN,Rice (imported),GNF,357,Dibida (Kankan),10.38,-9.3,71,67,eligible
+ps_9426f25f3743722d,MLI,Maize,XOF,2040,Sareyamou,16.09,-3.24,5,67,short_or_gappy
+ps_943c2d3616b5e1d4,SLE,Maize,SLL,1776,Bombali,9.25,-12.16,30,67,currency_review
+ps_945b90b244620b25,KEN,Maize,KES,4628,Dandora (Nairobi),-1.25,36.9,0,67,short_or_gappy
+ps_946b90e8d9aa0ebd,NER,Maize,XOF,577,Gaya,11.88,3.45,69,67,eligible
+ps_94a48ce68b7b0e4a,TLS,Maize,USD,3796,Manufahi,-9.0,125.65,7,67,short_or_gappy
+ps_94d3f3f7fe7e19b4,NER,Maize,XOF,560,Dan Issa,13.2,7.26,66,67,eligible
+ps_952257d10edaf479,RWA,Rice (imported),RWF,1057,Gasarenda,-2.51,29.48,35,67,short_or_gappy
+ps_956c9ac2c1836cc1,GMB,Maize,GMD,1514,Kalagi,13.24,-15.83,32,67,short_or_gappy
+ps_9574f563e3d6f3ff,BFA,Rice (imported),XOF,3395,Solenzo,12.18,-4.08,69,67,eligible
+ps_95898765eb68c6e4,MLI,Maize,XOF,249,Kayes Centre,14.44,-11.43,71,67,eligible
+ps_958e6be9c749367c,COD,Maize,CDF,2670,Kitule gare,-5.74,26.95,0,0,short_or_gappy
+ps_959acd62384d7588,SOM,Rice (imported),SOS,2103,Xudur,4.12,43.89,39,67,short_or_gappy
+ps_95a038d2c2c4de36,BEN,Rice (imported),XOF,1756,Tanguiéta,10.62,1.27,42,67,short_or_gappy
+ps_95cb674b0fef1cf6,TLS,Maize,USD,3788,Manatuto,-8.52,126.02,27,67,short_or_gappy
+ps_95d2ab1126dfdccc,NER,Rice (imported),XOF,628,Dakoro,14.5,6.75,68,67,eligible
+ps_95e3a243903775d8,SEN,Rice (imported),XOF,420,Keur I. Yacine,13.87,-16.24,47,67,short_or_gappy
+ps_95f9e26cda00fc6e,COD,Rice (imported),CDF,1607,Beni,0.5,29.47,28,0,short_or_gappy
+ps_962bfdf59e8d7b6e,RWA,Maize,RWF,2377,Karongi,-2.07,29.35,42,67,short_or_gappy
+ps_9672db4a16340ce2,RWA,Maize,RWF,2378,Mubuga,-2.14,29.31,0,67,short_or_gappy
+ps_968a297e15b3b94f,GNB,Rice (imported),XOF,4583,Boe,11.84,-13.93,23,67,short_or_gappy
+ps_96d0c3bc17689dc0,MLI,Maize,XOF,873,Dogofri,14.81,-6.02,56,67,eligible
+ps_96f46066f14140ad,COD,Maize,CDF,2312,Mweso,-1.13,29.04,0,0,short_or_gappy
+ps_97193816701c0dc5,NER,Rice (imported),XOF,603,Matameye,13.42,8.47,71,67,eligible
+ps_97441164563e6494,MOZ,Rice (imported),MZN,2749,Namaacha,-25.98,32.02,17,67,short_or_gappy
+ps_9754c12dc5dd9035,TCD,Rice (imported),XAF,2287,Bousso,10.48,16.71,32,67,short_or_gappy
+ps_977363ad1b8dd52e,RWA,Rice (imported),RWF,1065,Kabacuzi,-2.47,29.58,0,67,short_or_gappy
+ps_97b6578e375de1e9,RWA,Rice (imported),RWF,2364,Kigufi,-2.24,30.8,3,67,short_or_gappy
+ps_97b8081631dc64f1,COD,Rice (imported),CDF,1649,Gbadolite,4.28,21.02,3,0,short_or_gappy
+ps_97d8758aee07258b,MLI,Maize,XOF,2033,Bankoma,16.81,-2.06,4,67,short_or_gappy
+ps_97edfcd2bfcf3fed,GNB,Rice (imported),XOF,3104,Gabu,12.28,-14.22,31,67,short_or_gappy
+ps_98009866b86cb86c,MLI,Rice (imported),XOF,886,Koutiala,12.39,-5.46,71,67,eligible
+ps_982b29930bc9c84e,SOM,Rice (imported),SOS,2099,Buloburto,3.85,45.57,12,67,short_or_gappy
+ps_986305a08852c0fb,MLI,Rice (imported),XOF,865,Diallassagou,13.74,-3.63,62,67,eligible
+ps_989c624dc479ef63,MDG,Rice (imported),MGA,4619,Manakara,-22.15,48.0,0,67,short_or_gappy
+ps_98c38f6592310da4,MOZ,Rice (imported),MZN,2728,Caia,-17.83,35.34,17,67,short_or_gappy
+ps_98f2688ba3aec0f8,NER,Maize,XOF,606,Nguigmi,14.25,13.11,70,67,eligible
+ps_9932e3c07e092192,MWI,Maize,MWK,2124,Dyelatu,-16.04,34.8,0,67,short_or_gappy
+ps_995efb849c9c9a6f,SEN,Rice (imported),XOF,438,Sagatta,15.28,-16.17,1,67,short_or_gappy
+ps_99b2d1ed635c702c,MWI,Maize,MWK,818,Rumphi Boma,-11.02,33.87,0,67,short_or_gappy
+ps_9a26f4dc59e9b2f2,MOZ,Rice (imported),MZN,334,Mutarara,-17.44,35.07,64,67,eligible
+ps_9a2e40c8ce8d4ef2,RWA,Maize,RWF,2358,Ruyaga,-1.59,30.08,0,67,short_or_gappy
+ps_9a453b5c37b06b6c,SEN,Rice (imported),XOF,426,Matam,15.62,-13.33,34,67,short_or_gappy
+ps_9a61fa8adea8af4a,TCD,Rice (imported),XAF,2300,Iriba,15.13,22.25,46,67,short_or_gappy
+ps_9a8acee3a966883a,MLI,Rice (imported),XOF,1818,Kourouma,14.65,-6.0,2,67,short_or_gappy
+ps_9a8cb9c450456ede,GIN,Rice (imported),GNF,2051,Macenta,8.54,-9.47,65,67,eligible
+ps_9a8f27a7cb7762ea,MOZ,Rice (imported),MZN,325,Alto Molócuè,-15.63,37.69,22,67,short_or_gappy
+ps_9a92f7437a2007ec,UGA,Maize,UGX,263,Lira,2.23,32.91,16,67,short_or_gappy
+ps_9aa0bcc22c90d70d,COD,Rice (imported),CDF,3035,Virunga,-1.67,29.23,0,0,short_or_gappy
+ps_9b1c08d4220ef02e,MLI,Maize,XOF,863,Bougouni,11.42,-7.48,71,67,eligible
+ps_9ba21fb2a610aefc,SEN,Rice (imported),XOF,444,Thille Boubacar,16.52,-15.08,3,67,short_or_gappy
+ps_9ba5c72a1289ade8,NER,Rice (imported),XOF,610,Sabon Machi,13.99,6.59,69,67,eligible
+ps_9badd164b5e3145c,MRT,Rice (imported),MRU,1624,Nema,16.62,-7.25,6,67,short_or_gappy
+ps_9bb188796d0adc9b,RWA,Maize,RWF,1068,Kabuga,-2.69,29.85,0,67,short_or_gappy
+ps_9bb3234eb5e72eef,ZWE,Maize,ZWL,2175,Nyamatikiti Business Centre,-16.74,32.11,0,67,short_or_gappy
+ps_9c653fa09d875fee,GNB,Rice (imported),XOF,3100,Cruzamento,11.6,-14.98,28,67,short_or_gappy
+ps_9c754df6101e8992,MDG,Maize,MGA,6565,Gogogogo,-24.27,44.81,0,67,short_or_gappy
+ps_9c905e10b02caafa,NER,Maize,XOF,597,Loga,13.61,3.24,67,67,eligible
+ps_9c93ebed8d5d76ba,GIN,Maize,GNF,357,Dibida (Kankan),10.38,-9.3,66,67,eligible
+ps_9ccf95a2fe5e686d,COD,Maize,CDF,2673,Pongo,-6.06,26.94,0,0,short_or_gappy
+ps_9ce26b2b8cbe7650,MWI,Maize,MWK,2235,Phalula,-15.22,34.89,0,67,short_or_gappy
+ps_9d38ac05eae01f48,MRT,Rice (imported),MRU,1616,Kaedi,16.15,-13.5,6,67,short_or_gappy
+ps_9dab2ef186084c8d,MDG,Rice (imported),MGA,6561,Anavoha,-24.0,44.92,0,67,short_or_gappy
+ps_9de1767c65682679,ZWE,Maize,USD,2176,Nyatsato Business center,-16.57,32.37,1,67,short_or_gappy
+ps_9e5e0340c58b7a16,SLE,Rice (imported),SLL,1772,Freetown,8.47,-13.23,71,67,currency_review
+ps_9e6d65d7ddc247d2,COD,Maize,CDF,1607,Beni,0.5,29.47,26,0,short_or_gappy
+ps_9e6fc4476c1da5bd,TCD,Rice (imported),XAF,1965,National Average,,,0,67,identity_review
+ps_9e7d973c0c0e21af,MWI,Maize,MWK,2129,Mpita,-15.19,35.47,0,67,short_or_gappy
+ps_9e9a0593fb1d8adf,MWI,Maize,MWK,788,Mayaka,-15.58,35.37,0,67,short_or_gappy
+ps_9f01e3c8267bf57a,ZWE,Maize,USD,2161,Makaha,-17.28,32.62,6,67,short_or_gappy
+ps_9fa78150a34ddbc7,ZWE,Maize,USD,720,Chivi Growth Point,-20.31,30.51,1,67,short_or_gappy
+ps_9fd818d14aefa065,RWA,Rice (imported),RWF,2358,Ruyaga,-1.59,30.08,0,67,short_or_gappy
+ps_9ffcc7ec4d22b619,GHA,Rice (imported),GHS,219,Ho,6.6,0.47,0,67,short_or_gappy
+ps_a0299ba4c2453dd7,MLI,Rice (imported),XOF,2025,Diondiori,14.92,-4.59,4,67,short_or_gappy
+ps_a02de4b819afc88f,BEN,Rice (imported),XOF,2561,Sehoue,6.84,2.11,41,67,short_or_gappy
+ps_a05f30afe9d225c8,COD,Rice (imported),CDF,3215,Kamonia,-6.88,20.92,0,0,short_or_gappy
+ps_a076046103f1a227,MDG,Maize,MGA,7861,Analamary,-23.23,45.84,0,67,short_or_gappy
+ps_a078d406136d7b06,NER,Maize,XOF,609,Petit Marche,13.52,2.12,37,67,short_or_gappy
+ps_a0e37edeb6a7109b,COD,Rice (imported),CDF,145,Lubumbashi,-11.67,27.47,0,0,short_or_gappy
+ps_a1106ea4ad14dd98,TLS,Maize,USD,2048,Dili,-8.56,125.57,45,67,short_or_gappy
+ps_a11b4bf6cf5bab18,MDG,Rice (imported),MGA,7537,Maroalomainty,-25.2,46.19,0,67,short_or_gappy
+ps_a13eb9ab9c4677be,SEN,Rice (imported),XOF,699,Diama Gadio,13.79,-15.42,38,67,short_or_gappy
+ps_a15f05d8f0ae825a,BEN,Rice (imported),XOF,2780,Yoko,6.71,2.61,35,67,short_or_gappy
+ps_a170bef8c7222ab7,RWA,Maize,RWF,1086,Mulindi,-1.95,30.06,3,67,short_or_gappy
+ps_a17d1468e110e30d,GHA,Maize,GHS,216,Obuasi,6.2,-1.67,0,67,short_or_gappy
+ps_a1954e9443ad6980,COD,Maize,CDF,2792,Largu,1.44,30.33,0,0,short_or_gappy
+ps_a1a380dd64d47368,ZWE,Maize,USD,728,Mupandawana,-19.65,31.17,5,67,short_or_gappy
+ps_a1bfbeefe0301f0f,GIN,Rice (imported),GNF,2050,Beyla,8.69,-8.64,65,67,eligible
+ps_a1c6dcd295aa9fdb,GMB,Maize,GMD,277,Bakau,13.48,-16.68,32,67,short_or_gappy
+ps_a1d39740311cd067,MWI,Maize,MWK,2120,Chilinga,-15.78,35.77,0,67,short_or_gappy
+ps_a1d51d7582117f57,RWA,Maize,RWF,2359,Kigeme,-2.49,29.52,37,67,short_or_gappy
+ps_a1ff0595d5f99174,COD,Rice (imported),CDF,3040,Ndjoko Punda,-5.45,21.0,0,0,short_or_gappy
+ps_a1ff6151972d9ff7,MLI,Maize,XOF,2026,Douentza,15.0,-2.95,3,67,short_or_gappy
+ps_a2215daaf40f7b0a,MRT,Rice (imported),MRU,1625,Nouadhibou,20.91,-17.05,0,67,short_or_gappy
+ps_a2661df21526a80d,NER,Rice (imported),XOF,548,Arlit,18.74,7.39,65,67,eligible
+ps_a27baaaba6541214,KEN,Maize,KES,4242,Shonda (Mombasa),-4.11,39.65,0,67,short_or_gappy
+ps_a2a12a99155c5ded,MLI,Rice (imported),XOF,876,Faladié,12.58,-7.95,71,67,eligible
+ps_a2b8ab68947211dd,TCD,Rice (imported),XAF,1963,Kélo,9.31,15.8,3,67,short_or_gappy
+ps_a2cbed1f5a82f8c5,GNB,Maize,XOF,3101,Bissora,12.22,-15.45,6,67,short_or_gappy
+ps_a32896cf2c32786a,CAF,Maize,XAF,2071,Bocaranga,6.98,15.65,62,67,eligible
+ps_a33264b30155a225,ZWE,Maize,USD,731,Mount Darwin,-16.78,31.58,9,67,short_or_gappy
+ps_a33722c8d1f6cdb0,MOZ,Rice (imported),MZN,2734,Funhalouro,-23.09,34.38,13,67,short_or_gappy
+ps_a3497488a60ec734,MWI,Maize,MWK,2134,Songani,-15.32,35.39,0,67,short_or_gappy
+ps_a36047d01a96e729,GIN,Maize,GNF,2052,Gueckedou,8.57,-10.13,63,67,eligible
+ps_a376de416753ee86,TLS,Maize,USD,7428,Viqueque,-8.87,126.37,19,67,short_or_gappy
+ps_a3a96db9b2fe54ba,MLI,Rice (imported),XOF,1815,Yanfolila,11.18,-8.15,65,67,eligible
+ps_a3ae2a21f99d10b2,MDG,Rice (imported),MGA,6853,Farafangana,-22.82,47.83,0,67,short_or_gappy
+ps_a3e6b0cb4b41bcae,MLI,Rice (imported),XOF,3644,Kéniéba,14.48,-11.12,3,67,short_or_gappy
+ps_a40458e1cc84048b,RWA,Rice (imported),RWF,2378,Mubuga,-2.14,29.31,44,67,short_or_gappy
+ps_a430da2cdafa373e,ZWE,Maize,ZWL,5384,Chikuku,-19.99,31.86,0,67,short_or_gappy
+ps_a4474ea447508216,NER,Maize,XOF,584,Harobanda,13.52,2.12,70,67,eligible
+ps_a46ab42c5b33a677,NER,Rice (imported),XOF,564,Dogon Kiria,14.06,4.35,35,67,short_or_gappy
+ps_a4a29499d583cf4f,SOM,Rice (imported),SOS,2099,Buloburto,3.85,45.57,0,67,short_or_gappy
+ps_a503f36d0a9a27e3,MRT,Maize,MRU,1617,Kiffa,16.62,-11.4,6,67,short_or_gappy
+ps_a54f24a7353d0fa2,KEN,Maize,KES,3255,IFO (Daadab),0.11,40.32,0,67,short_or_gappy
+ps_a568d4757d4536dd,MWI,Maize,MWK,796,Mtakataka,-14.23,34.52,0,67,short_or_gappy
+ps_a580ffcd385faa37,BFA,Rice (imported),XOF,3376,Gounghin,12.36,-1.55,49,67,eligible
+ps_a5c9f524fdffecc4,TJK,Maize,TJS,302,Dushanbe,38.65,68.77,0,67,short_or_gappy
+ps_a5d8459559b3a436,COD,Maize,CDF,2313,Nyanzale,-1.02,29.11,0,0,short_or_gappy
+ps_a5f78f0f94e29741,SOM,Rice (imported),SOS,1414,Bossaso,11.26,49.18,0,67,short_or_gappy
+ps_a6006fe0faa86b91,MRT,Rice (imported),MRU,694,Toufoundé-Civé,15.65,-13.22,12,67,short_or_gappy
+ps_a6719c3cbfdc7fb7,ZWE,Maize,USD,718,Binga,-17.62,27.34,18,67,short_or_gappy
+ps_a67ed620a5b93ac7,MDG,Rice (imported),MGA,6850,Ebelo,-24.48,46.03,0,67,short_or_gappy
+ps_a6b6e19ada0c9079,ZWE,Maize,ZWL,5552,Victoria Falls,-17.93,25.83,0,67,short_or_gappy
+ps_a6cc5b853c7c7e2c,GNB,Rice (imported),XOF,4586,Tite,11.78,-15.4,27,67,short_or_gappy
+ps_a6d8a9cea09a33af,COD,Maize,CDF,1602,Kananga,-5.9,22.42,0,0,short_or_gappy
+ps_a72af99c84e8c033,NER,Rice (imported),XOF,578,Gotheye,13.86,1.57,61,67,eligible
+ps_a743320b30606e1c,MLI,Maize,XOF,1819,Kiffosso,12.5,-4.9,41,67,short_or_gappy
+ps_a76f27eaba21d7f8,ZWE,Maize,ZWL,5593,Masarasara,-20.22,29.9,0,67,short_or_gappy
+ps_a79f6bc6404bcb9d,COD,Rice (imported),CDF,2418,Mayimbi,-5.57,20.85,4,0,short_or_gappy
+ps_a7b6b86c0f641c4d,UGA,Maize,UGX,258,Owino,0.32,32.57,15,67,short_or_gappy
+ps_a7bdaab00ae9a05b,SOM,Rice (imported),SOS,1418,Garowe,8.4,48.48,0,67,short_or_gappy
+ps_a7d1c3710e62c54a,MDG,Maize,MGA,6862,Marofarihy,-22.02,47.97,0,67,short_or_gappy
+ps_a7d4b83652608feb,GNB,Rice (imported),XOF,3099,Catio,11.28,-15.26,31,67,short_or_gappy
+ps_a801c84ca3372058,SEN,Rice (imported),XOF,414,Fatick,14.33,-16.4,69,67,eligible
+ps_a83b98c1eb7c17e2,COD,Rice (imported),CDF,2793,Mambasa,1.22,29.45,0,0,short_or_gappy
+ps_a86048c8e9439f00,ZWE,Maize,ZWL,5401,Chinhoyi CBD,-17.36,30.19,0,67,short_or_gappy
+ps_a863e17291fda522,MOZ,Rice (imported),MZN,331,Maxixe,-23.86,35.35,49,67,eligible
+ps_a86a3cbf04461e70,GNB,Rice (imported),XOF,4567,Bissau-Pefine,11.87,-15.59,8,67,short_or_gappy
+ps_a883050cacb74629,SLE,Rice (imported),SLL,1788,Kono,8.65,-10.98,71,67,currency_review
+ps_a8aaceebd2cfaba1,RWA,Rice (imported),RWF,2368,Mahama (Camp),-2.31,30.84,16,67,short_or_gappy
+ps_a8c9bc65c642398a,NER,Rice (imported),XOF,624,Wadata,13.52,2.12,71,67,eligible
+ps_a8d12e59235f785b,MWI,Maize,MWK,819,Salima,-13.78,34.43,35,67,short_or_gappy
+ps_a8e5d4509ab1f305,SEN,Rice (imported),XOF,408,Castors,14.73,-17.45,13,67,short_or_gappy
+ps_a934d2e2293d38a2,GNB,Maize,XOF,4586,Tite,11.78,-15.4,1,67,short_or_gappy
+ps_a95ad8b5984b493a,RWA,Maize,RWF,1065,Kabacuzi,-2.47,29.58,0,67,short_or_gappy
+ps_a95b9e91b59078e1,MDG,Maize,MGA,6574,Soaserana,-23.88,44.91,0,67,short_or_gappy
+ps_aa076b275efd84de,ZWE,Maize,ZWL,5589,Sebhumane,-18.67,28.46,0,67,short_or_gappy
+ps_aa0bd5da9f00c52e,MLI,Maize,XOF,886,Koutiala,12.39,-5.46,71,67,eligible
+ps_aa1a1228643d7ee2,MLI,Rice (imported),XOF,3645,Kolondièba,11.08,-6.88,2,67,short_or_gappy
+ps_aa2c6b8148037d86,MDG,Rice (imported),MGA,6565,Gogogogo,-24.27,44.81,0,67,short_or_gappy
+ps_aa41c44881e5bab2,MDG,Rice (imported),MGA,6868,Vangaindrano,-23.35,47.6,0,67,short_or_gappy
+ps_aa44224ee8bf3a1c,KEN,Maize,KES,3262,Isiolo town,0.35,37.58,0,67,short_or_gappy
+ps_aa6705d3b31160ae,GIN,Rice (imported),GNF,2049,Lola,7.8,-8.53,65,67,eligible
+ps_aa75766964887bf8,MWI,Maize,MWK,807,Nkhamenya,-12.57,33.52,0,67,short_or_gappy
+ps_aa84a663f425ee52,MOZ,Rice (imported),MZN,318,Gorongoza,-18.68,34.07,40,67,short_or_gappy
+ps_aa8f7c2e8e53a5f0,NER,Rice (imported),XOF,575,Garare,13.8,7.99,49,67,eligible
+ps_aa9408981b3ae632,MLI,Maize,XOF,2519,Attara,15.66,-4.36,5,67,short_or_gappy
+ps_aad1041d1b9c4c3b,CAF,Maize,XAF,2203,Batangafo,7.3,18.28,46,67,short_or_gappy
+ps_ab36e2cda68f2a70,GNB,Rice (imported),XOF,4587,Bubaque,11.3,-15.83,28,67,short_or_gappy
+ps_ab4892095c7d8df0,MWI,Maize,MWK,771,Chimbiya,-15.08,34.58,0,67,short_or_gappy
+ps_ab570a57424f3e78,COD,Rice (imported),CDF,2312,Mweso,-1.13,29.04,0,0,short_or_gappy
+ps_ab6550898b61fb93,GNB,Rice (imported),XOF,4574,Sonaco,12.4,-14.48,28,67,short_or_gappy
+ps_aba7b26103293496,SEN,Rice (imported),XOF,407,Bignona,12.81,-16.23,46,67,short_or_gappy
+ps_abb9ed9f5522b147,ZWE,Maize,USD,2162,Suswe,-17.16,32.39,3,67,short_or_gappy
+ps_abd441024c9c2832,MWI,Maize,MWK,2115,Nsungwi,-13.53,33.46,0,67,short_or_gappy
+ps_abe959b75ecf03a2,MDG,Rice (imported),MGA,7110,Nosifeno,-23.59,47.01,0,67,short_or_gappy
+ps_abf426443a894c32,ZWE,Maize,ZWL,5461,Hwange,-18.22,26.3,0,67,short_or_gappy
+ps_ac1cb23b6ff0df60,MLI,Rice (imported),XOF,2034,Bourem Inaly,16.69,-2.85,18,67,short_or_gappy
+ps_ac4d0f3b9f1aef35,COD,Maize,CDF,2306,Libenge,3.65,18.64,0,0,short_or_gappy
+ps_ac7442c17fe32f56,COD,Rice (imported),CDF,152,Goma,-1.68,29.22,0,0,short_or_gappy
+ps_ac80df589c57f368,RWA,Maize,RWF,2381,Mugombwa,-2.68,29.85,0,67,short_or_gappy
+ps_aca81883a12d4fa7,MDG,Maize,MGA,7855,Andranomangatsiaka,-23.4,44.51,0,67,short_or_gappy
+ps_ace4aaba5b1fd8a7,GHA,Rice (imported),GHS,1720,Garu,10.85,-0.18,0,67,short_or_gappy
+ps_ace6162dc7911280,CIV,Maize,XOF,838,Guiglo,6.54,-7.49,9,67,short_or_gappy
+ps_acf58a49ce788428,GMB,Maize,GMD,1356,Jarreng,13.62,-15.18,32,67,short_or_gappy
+ps_ad1e836717e24b89,MWI,Maize,MWK,2121,Chinakanaka,-15.99,35.4,0,67,short_or_gappy
+ps_ad320561bfa6eba5,MWI,Maize,MWK,2224,Golomoti,-14.43,34.59,0,67,short_or_gappy
+ps_ad379e7cd7300168,MDG,Rice (imported),MGA,6562,Androimpano,-24.88,44.05,0,67,short_or_gappy
+ps_ad6088b78b196e88,TLS,Maize,USD,4154,Covalima,-9.31,125.26,28,67,short_or_gappy
+ps_ad6c3674a2738e5c,CAF,Maize,XAF,686,Bambari,5.76,20.67,67,67,eligible
+ps_ad8a96440504aa00,MWI,Maize,MWK,2223,Kamwendo,-13.82,34.02,0,67,short_or_gappy
+ps_adbdc6fa94195e68,GIN,Rice (imported),GNF,1571,Conakry-Madina,9.54,-13.66,63,67,eligible
+ps_adc629dea0444c06,ZWE,Maize,USD,2169,Chikafa,-15.97,30.38,1,67,short_or_gappy
+ps_adc6a54a33b34ff5,SEN,Rice (imported),XOF,446,Thiodaye,15.99,-13.66,55,67,eligible
+ps_add6ac8c6991642a,NER,Maize,XOF,617,Tchintabaraden,15.9,5.8,49,67,eligible
+ps_ade07dee06baeba7,TCD,Rice (imported),XAF,2294,Biltine,14.54,20.91,62,67,eligible
+ps_adf4db5610e1663d,RWA,Maize,RWF,2358,Ruyaga,-1.59,30.08,0,67,short_or_gappy
+ps_ae207e5996ab31dd,SOM,Rice (imported),SOS,2100,Dhuusamarreeb,5.54,46.39,0,67,short_or_gappy
+ps_ae258729765e35cf,MWI,Maize,MWK,2235,Phalula,-15.22,34.89,0,67,short_or_gappy
+ps_ae68ec51c3fb2d1e,RWA,Maize,RWF,2359,Kigeme,-2.49,29.52,0,67,short_or_gappy
+ps_aec2c64764f928c1,NER,Maize,XOF,567,Dosso Commune,13.05,3.19,70,67,eligible
+ps_aec8c95e3f083a97,MWI,Maize,MWK,1921,Mangochi Turn Off,-15.04,35.19,0,67,short_or_gappy
+ps_aef5c88d80b5bc45,RWA,Rice (imported),RWF,2373,Bubare,-1.6,30.25,27,67,short_or_gappy
+ps_af092beda0503774,MDG,Rice (imported),MGA,4618,Ankililoaka,-22.77,43.62,0,67,short_or_gappy
+ps_af0bb074c232a81f,MDG,Rice (imported),MGA,7860,Maromby,-24.36,46.57,0,67,short_or_gappy
+ps_af38c347eed9b757,MLI,Maize,XOF,890,Magnambougou,12.62,-7.95,56,67,eligible
+ps_af3e165a76f942fc,SOM,Rice (imported),SOS,1417,Gaalkacyo,6.77,47.42,38,67,short_or_gappy
+ps_af4b000947068cc9,MLI,Rice (imported),XOF,3639,Bintagoungou,16.42,-3.66,1,67,short_or_gappy
+ps_af617f17f204ca46,FJI,Maize,FJD,6709,Lautoka,-17.6,177.45,3,67,short_or_gappy
+ps_af648705fb411316,MWI,Maize,MWK,788,Mayaka,-15.58,35.37,0,67,short_or_gappy
+ps_af7f35376beb869e,NER,Maize,XOF,568,Dungass,13.06,9.34,40,67,short_or_gappy
+ps_b04d0e4c3534ca10,COD,Rice (imported),CDF,146,Mbandaka,0.07,18.27,3,0,short_or_gappy
+ps_b0509e2872079cf1,NER,Maize,XOF,613,Tahoua Commune,14.89,5.27,47,67,short_or_gappy
+ps_b06220bf77543c55,GNB,Maize,XOF,4593,Pirada,12.67,-14.15,1,67,short_or_gappy
+ps_b07995bc34198255,MDG,Rice (imported),MGA,6570,Maroarivo,-23.8,44.1,0,67,short_or_gappy
+ps_b08abdef037764bb,CAF,Maize,XAF,1791,Bouar,5.95,15.6,69,67,eligible
+ps_b091de8f5eb195a0,COD,Maize,CDF,2670,Kitule gare,-5.74,26.95,3,0,short_or_gappy
+ps_b0930a400c77167d,RWA,Maize,RWF,2367,Mugombwa (Camp),-2.67,29.85,0,67,short_or_gappy
+ps_b0939cc997358908,ZWE,Maize,ZWL,5501,Mutare CBD,-18.98,32.67,0,67,short_or_gappy
+ps_b0acdd93215d17b1,MDG,Maize,MGA,6868,Vangaindrano,-23.35,47.6,0,67,short_or_gappy
+ps_b17c5a470d8859e2,SOM,Rice (imported),SOS,1414,Bossaso,11.26,49.18,0,67,short_or_gappy
+ps_b189962ed76b3564,MOZ,Rice (imported),MZN,322,Nampula,-14.89,40.28,42,67,short_or_gappy
+ps_b19361ef91cd44ef,GHA,Rice (imported),GHS,223,Ejura,7.38,-1.37,0,67,short_or_gappy
+ps_b1caf94e64330733,GIN,Rice (imported),GNF,1573,Marché central (Labé),11.32,-12.29,71,67,eligible
+ps_b1fc8b3c674e0fe6,ZWE,Maize,USD,2189,Kasvisva,-17.23,28.5,8,67,short_or_gappy
+ps_b23244c7dcaca183,SEN,Rice (imported),XOF,5234,Ross Béthio,16.28,-16.14,1,67,short_or_gappy
+ps_b23565838018dd46,JOR,Rice (imported),JOD,2089,Al Aqaba,29.81,35.35,70,67,eligible
+ps_b27f18b5d0ca3dfa,MOZ,Rice (imported),MZN,2753,Vilanculos,-22.0,35.32,22,67,short_or_gappy
+ps_b2927d0307e92226,RWA,Rice (imported),RWF,2368,Mahama (Camp),-2.31,30.84,0,67,short_or_gappy
+ps_b294810bea264c80,MRT,Rice (imported),MRU,1626,Ouadane,20.93,-11.62,17,67,short_or_gappy
+ps_b2994e5f4e15b14a,MLI,Rice (imported),XOF,251,Koulikoro Ba,12.89,-7.54,71,67,eligible
+ps_b2a811a494c448d9,MRT,Rice (imported),MRU,695,Adel Bagrou,15.53,-7.03,27,67,short_or_gappy
+ps_b2ca80221a42e12f,RWA,Rice (imported),RWF,2357,Kageyo,-1.6,30.08,0,67,short_or_gappy
+ps_b2f9dff9dff6b45b,MWI,Maize,MWK,2132,Nsanama,-15.0,35.49,0,67,short_or_gappy
+ps_b342ed42c3d33953,SEN,Rice (imported),XOF,428,Mbar,14.54,-15.76,7,67,short_or_gappy
+ps_b34f9d24e37da69d,MWI,Maize,MWK,829,Kasiya,-12.8,33.72,4,67,short_or_gappy
+ps_b35a6ccab22212f5,ZWE,Maize,USD,2143,Negande,-17.13,28.36,11,67,short_or_gappy
+ps_b3642cb770810c99,MLI,Rice (imported),XOF,896,Niamakoro,12.58,-7.96,71,67,eligible
+ps_b377d95772041f71,MWI,Maize,MWK,2119,Chikweo,-14.77,35.67,0,67,short_or_gappy
+ps_b3b2142b34e764e4,BEN,Rice (imported),XOF,2761,Affamè,6.91,2.47,38,67,short_or_gappy
+ps_b3e8c147b8472edd,RWA,Rice (imported),RWF,1052,Byumba,-1.58,30.06,0,67,short_or_gappy
+ps_b3ef8497f9bcbdc2,MWI,Maize,MWK,2193,Nsanje Boma,-16.93,35.26,14,67,short_or_gappy
+ps_b41ac8630bdd7a9e,ZWE,Maize,ZWL,2166,Nyamukoho,-17.07,32.32,0,67,short_or_gappy
+ps_b44debd3d53e41ad,MLI,Rice (imported),XOF,2029,Kikara,15.0,-2.95,63,67,eligible
+ps_b49157236b46a566,GMB,Maize,GMD,286,Ker Pate Kore,13.59,-15.97,32,67,short_or_gappy
+ps_b504371b54e1fdb1,COD,Maize,CDF,2419,Mukoso,-6.25,19.16,2,0,short_or_gappy
+ps_b5332f26ad0776db,JOR,Rice (imported),JOD,2091,Zarqa,32.06,36.09,71,67,eligible
+ps_b55593861a06f286,MWI,Maize,MWK,831,Nambuma,-13.7,33.6,0,67,short_or_gappy
+ps_b5863044ca5907b4,MLI,Rice (imported),XOF,894,M'Pèssoba,12.67,-5.72,66,67,eligible
+ps_b59e28686e5bebcc,MDG,Maize,MGA,7863,Mahabo Betroka,-23.66,46.14,0,67,short_or_gappy
+ps_b5d433e61d1c2a9b,MDG,Maize,MGA,7207,Maroalopoty,-25.17,46.25,0,67,short_or_gappy
+ps_b5fb0703e7f03a8e,COD,Maize,CDF,151,Bunia,1.57,30.25,19,0,short_or_gappy
+ps_b5fdb8ad69845d5e,JOR,Rice (imported),JOD,2093,Maan,30.35,36.57,71,67,eligible
+ps_b61ef492508b2514,MDG,Maize,MGA,6864,Nosy Varika,-20.58,48.53,0,67,short_or_gappy
+ps_b62905164464ae8f,SOM,Rice (imported),SOS,2110,Baidoa,3.12,43.65,0,67,short_or_gappy
+ps_b6343c6098e7df68,BEN,Rice (imported),XOF,2776,Sèdjè-Dénou,6.72,2.38,37,67,short_or_gappy
+ps_b6389c5bff66da5a,SOM,Rice (imported),SOS,2590,Laas Caanood,8.48,47.36,46,67,short_or_gappy
+ps_b64cce7452624e02,GNB,Maize,XOF,4576,Bigene,12.44,-15.54,5,67,short_or_gappy
+ps_b672776e81e1ed8c,BFA,Rice (imported),XOF,1893,Ouahigouya,13.57,-2.41,31,67,short_or_gappy
+ps_b68ccc89a77d2ae2,MLI,Rice (imported),XOF,2018,Menaka,15.92,2.4,64,67,eligible
+ps_b69290cfebd02f5a,RWA,Rice (imported),RWF,2359,Kigeme,-2.49,29.52,0,67,short_or_gappy
+ps_b6955eed1b91d76f,COD,Maize,CDF,147,Uvira,-3.41,29.14,16,0,short_or_gappy
+ps_b699ca6f17d0ac52,COD,Rice (imported),CDF,2273,Biringi,2.8,30.34,0,0,short_or_gappy
+ps_b6a9f4baab59de2a,NER,Rice (imported),XOF,595,Kornaka,14.1,6.9,25,67,short_or_gappy
+ps_b779508cfc827796,MLI,Maize,XOF,858,Badalabougou,12.62,-7.98,71,67,eligible
+ps_b779aae5b56044f7,MLI,Rice (imported),XOF,2035,Douekire,16.57,-3.37,5,67,short_or_gappy
+ps_b7d58631b3367121,SEN,Rice (imported),XOF,413,Diourbel,14.65,-16.23,71,67,eligible
+ps_b8193ccf58ba16f6,CAF,Maize,XAF,2078,Carnot,4.94,15.87,69,67,eligible
+ps_b88896ec4075aa39,TJK,Maize,TJS,6755,Qubodiyon,37.4,68.18,0,67,short_or_gappy
+ps_b88daafaaef475fc,TLS,Maize,USD,3778,Aileu,-8.73,125.57,27,67,short_or_gappy
+ps_b89eb221bd9458e9,ZWE,Maize,ZWL,5479,Charara,-16.55,28.96,0,67,short_or_gappy
+ps_b8ba28ca3f44a2b5,YEM,Rice (imported),YER,1945,Mahweet City,15.47,43.54,71,0,insufficient_cpi
+ps_b916338297dc34f4,MRT,Rice (imported),MRU,1635,Twil,15.52,-10.13,0,67,short_or_gappy
+ps_b91f4db9d430a128,RWA,Maize,RWF,2371,Kigeme (Camp),-2.48,29.52,33,67,short_or_gappy
+ps_b93ac8783d65691c,MDG,Rice (imported),MGA,7862,Antsapanana,-18.98,48.94,0,67,short_or_gappy
+ps_b9427baead508d97,MWI,Maize,MWK,780,Kasungu Boma,-13.03,33.48,0,67,short_or_gappy
+ps_b94362a48d37eb28,MRT,Rice (imported),MRU,1620,Mbagne,16.15,-13.78,0,67,short_or_gappy
+ps_b982e38d93253a43,MLI,Maize,XOF,2012,Bambara Maoude,16.77,-2.99,1,67,short_or_gappy
+ps_b9c6fe09ef589529,COD,Rice (imported),CDF,150,Nyawera,-2.51,28.86,0,0,short_or_gappy
+ps_b9c9f8fdd5654646,MRT,Maize,MRU,1635,Twil,15.52,-10.13,0,67,short_or_gappy
+ps_b9d51a0d97044057,BEN,Rice (imported),XOF,1760,Glazoué,7.97,2.24,44,67,short_or_gappy
+ps_ba3d1a21c33df175,YEM,Rice (imported),YER,1937,Marib City - Al mujmaa,15.46,45.33,71,0,insufficient_cpi
+ps_ba424223419a1c0c,DJI,Rice (imported),DJF,536,Arta,11.52,42.84,71,67,eligible
+ps_ba5f6fb1564b968c,MDG,Maize,MGA,4617,Toliara,-23.35,43.68,0,67,short_or_gappy
+ps_babde39b44f04bf8,MWI,Maize,MWK,783,Luchenza,-16.01,35.31,6,67,short_or_gappy
+ps_bacb7075f4b10266,RWA,Maize,RWF,2357,Kageyo,-1.6,30.08,0,67,short_or_gappy
+ps_badff42dd2ef8313,MDG,Rice (imported),MGA,6579,Sakamasay,-23.97,44.61,0,67,short_or_gappy
+ps_baf843039c753c12,MLI,Rice (imported),XOF,2520,Tin essako,18.44,1.42,26,67,short_or_gappy
+ps_bb79c0f9a2eb4f78,RWA,Maize,RWF,1089,Ndago,-2.42,29.88,1,67,short_or_gappy
+ps_bb8a822850c54977,MDG,Maize,MGA,6559,Jafaro,-24.92,45.44,0,67,short_or_gappy
+ps_bbfd6af14490b782,NER,Rice (imported),XOF,585,Ingall,16.79,6.93,69,67,eligible
+ps_bbfdb631301aefd6,TJK,Maize,TJS,306,Bokhtar,37.84,68.78,0,67,short_or_gappy
+ps_bc003c393f722b2c,ZWE,Maize,ZWL,2158,Neshuro,-20.95,30.65,0,67,short_or_gappy
+ps_bc076617403a4bea,MDG,Maize,MGA,6575,Tameantsoa,-23.54,44.3,0,67,short_or_gappy
+ps_bc16d62d7d86aa6e,TCD,Rice (imported),XAF,2297,Ngouri,13.64,15.37,11,67,short_or_gappy
+ps_bc5e45c9a174488e,MRT,Maize,MRU,1614,Barkéol,16.64,-12.5,1,67,short_or_gappy
+ps_bc70e0a422b0e18d,SEN,Rice (imported),XOF,433,Orkodiere,15.28,-12.96,56,67,eligible
+ps_bc722838f862c510,MLI,Maize,XOF,1815,Yanfolila,11.18,-8.15,65,67,eligible
+ps_bcc64cb999398a1d,COD,Maize,CDF,148,Kabalo,-6.05,26.92,0,0,short_or_gappy
+ps_bcec437d9aa8ef4e,RWA,Rice (imported),RWF,2355,Gihembe (Camp),-1.6,30.08,0,67,short_or_gappy
+ps_bcfc2271d8b8c8aa,MLI,Maize,XOF,1817,Koro,14.06,-3.08,1,67,short_or_gappy
+ps_bd16807c0b27165b,MWI,Maize,MWK,2122,Chinamwali,-15.38,35.36,0,67,short_or_gappy
+ps_bd4fdb564e2eef36,SOM,Rice (imported),SOS,2104,Karaan,2.07,45.39,14,67,short_or_gappy
+ps_bd93de7ae9d8e239,MLI,Rice (imported),XOF,3631,N'gouma,15.64,-3.37,24,67,short_or_gappy
+ps_bdced55edf6c478f,ZWE,Maize,ZWL,2189,Kasvisva,-17.23,28.5,0,67,short_or_gappy
+ps_bddad0f51c9b0178,MDG,Rice (imported),MGA,7855,Andranomangatsiaka,-23.4,44.51,0,67,short_or_gappy
+ps_bdec622768534f94,RWA,Rice (imported),RWF,2374,Mugera,-1.6,30.28,0,67,short_or_gappy
+ps_be1bff12fd401519,FJI,Maize,FJD,6714,Sigatoka,-18.14,177.51,2,67,short_or_gappy
+ps_be866097c715b92c,NER,Maize,XOF,580,Goure,13.98,10.27,69,67,eligible
+ps_be9fed56c51eb2af,COD,Rice (imported),CDF,2264,Zkele,-6.41,20.8,10,0,short_or_gappy
+ps_bef8fe426e29645b,SOM,Rice (imported),SOS,1419,Hargeysa,9.56,44.07,26,67,short_or_gappy
+ps_bf7d0992a83a1dfb,MLI,Maize,XOF,255,Tombouctou,16.77,-3.01,70,67,eligible
+ps_bfd88e9df646249a,COD,Maize,CDF,2264,Zkele,-6.41,20.8,10,0,short_or_gappy
+ps_bfec91351417e088,MWI,Maize,MWK,2230,Lirangwe,-15.53,35.02,0,67,short_or_gappy
+ps_c0543fcde1351d68,NER,Rice (imported),XOF,1463,Zinder Commune,13.81,8.98,57,67,eligible
+ps_c05e1389535ebcca,DJI,Rice (imported),DJF,539,Obock,11.96,43.29,71,67,eligible
+ps_c08d2f778d9372c6,NER,Rice (imported),XOF,598,Magaria,13.18,8.5,71,67,eligible
+ps_c08d3239e5743d38,MDG,Maize,MGA,6577,Efoetse,-24.08,43.7,0,67,short_or_gappy
+ps_c0aaa5854c7ff957,MLI,Rice (imported),XOF,891,Medine,12.65,-8.0,70,67,eligible
+ps_c0dcf292d74350ca,GHA,Maize,GHS,222,Wa,10.05,-2.48,0,67,short_or_gappy
+ps_c0debd43100016a8,MLI,Rice (imported),XOF,910,Zangasso,11.58,-6.03,65,67,eligible
+ps_c13af07b29a86806,MLI,Rice (imported),XOF,859,Badinko,12.97,-9.22,55,67,eligible
+ps_c1455abdd3ca3dc3,MWI,Maize,MWK,2232,Thyolo Boma,-16.07,35.15,0,67,short_or_gappy
+ps_c146a70909c1d230,MWI,Maize,MWK,2112,Kambilonje,-15.0,34.67,0,67,short_or_gappy
+ps_c15107e9fd7164be,MRT,Rice (imported),MRU,1611,Aioun,16.7,-9.6,6,67,short_or_gappy
+ps_c1544bea060d9be8,BEN,Rice (imported),XOF,1762,Kétou,7.36,2.6,43,67,short_or_gappy
+ps_c1671576ad567f53,BEN,Rice (imported),XOF,2778,Tatonnoukon,6.97,2.57,37,67,short_or_gappy
+ps_c171574a50bb865d,GIN,Maize,GNF,2049,Lola,7.8,-8.53,65,67,eligible
+ps_c18fe7387e310d9e,NER,Rice (imported),XOF,546,Agadez Commune,16.97,7.99,70,67,eligible
+ps_c1e050ae6494fdca,COD,Maize,CDF,2798,Bele,3.59,30.17,0,0,short_or_gappy
+ps_c1e13e18738f7dee,COD,Rice (imported),CDF,3038,Mugunga3,-1.61,29.16,0,0,short_or_gappy
+ps_c1f5f485443e78f9,GNB,Maize,XOF,4594,Empada,11.54,-15.22,8,67,short_or_gappy
+ps_c24067f497c2fe9d,ZWE,Maize,ZWL,5507,Torwood 1,-19.01,29.72,0,67,short_or_gappy
+ps_c241fab53806ab49,COD,Rice (imported),CDF,2267,Kamalenga,-6.46,20.79,17,0,short_or_gappy
+ps_c2a930e23edc1611,ZWE,Maize,ZWL,5424,Nembudzia,-17.71,29.01,0,67,short_or_gappy
+ps_c2adb57ba2341ac0,MLI,Maize,XOF,1682,Kati,12.75,-8.07,71,67,eligible
+ps_c2f92d847920adb9,MOZ,Rice (imported),MZN,321,Maputo,-25.97,32.59,68,67,eligible
+ps_c30d97cecafd574c,JOR,Rice (imported),JOD,2083,Irbid,32.55,35.8,71,67,eligible
+ps_c3320e241b8b0464,MWI,Maize,MWK,828,Jenda,-12.35,33.55,0,67,short_or_gappy
+ps_c339456fb4fda302,RWA,Maize,RWF,2357,Kageyo,-1.6,30.08,25,67,short_or_gappy
+ps_c34f121e52809c8c,GNB,Rice (imported),XOF,1923,Nhambane,12.17,-14.65,38,67,short_or_gappy
+ps_c35ea372530cd5de,NER,Maize,XOF,1463,Zinder Commune,13.81,8.98,56,67,eligible
+ps_c3946e82e448e9fa,RWA,Rice (imported),RWF,2359,Kigeme,-2.49,29.52,0,67,short_or_gappy
+ps_c39749057c332af2,NER,Rice (imported),XOF,626,Balayara,13.78,2.95,54,67,eligible
+ps_c3e0d6c7187f3909,MLI,Rice (imported),XOF,2024,Diafarabé,14.14,-5.02,1,67,short_or_gappy
+ps_c4141cc71fb80148,GHA,Rice (imported),GHS,221,Bolga,10.79,-0.85,0,67,short_or_gappy
+ps_c4204538d1db770a,MLI,Maize,XOF,2018,Menaka,15.92,2.4,1,67,short_or_gappy
+ps_c454ead44751e217,ZWE,Maize,USD,2184,Mutambi,-20.47,30.28,1,67,short_or_gappy
+ps_c471956c1791a140,COD,Rice (imported),CDF,2266,Kamwesha,-6.22,21.42,0,0,short_or_gappy
+ps_c4760344ed27bff3,MDG,Maize,MGA,6563,Ankilimivory,-24.47,44.97,0,67,short_or_gappy
+ps_c4925735c75deaa9,COD,Maize,CDF,3040,Ndjoko Punda,-5.45,21.0,0,0,short_or_gappy
+ps_c4cf781511d92616,MRT,Maize,MRU,1627,Ould Yenge,15.52,-11.72,0,67,short_or_gappy
+ps_c4df93e6ffc768e7,MDG,Maize,MGA,6562,Androimpano,-24.88,44.05,0,67,short_or_gappy
+ps_c4e1f93532663c2b,NER,Maize,XOF,551,Bakin Birgi,14.26,8.79,24,67,short_or_gappy
+ps_c56458047b50bde3,RWA,Rice (imported),RWF,2376,Kiziba (Camp),-2.13,29.36,0,67,short_or_gappy
+ps_c579ee955af97ff2,RWA,Maize,RWF,1065,Kabacuzi,-2.47,29.58,0,67,short_or_gappy
+ps_c5e163a7577225da,MLI,Rice (imported),XOF,1814,Kolokani,13.58,-8.03,67,67,eligible
+ps_c618ba249debb643,MLI,Maize,XOF,879,Kayes N'Dy,14.44,-11.43,63,67,eligible
+ps_c6250c427185c8bb,COD,Rice (imported),CDF,2791,Bule,1.55,30.3,0,0,short_or_gappy
+ps_c67b70bbba98e5c1,MWI,Maize,MWK,2112,Kambilonje,-15.0,34.67,0,67,short_or_gappy
+ps_c67d5cdf00a32d5b,RWA,Maize,RWF,1095,Nyakarambi,-2.27,30.68,41,67,short_or_gappy
+ps_c6879932cd2e6b6c,MLI,Maize,XOF,859,Badinko,12.97,-9.22,55,67,eligible
+ps_c6d5567e183a4b7e,YEM,Rice (imported),YER,1947,Al Jabeen,14.7,43.6,71,0,insufficient_cpi
+ps_c7484c943585a305,GMB,Maize,GMD,280,Basse Santa su,13.32,-14.22,68,67,eligible
+ps_c757c86078e228dc,SLE,Rice (imported),SLL,1789,Kambia,9.12,-12.92,71,67,currency_review
+ps_c7f91d9eef16d850,COD,Maize,CDF,2672,Ngwena gare,-6.4,26.72,8,0,short_or_gappy
+ps_c86ff1dfc1c382a4,GNB,Maize,XOF,4585,Prabis,11.8,-15.74,1,67,short_or_gappy
+ps_c888f0eed1f234da,SOM,Rice (imported),SOS,2103,Xudur,4.12,43.89,0,67,short_or_gappy
+ps_c8a2325996fafdca,TCD,Rice (imported),XAF,2755,Melfi,11.06,17.93,40,67,short_or_gappy
+ps_c8cdb4d4214d30a3,MRT,Rice (imported),MRU,1632,Tidjikja,18.55,-11.43,6,67,short_or_gappy
+ps_c91faa9833e15483,GNB,Rice (imported),XOF,4573,Cacine,11.13,-15.02,28,67,short_or_gappy
+ps_c929403aeb3ebc67,ZWE,Maize,ZWL,724,Sakubva,-19.0,32.64,0,67,short_or_gappy
+ps_c940396ee33e7f36,MDG,Maize,MGA,4644,Antanimora Atsimo,-24.82,45.65,0,67,short_or_gappy
+ps_c9507a000945569b,NER,Rice (imported),XOF,604,Mayahi,13.96,7.67,70,67,eligible
+ps_c956d7b4ffdcaca4,COD,Rice (imported),CDF,147,Uvira,-3.41,29.14,22,0,short_or_gappy
+ps_c9ce0497e3ebb178,COD,Maize,CDF,2313,Nyanzale,-1.02,29.11,17,0,short_or_gappy
+ps_c9ee70f184aaf213,COD,Rice (imported),CDF,2306,Libenge,3.65,18.64,0,0,short_or_gappy
+ps_ca1cdba6ce90baa1,COD,Maize,CDF,2272,Pweto,-8.47,28.9,14,0,short_or_gappy
+ps_ca25c40246d19546,GMB,Maize,GMD,916,Brikamaba,13.53,-14.93,32,67,short_or_gappy
+ps_ca3ad31e5e140db6,MRT,Rice (imported),MRU,1635,Twil,15.52,-10.13,23,67,short_or_gappy
+ps_ca4bb9766cf2533e,MWI,Maize,MWK,2234,Mbela,-14.91,35.06,0,67,short_or_gappy
+ps_ca7f9c7195e05cd8,MLI,Maize,XOF,2031,Tenenkou,14.45,-4.92,27,67,short_or_gappy
+ps_cae4986d6f8158cd,RWA,Maize,RWF,1106,Rukomo,-1.63,30.1,9,67,short_or_gappy
+ps_cb1ccf54d48325d2,SOM,Rice (imported),SOS,2107,Afgooye,2.14,45.12,17,67,short_or_gappy
+ps_cb42a79d913e4dd0,NER,Rice (imported),XOF,617,Tchintabaraden,15.9,5.8,51,67,eligible
+ps_cb964c05e76f231b,GNB,Rice (imported),XOF,4581,Fulacunda,11.77,-15.17,28,67,short_or_gappy
+ps_cbc6ec05a4d8690b,ZWE,Maize,USD,2151,Maphisa,-21.07,28.45,8,67,short_or_gappy
+ps_cbc7e0ff893dfc1e,MLI,Rice (imported),XOF,1812,Kouremalé,11.95,-8.78,56,67,eligible
+ps_cbe442a53f3aa4e9,TGO,Rice (imported),XOF,2659,Korbongou,10.94,0.3,65,67,eligible
+ps_cc0728f70611c608,MLI,Maize,XOF,251,Koulikoro Ba,12.89,-7.54,71,67,eligible
+ps_cc29a09598fd2b35,MLI,Rice (imported),XOF,1932,Youwarou,15.38,-4.26,5,67,short_or_gappy
+ps_cc31c277d960e43a,MDG,Maize,MGA,4639,Ejeda,-24.35,44.52,0,67,short_or_gappy
+ps_cc732a1de58171ed,MLI,Maize,XOF,895,Nara,15.17,-7.28,26,67,short_or_gappy
+ps_cc7de65062b6101f,KEN,Maize,KES,4236,Moroto (Mombasa),-4.03,39.66,0,67,short_or_gappy
+ps_ccae3875a08dafa8,MWI,Maize,MWK,797,Muloza,-16.08,35.73,0,67,short_or_gappy
+ps_ccc186c071975844,GNB,Maize,XOF,3104,Gabu,12.28,-14.22,29,67,short_or_gappy
+ps_cce5c77875601533,MLI,Rice (imported),XOF,253,Niarela,12.65,-8.0,71,67,eligible
+ps_cd3ddebafd52ee31,RWA,Rice (imported),RWF,2359,Kigeme,-2.49,29.52,34,67,short_or_gappy
+ps_cd41a998dcbe3c0a,BEN,Rice (imported),XOF,2763,Bassila,9.01,1.67,39,67,short_or_gappy
+ps_cd66173dcb47715c,ZWE,Maize,ZWL,5476,Jumbo,-16.51,28.85,0,67,short_or_gappy
+ps_cd6f4de41d6a2952,MWI,Maize,MWK,2228,Manyamula,-11.94,33.45,0,67,short_or_gappy
+ps_cd7b6971ee515db6,JOR,Rice (imported),JOD,2088,Al Karak,31.16,35.8,71,67,eligible
+ps_cd8f72e5f4cff409,RWA,Rice (imported),RWF,1057,Gasarenda,-2.51,29.48,0,67,short_or_gappy
+ps_cda81e5c7e6866c8,KEN,Maize,KES,4625,Kawangware (Nairobi),-1.28,36.74,0,67,short_or_gappy
+ps_cdaa02c9d214ebd2,COD,Maize,CDF,2277,Kajiba,-5.69,22.99,0,0,short_or_gappy
+ps_cdb59d5d6505f10d,MWI,Maize,MWK,2113,Khuwi,-13.43,33.83,0,67,short_or_gappy
+ps_cdcb60532964419a,MLI,Maize,XOF,248,Gao,16.27,-0.04,71,67,eligible
+ps_cdd0c69ee6bb6db8,ZWE,Maize,USD,2155,Bazha,-20.6,28.33,4,67,short_or_gappy
+ps_cdee16e3e04bcdcb,BFA,Rice (imported),XOF,3378,Hamélé,11.01,-2.75,68,67,eligible
+ps_cdef737af041de89,COD,Maize,CDF,2266,Kamwesha,-6.22,21.42,0,0,short_or_gappy
+ps_ce4fef57e31891e7,MLI,Rice (imported),XOF,911,Macina,14.0,-5.73,39,67,short_or_gappy
+ps_ce504c032eea26d1,COD,Maize,CDF,1649,Gbadolite,4.28,21.02,15,0,short_or_gappy
+ps_ce5bf42ae4b9e95e,MDG,Maize,MGA,6560,Amboropotsy,-24.8,44.8,0,67,short_or_gappy
+ps_ce631facd746ba1e,MLI,Rice (imported),XOF,871,Djenne,13.9,-4.56,26,67,short_or_gappy
+ps_ce7fa59c4c5831fd,COD,Maize,CDF,2268,Lusenda,-3.78,29.09,1,0,short_or_gappy
+ps_ce8df26b64df776a,NER,Rice (imported),XOF,573,Filingue,14.35,3.32,64,67,eligible
+ps_cee5b395dbb6df69,MLI,Maize,XOF,908,Tonka,16.13,-3.75,70,67,eligible
+ps_cefdd30c40469194,COD,Rice (imported),CDF,1602,Kananga,-5.9,22.42,9,0,short_or_gappy
+ps_cf07d34c782eedf5,BFA,Rice (imported),XOF,141,Tougan,13.07,-3.07,32,67,short_or_gappy
+ps_cf17dfc3ebeffd07,COD,Maize,CDF,1607,Beni,0.5,29.47,0,0,short_or_gappy
+ps_cf5db41376b83661,MDG,Maize,MGA,737,Amboasary Sud,-25.04,46.38,0,67,short_or_gappy
+ps_cf6e85bac1dc5dcf,GMB,Maize,GMD,3737,Fass Njaga Choi,13.56,-16.43,32,67,short_or_gappy
+ps_cf8167a4732129f5,BEN,Rice (imported),XOF,2770,Hozin,6.6,2.55,38,67,short_or_gappy
+ps_cf95bb389066aa01,COD,Maize,CDF,3036,Alanine,-1.66,29.2,0,0,short_or_gappy
+ps_d02d77eb52ae22b5,MWI,Maize,MWK,2121,Chinakanaka,-15.99,35.4,0,67,short_or_gappy
+ps_d0465a8532e12a28,MOZ,Rice (imported),MZN,2739,Mabote,-22.04,34.13,29,67,short_or_gappy
+ps_d04c09862791d969,GNB,Rice (imported),XOF,3102,Quinhamel,11.89,-15.86,31,67,short_or_gappy
+ps_d06335aae3928bd4,SOM,Rice (imported),SOS,2102,Doolow,4.16,42.08,28,67,short_or_gappy
+ps_d07d53a12478fc11,RWA,Rice (imported),RWF,2372,Nyabiheke (Camp),-1.6,30.26,0,67,short_or_gappy
+ps_d089b3a660bd2ab9,MLI,Maize,XOF,2518,Annefif,18.45,1.4,4,67,short_or_gappy
+ps_d08c3c9b41371c30,MDG,Rice (imported),MGA,6862,Marofarihy,-22.02,47.97,0,67,short_or_gappy
+ps_d09999c92ff0df4d,SOM,Rice (imported),SOS,1416,Ceerigaabo,10.62,47.37,24,67,short_or_gappy
+ps_d0a32ad383fdab74,ZWE,Maize,ZWL,5532,Chiredzi Urban,-21.05,31.67,0,67,short_or_gappy
+ps_d0b74fe865684efc,MWI,Maize,MWK,2192,Nkhate,-16.15,34.96,0,67,short_or_gappy
+ps_d1205fbcb641763e,MRT,Maize,MRU,1624,Nema,16.62,-7.25,6,67,short_or_gappy
+ps_d127a760fe2000fc,GNB,Rice (imported),XOF,4575,Caravela,11.49,-16.3,27,67,short_or_gappy
+ps_d1707113dfd8be66,YEM,Rice (imported),YER,1934,Mukalla City,14.53,49.13,71,0,insufficient_cpi
+ps_d17e1155c59436d0,MLI,Maize,XOF,884,Koumantou,11.41,-6.85,65,67,eligible
+ps_d1987e5445aa45c0,COD,Maize,CDF,3041,Kasongo Mule,-4.92,22.59,0,0,short_or_gappy
+ps_d1ca172ed2b65f0c,RWA,Maize,RWF,2376,Kiziba (Camp),-2.13,29.36,34,67,short_or_gappy
+ps_d207851f9904180f,COD,Maize,CDF,2273,Biringi,2.8,30.34,0,0,short_or_gappy
+ps_d258fd4e43536daf,NER,Rice (imported),XOF,609,Petit Marche,13.52,2.12,38,67,short_or_gappy
+ps_d25d03a738e61b71,GNB,Rice (imported),XOF,4594,Empada,11.54,-15.22,27,67,short_or_gappy
+ps_d26962a32887828a,BEN,Rice (imported),XOF,2777,Sékou,6.63,2.22,37,67,short_or_gappy
+ps_d28cfe8cd8ca8462,TCD,Rice (imported),XAF,2290,Goz Beida,12.23,21.41,11,67,short_or_gappy
+ps_d29676dd08a67324,NER,Maize,XOF,591,Kazoe,14.22,9.97,7,67,short_or_gappy
+ps_d2a5a6ecaba78520,CIV,Maize,XOF,1807,Korhogo,9.46,-5.63,35,67,short_or_gappy
+ps_d2e5596d0d9228dc,MLI,Rice (imported),XOF,906,Sogoniko,12.61,-7.96,56,67,eligible
+ps_d304467fd7d892b9,NER,Maize,XOF,600,Maine Soroa,13.21,12.02,45,67,short_or_gappy
+ps_d3174ba255c1a794,ZWE,Maize,USD,2136,Madlambudzi,-20.15,27.45,1,67,short_or_gappy
+ps_d3236f402f1065a4,ZWE,Maize,ZWL,5590,Mpumelelo,-19.07,28.77,0,67,short_or_gappy
+ps_d333fa42bd5cd335,BEN,Rice (imported),XOF,2771,Karimama,12.07,3.18,34,67,short_or_gappy
+ps_d3375b85b749ec8c,GMB,Maize,GMD,915,Wellingara,13.63,-15.03,32,67,short_or_gappy
+ps_d3484f5e46aea6b7,RWA,Maize,RWF,2368,Mahama (Camp),-2.31,30.84,0,67,short_or_gappy
+ps_d34b6c654c688095,GIN,Maize,GNF,1573,Marché central (Labé),11.32,-12.29,66,67,eligible
+ps_d354188490744424,TCD,Rice (imported),XAF,2286,Aboudeia,11.45,19.28,42,67,short_or_gappy
+ps_d3593fbd1d792261,MOZ,Rice (imported),MZN,2742,Mandimba,-14.35,35.65,32,67,short_or_gappy
+ps_d35c6669b743f5e3,ZWE,Maize,ZWL,5480,Mbizo 1,-18.91,29.84,0,67,short_or_gappy
+ps_d374a408e80b65c2,ZWE,Maize,USD,2182,Mabasa,-20.15,30.09,3,67,short_or_gappy
+ps_d382dd70ad7155cd,MLI,Maize,XOF,885,Koury,12.18,-4.8,64,67,eligible
+ps_d3c12bb803a1e170,CAF,Maize,XAF,2218,Boda,4.32,17.46,14,67,short_or_gappy
+ps_d3c221526b58b0b5,MLI,Rice (imported),XOF,905,Sirakorola,13.29,-7.57,67,67,eligible
+ps_d3e2280bb9a1e327,MLI,Rice (imported),XOF,902,Ségou Château,13.43,-6.22,1,67,short_or_gappy
+ps_d3eb26910cd88e97,MDG,Rice (imported),MGA,4617,Toliara,-23.35,43.68,0,67,short_or_gappy
+ps_d4017f2d246c0f8e,COD,Maize,CDF,2275,Mwetshi,-4.73,22.64,0,0,short_or_gappy
+ps_d41480cb2c4b6b1d,MWI,Maize,MWK,2117,Kameme,-9.57,33.09,0,67,short_or_gappy
+ps_d46d53711809783e,RWA,Rice (imported),RWF,2358,Ruyaga,-1.59,30.08,30,67,short_or_gappy
+ps_d4a2d9e6c576ad79,NER,Maize,XOF,573,Filingue,14.35,3.32,64,67,eligible
+ps_d4ad99726170249f,COD,Maize,CDF,2794,Mahagi,1.98,30.58,0,0,short_or_gappy
+ps_d4ae1710e279174b,MDG,Rice (imported),MGA,6573,Soamanonga,-23.88,44.79,0,67,short_or_gappy
+ps_d4b9f72b50576704,MRT,Maize,MRU,1614,Barkéol,16.64,-12.5,0,67,short_or_gappy
+ps_d4ec31e3d689f17c,YEM,Rice (imported),YER,1942,Ibb City,13.98,44.19,71,0,insufficient_cpi
+ps_d52dabd9f02b1ddf,ZWE,Maize,ZWL,5378,Mukore,-20.13,31.84,0,67,short_or_gappy
+ps_d5740217c84bce10,SEN,Rice (imported),XOF,431,Ndiagne,15.1,-15.96,2,67,short_or_gappy
+ps_d5b8614926c2a709,MDG,Maize,MGA,7862,Antsapanana,-18.98,48.94,0,67,short_or_gappy
+ps_d5c819cbe9ddee90,JOR,Rice (imported),JOD,2086,Al Balqa,32.03,35.7,71,67,eligible
+ps_d5d38915bb89c41f,NER,Maize,XOF,565,Dogondoutchi,13.64,4.03,68,67,eligible
+ps_d620a34a5f5c5a8d,ZWE,Maize,USD,715,Renkini Bus Terminus,,,0,67,identity_review
+ps_d6256887bce02b6b,MDG,Maize,MGA,4972,Andalatanosy,-24.67,45.6,0,67,short_or_gappy
+ps_d62f4a88f7b7ce6f,COD,Rice (imported),CDF,3216,Luebo,-5.35,21.42,0,0,short_or_gappy
+ps_d630375c9cdf5400,BFA,Rice (imported),XOF,3373,Gaoua,10.33,-3.18,69,67,eligible
+ps_d6893642d6897cf0,RWA,Rice (imported),RWF,2355,Gihembe (Camp),-1.6,30.08,42,67,short_or_gappy
+ps_d68c5360776607c1,NER,Rice (imported),XOF,576,Garhanga,14.56,5.76,8,67,short_or_gappy
+ps_d6e73a7138c7c054,MDG,Rice (imported),MGA,6577,Efoetse,-24.08,43.7,0,67,short_or_gappy
+ps_d6faea633ff35bdf,YEM,Rice (imported),YER,1941,Addaleh Town - Al Tadamhn,13.7,44.73,71,0,insufficient_cpi
+ps_d6fc52606327531c,GMB,Maize,GMD,288,Kwinella Nya Kunda,13.4,-15.8,32,67,short_or_gappy
+ps_d6fe6154f9395419,RWA,Maize,RWF,2376,Kiziba (Camp),-2.13,29.36,0,67,short_or_gappy
+ps_d73a3e1292ef1aaf,CAF,Maize,XAF,2060,Nola,3.52,16.04,58,67,eligible
+ps_d73b837aa956c609,ZWE,Maize,USD,721,Tshovani,,,0,67,identity_review
+ps_d7572ac025863b20,MWI,Maize,MWK,806,Ngabu,-16.47,34.87,0,67,short_or_gappy
+ps_d7640fb911dfeb9f,MOZ,Rice (imported),MZN,2748,Murrupula,-15.46,38.68,13,67,short_or_gappy
+ps_d775c40edc1c8056,CIV,Maize,XOF,127,Man,7.41,-7.55,0,67,short_or_gappy
+ps_d78f3488a0e2d798,MWI,Maize,MWK,2116,Waliranji,-13.98,33.28,0,67,short_or_gappy
+ps_d7a58871b73085ac,GMB,Maize,GMD,287,Kuntaur,13.65,-14.87,32,67,short_or_gappy
+ps_d7c39cf5cafb6f29,MLI,Maize,XOF,3639,Bintagoungou,16.42,-3.66,17,67,short_or_gappy
+ps_d7c8ce6e7cfb3da9,NER,Rice (imported),XOF,606,Nguigmi,14.25,13.11,70,67,eligible
+ps_d7cf55f2664d5a52,MWI,Maize,MWK,782,Liwonde,-15.07,35.23,0,67,short_or_gappy
+ps_d7d1ed45c54f1af8,RWA,Rice (imported),RWF,2355,Gihembe (Camp),-1.6,30.08,0,67,short_or_gappy
+ps_d81228a26af2df44,NER,Maize,XOF,575,Garare,13.8,7.99,37,67,short_or_gappy
+ps_d82405ff86f3fbce,GNB,Rice (imported),XOF,4584,Bissau-Caracol,11.85,-15.6,28,67,short_or_gappy
+ps_d8265d0f8cf1650d,BFA,Rice (imported),XOF,3393,Sebba,13.44,0.55,71,67,eligible
+ps_d82ca63f41ad54e7,BEN,Rice (imported),XOF,2555,Cobly,10.48,0.88,43,67,short_or_gappy
+ps_d8471d1119f927d4,ZWE,Maize,USD,2188,Negande business centre,-17.19,28.19,10,67,short_or_gappy
+ps_d85c2bc54eb73dcb,MLI,Rice (imported),XOF,857,Ansongo,15.67,0.5,71,67,eligible
+ps_d910e6cab8c8395d,MLI,Maize,XOF,881,Kita,13.03,-9.49,71,67,eligible
+ps_d9359788e7025efc,TCD,Maize,XAF,229,Bol,13.5,14.68,32,67,short_or_gappy
+ps_d9387d7ad548a73b,MLI,Rice (imported),XOF,2040,Sareyamou,16.09,-3.24,5,67,short_or_gappy
+ps_d942890aa5a878ad,MWI,Maize,MWK,810,Nkhotakota Boma,-12.92,34.3,0,67,short_or_gappy
+ps_d970c0b28c221666,COD,Rice (imported),CDF,2420,Mutena,-6.46,20.79,13,0,short_or_gappy
+ps_d9d7a9bcf3d714ea,TJK,Maize,TJS,3058,Kulob,37.91,69.81,0,67,short_or_gappy
+ps_da1a7954c344597c,SOM,Rice (imported),SLS,1415,Burco,9.53,45.54,0,67,currency_review
+ps_da46f6379b424c9a,BEN,Rice (imported),XOF,2557,Ikpenlè,6.89,2.62,43,67,short_or_gappy
+ps_da630d2e29462fba,COD,Rice (imported),CDF,2267,Kamalenga,-6.46,20.79,0,0,short_or_gappy
+ps_daa146790badf2d3,SEN,Rice (imported),XOF,406,Bambey,14.7,-16.46,50,67,eligible
+ps_dabba433f95e4544,MWI,Maize,MWK,786,Malomo,-13.15,33.83,0,67,short_or_gappy
+ps_dabcea11345217d6,MLI,Maize,XOF,910,Zangasso,11.58,-6.03,11,67,short_or_gappy
+ps_dacf2a7d83ff81b3,COD,Rice (imported),CDF,2420,Mutena,-6.46,20.79,0,0,short_or_gappy
+ps_dae52ab22e077e5a,MDG,Rice (imported),MGA,7199,Beroy Atsimo,-24.0,44.67,0,67,short_or_gappy
+ps_db2c56935c43c72c,MRT,Rice (imported),MRU,1628,Rosso,16.51,-15.81,6,67,short_or_gappy
+ps_db5bc07c793ceddc,ZWE,Maize,ZWL,5445,Mtapa,-19.44,29.8,0,67,short_or_gappy
+ps_db9d710960e8e28a,FJI,Maize,FJD,6710,Nadi,-17.8,177.42,2,67,short_or_gappy
+ps_dbede3968b88f538,MLI,Maize,XOF,2038,Gourma Rharous,16.88,-1.92,9,67,short_or_gappy
+ps_dc30bd7d6e3bd907,GHA,Maize,GHS,1726,Kintampo,8.06,-1.73,0,67,short_or_gappy
+ps_dc771913dd5e8394,COD,Maize,CDF,151,Bunia,1.57,30.25,0,0,short_or_gappy
+ps_dc83cbf17516dd94,COD,Maize,CDF,2671,Mosantu premier,-6.19,26.89,0,0,short_or_gappy
+ps_dce4ca7ac9dcd2df,GNB,Rice (imported),XOF,4577,Gamamudo,12.27,-14.73,28,67,short_or_gappy
+ps_dcf5d1688e0f79d0,CIV,Maize,XOF,127,Man,7.41,-7.55,37,67,short_or_gappy
+ps_dd1e0d816e4ddc1a,RWA,Maize,RWF,1073,Kibirizi,-2.65,29.78,6,67,short_or_gappy
+ps_dd68b68067812596,GHA,Rice (imported),GHS,2802,Hohoe,7.15,0.47,0,67,short_or_gappy
+ps_dd6ada2f7314e5fa,MOZ,Rice (imported),MZN,2727,Báruè,-17.95,33.06,16,67,short_or_gappy
+ps_dd7c88d7af5716b4,BFA,Rice (imported),XOF,1892,Dedougou,12.45,-3.47,2,67,short_or_gappy
+ps_dd98900f0c381fbd,MWI,Maize,MWK,805,Neno Boma,-15.4,34.65,0,67,short_or_gappy
+ps_de09051996335f2f,MWI,Maize,MWK,815,Ntchisi Boma,-13.37,33.92,0,67,short_or_gappy
+ps_de15e957d8f16ba2,MLI,Maize,XOF,861,Bankass,14.08,-3.52,6,67,short_or_gappy
+ps_de360c36a67dc0f2,NER,Rice (imported),XOF,618,Tera,14.01,0.75,65,67,eligible
+ps_de37a75c4b50739d,TCD,Rice (imported),XAF,2722,Yao,12.85,17.56,40,67,short_or_gappy
+ps_de645661e1adcb85,MLI,Maize,XOF,857,Ansongo,15.67,0.5,70,67,eligible
+ps_de6e7ffb8f19a938,TCD,Rice (imported),XAF,4493,Kalait,20.84,15.85,12,67,short_or_gappy
+ps_de7e2d0cf5d5e128,GIN,Maize,GNF,1639,Boke,10.93,-14.3,65,67,eligible
+ps_de95f23d61895e0e,GNB,Maize,XOF,4566,Bissau-Plack,11.88,-15.65,27,67,short_or_gappy
+ps_de96ee6a3197b25d,FJI,Maize,FJD,6708,Labasa,-16.43,179.38,5,67,short_or_gappy
+ps_de9d0b6c84050d0f,NER,Maize,XOF,629,Nguel Kolo,13.32,12.62,5,67,short_or_gappy
+ps_dea6a8f3c197e293,ZWE,Maize,ZWL,8904,Mukandapi,-19.87,30.19,0,67,short_or_gappy
+ps_decb5bde29e1e47b,ETH,Rice (imported),ETB,460,Gode,6.02,43.13,28,67,short_or_gappy
+ps_ded6e59748723d1e,GNB,Rice (imported),XOF,4571,Bula,12.11,-15.71,28,67,short_or_gappy
+ps_dedbd10c85108695,NER,Maize,XOF,581,Guidan Roumdji,13.66,6.7,69,67,eligible
+ps_df1c89eed2b600d1,MWI,Maize,MWK,792,Mkanda,-13.52,32.95,0,67,short_or_gappy
+ps_df4c0d0f54ac3396,RWA,Maize,RWF,2367,Mugombwa (Camp),-2.67,29.85,39,67,short_or_gappy
+ps_df4de4fdb8af5d1f,MWI,Maize,MWK,2125,Kamsonga,-13.28,33.8,0,67,short_or_gappy
+ps_df622f7205d0cf58,KEN,Maize,KES,3252,Dagahaley (Daadab),0.19,40.29,0,67,short_or_gappy
+ps_df65344e4ade76a2,GHA,Maize,GHS,220,Tamale,9.4,-0.83,0,67,short_or_gappy
+ps_df7f75ed46504773,TJK,Maize,TJS,6753,Hisor,38.52,68.56,0,67,short_or_gappy
+ps_df85cdb4a1b9bc11,COD,Rice (imported),CDF,3039,Nyiragongo,-1.51,29.32,0,0,short_or_gappy
+ps_dfa754e11173c9f8,ZWE,Maize,ZWL,5420,Maringire Business Centre,-20.61,30.71,0,67,short_or_gappy
+ps_e046fac8fb8f1126,RWA,Maize,RWF,2378,Mubuga,-2.14,29.31,41,67,short_or_gappy
+ps_e0895c6a6ab966a8,ZWE,Maize,ZWL,5483,Mbizo 2,-18.91,29.84,0,67,short_or_gappy
+ps_e101076005e4245b,MWI,Maize,MWK,2421,Dzaleka,-13.66,33.87,0,67,short_or_gappy
+ps_e13597074c1dcbb6,GMB,Maize,GMD,290,Latri kunda,13.45,-16.69,32,67,short_or_gappy
+ps_e13d5a8a417b1bfa,MLI,Maize,XOF,3634,Bamba,17.0,-0.96,5,67,short_or_gappy
+ps_e1555f38360250de,TJK,Maize,TJS,6450,Panjakent,39.5,67.62,0,67,short_or_gappy
+ps_e19605e1673c6fa2,KEN,Maize,KES,4238,Bangladesh (Mombasa),-4.01,39.63,0,67,short_or_gappy
+ps_e1c0b0e0e3093243,MWI,Maize,MWK,2111,Area 23,-14.03,33.49,0,67,short_or_gappy
+ps_e2080e9b928841dc,MRT,Rice (imported),MRU,1396,Tintane,16.38,-10.17,24,67,short_or_gappy
+ps_e20f62626e51aebc,NER,Rice (imported),XOF,619,Tessaoua,13.76,7.99,67,67,eligible
+ps_e27475d67fe5cdb2,TJK,Maize,TJS,3057,Istaravshan,39.9,69.0,0,67,short_or_gappy
+ps_e2bb75626ba8a9af,MRT,Rice (imported),MRU,696,Aoujeft,19.96,-13.06,21,67,short_or_gappy
+ps_e2e5ef39157fc900,MLI,Rice (imported),XOF,2012,Bambara Maoude,16.77,-2.99,43,67,short_or_gappy
+ps_e2ed8090de2bb6a3,COD,Rice (imported),CDF,1648,Zongo,3.97,23.4,12,0,short_or_gappy
+ps_e30bafd9c23ca6d6,MDG,Maize,MGA,6849,Bevitiky,-24.61,45.38,0,67,short_or_gappy
+ps_e30d8ada93e92ec7,MLI,Rice (imported),XOF,901,Ségou Centre,13.45,-6.27,1,67,short_or_gappy
+ps_e32e56947f64b6ac,MLI,Maize,XOF,907,Sokolo,14.73,-6.12,2,67,short_or_gappy
+ps_e3307de0b86b4c75,MOZ,Rice (imported),MZN,1837,Chicualacuala Mapai,-22.73,32.06,3,67,short_or_gappy
+ps_e343596611b10293,KEN,Maize,KES,4624,Mathare (Nairobi),-1.26,36.86,0,67,short_or_gappy
+ps_e34aaa0af052d310,MDG,Rice (imported),MGA,7207,Maroalopoty,-25.17,46.25,0,67,short_or_gappy
+ps_e34bf7182b29da9c,NER,Rice (imported),XOF,549,Ayorou,14.73,0.92,68,67,eligible
+ps_e3693adc9d1bc246,MLI,Rice (imported),XOF,256,Sikasso Centre,11.31,-5.67,71,67,eligible
+ps_e3878e83b6696aa9,CAF,Maize,XAF,1857,Bria,6.53,21.98,53,67,eligible
+ps_e3af771569c7e505,MDG,Maize,MGA,6558,Imanombo,-24.44,45.82,0,67,short_or_gappy
+ps_e3c59627c41a10ce,MRT,Rice (imported),MRU,1627,Ould Yenge,15.52,-11.72,0,67,short_or_gappy
+ps_e3d815d1aee70681,SLE,Maize,SLL,1773,Koinadugu,9.52,-11.36,30,67,currency_review
+ps_e3e71699e6c58864,MWI,Maize,MWK,1920,Makanjila,-13.71,35.04,0,67,short_or_gappy
+ps_e3eb8dcc995760e7,COD,Rice (imported),CDF,148,Kabalo,-6.05,26.92,2,0,short_or_gappy
+ps_e435965515f1b976,NER,Rice (imported),XOF,579,Goudoumaria,13.71,11.19,70,67,eligible
+ps_e47128000ee5682c,BEN,Rice (imported),XOF,1752,Nikki,9.94,3.21,44,67,short_or_gappy
+ps_e473075e51718115,MLI,Rice (imported),XOF,898,Nioro,15.23,-9.59,59,67,eligible
+ps_e49852732420024b,MWI,Maize,MWK,798,Mwansambo,-13.3,34.12,19,67,short_or_gappy
+ps_e4c5ae0a2215e60d,MDG,Maize,MGA,7204,Mahabo,-24.6,46.26,0,67,short_or_gappy
+ps_e4e05378494f733b,MOZ,Rice (imported),MZN,338,Ribaue,-15.05,38.28,29,67,short_or_gappy
+ps_e507a66bd8f2a9c8,RWA,Rice (imported),RWF,2367,Mugombwa (Camp),-2.67,29.85,0,67,short_or_gappy
+ps_e51029261fe63afe,RWA,Maize,RWF,2372,Nyabiheke (Camp),-1.6,30.26,0,67,short_or_gappy
+ps_e528cdcff8b95378,MLI,Rice (imported),XOF,2026,Douentza,15.0,-2.95,66,67,eligible
+ps_e52be390b9f65e8b,MDG,Maize,MGA,6568,Ankazomanga Ouest,-23.65,44.13,0,67,short_or_gappy
+ps_e5715bd72d7e46d5,SEN,Rice (imported),XOF,457,Gueule Tapee,14.68,-17.46,19,67,short_or_gappy
+ps_e585697ff29a62ef,TCD,Maize,XAF,2721,Lere,9.66,14.22,1,67,short_or_gappy
+ps_e5b3c8ccd735b7a7,RWA,Rice (imported),RWF,2380,Gatunda,-2.74,29.85,25,67,short_or_gappy
+ps_e5b94d70d0262b43,MLI,Maize,XOF,870,Diré,16.27,-3.4,66,67,eligible
+ps_e5caf792f5c2098d,TGO,Rice (imported),XOF,2663,Anie,7.76,1.19,65,67,eligible
+ps_e5fd8a32fcf03e88,MRT,Maize,MRU,696,Aoujeft,19.96,-13.06,0,67,short_or_gappy
+ps_e611a05c0569dc2c,COD,Maize,CDF,2418,Mayimbi,-5.57,20.85,4,0,short_or_gappy
+ps_e61eb31eaaa0b77f,MLI,Rice (imported),XOF,2021,Taboye,16.72,-0.26,60,67,eligible
+ps_e628edc976aaf66c,MDG,Rice (imported),MGA,4645,Manambahy Bekitro,-24.56,45.3,0,67,short_or_gappy
+ps_e6488313039bde93,SLE,Maize,SLL,344,Kailahun,8.28,-10.57,30,67,currency_review
+ps_e64a2136c33c3ae2,MWI,Maize,MWK,2233,Mulomba,-15.76,35.52,0,67,short_or_gappy
+ps_e655fa493046f206,NER,Maize,XOF,550,Badaguichiri,14.52,5.37,63,67,eligible
+ps_e674cc9e63822c21,NER,Maize,XOF,616,Tchadoua,13.55,7.45,68,67,eligible
+ps_e67567ca2c2cdecb,RWA,Maize,RWF,2368,Mahama (Camp),-2.31,30.84,23,67,short_or_gappy
+ps_e67ec7b8733d7169,BEN,Rice (imported),XOF,2562,Abomey,7.18,1.99,48,67,eligible
+ps_e69ef63059fc20e2,MDG,Rice (imported),MGA,6840,Ambatry Mitsinjo,-23.85,44.41,0,67,short_or_gappy
+ps_e6db7edb0d4f2ceb,NER,Maize,XOF,627,Tillaberi Commune,14.21,1.45,69,67,eligible
+ps_e70c3427e3fe2443,BEN,Maize,XOF,1754,Parakou,9.35,2.61,19,67,short_or_gappy
+ps_e7644e817f77fb6d,GNB,Maize,XOF,4578,Mansaba,12.29,-15.17,12,67,short_or_gappy
+ps_e76a6037c4e4d263,TGO,Rice (imported),XOF,2662,Lomé,6.12,1.23,63,67,eligible
+ps_e77f3cd1151f016d,CAF,Maize,XAF,1792,Bossangoa,6.5,17.45,60,67,eligible
+ps_e7a723a2591f2cb2,MWI,Maize,MWK,2117,Kameme,-9.57,33.09,0,67,short_or_gappy
+ps_e7c623ab1fcef47d,RWA,Maize,RWF,2364,Kigufi,-2.24,30.8,11,67,short_or_gappy
+ps_e7c8857947f5bd71,TJK,Maize,TJS,3056,Isfara,40.13,70.63,0,67,short_or_gappy
+ps_e7d5d6a622dfb735,BFA,Rice (imported),XOF,3368,Djibasso,13.12,-4.16,67,67,eligible
+ps_e7f7090532ac089f,MLI,Rice (imported),XOF,909,Touna,13.12,-5.83,58,67,eligible
+ps_e80b7ef1677cfff9,ZWE,Maize,USD,2138,Dombodema,-20.41,27.63,1,67,short_or_gappy
+ps_e82698eb7b25d74d,MDG,Rice (imported),MGA,6572,Masiaboay,-23.9,44.46,0,67,short_or_gappy
+ps_e826a8b7582d8f10,MLI,Maize,XOF,256,Sikasso Centre,11.31,-5.67,71,67,eligible
+ps_e826e4ade2e15c00,MRT,Rice (imported),MRU,1614,Barkéol,16.64,-12.5,25,67,short_or_gappy
+ps_e828202ccaaebd82,MDG,Rice (imported),MGA,6574,Soaserana,-23.88,44.91,0,67,short_or_gappy
+ps_e85bfe026b97af3e,MLI,Rice (imported),XOF,2016,Forgho,16.51,-0.07,65,67,eligible
+ps_e876f2a5615f042c,GNB,Rice (imported),XOF,4599,Bissau-Bairro Militar,11.87,-15.62,28,67,short_or_gappy
+ps_e88082b189a10379,GHA,Rice (imported),GHS,220,Tamale,9.4,-0.83,0,67,short_or_gappy
+ps_e89e278091ea4334,MWI,Maize,MWK,825,Dowa Boma,-13.68,33.98,0,67,short_or_gappy
+ps_e8a8f04d3940e648,MRT,Rice (imported),MRU,696,Aoujeft,19.96,-13.06,0,67,short_or_gappy
+ps_e8b2d0145efbdca4,MLI,Maize,XOF,1932,Youwarou,15.38,-4.26,3,67,short_or_gappy
+ps_e8cab11edd3bf0e0,BFA,Rice (imported),XOF,3389,Ouargaye,11.48,0.09,69,67,eligible
+ps_e8da6af9745103bb,COD,Maize,CDF,3218,Tshikele,-6.18,22.42,0,0,short_or_gappy
+ps_e93bf6718b0d1e09,COD,Rice (imported),CDF,1649,Gbadolite,4.28,21.02,0,0,short_or_gappy
+ps_e94a37da2df46674,MLI,Rice (imported),XOF,900,San,13.3,-4.9,59,67,eligible
+ps_e94e9a12d187e9d3,MWI,Maize,MWK,768,Chatoloma,-13.32,33.48,17,67,short_or_gappy
+ps_e96777fc592f8f72,SEN,Rice (imported),XOF,405,Bakel,14.9,-12.46,55,67,eligible
+ps_e9718645a4a5bcc4,NER,Rice (imported),XOF,594,Konni,13.79,5.25,63,67,eligible
+ps_e980c207c1f1b8ec,MOZ,Rice (imported),MZN,2723,Balama,-13.35,38.57,9,67,short_or_gappy
+ps_e987b5d818e9168b,MWI,Maize,MWK,801,Mzuzu,-11.45,33.92,62,67,eligible
+ps_e9be8f1523a4a545,SEN,Rice (imported),XOF,412,Diaobe,12.7,-14.4,50,67,eligible
+ps_e9f1f728e5645473,SOM,Rice (imported),SOS,1415,Burco,9.53,45.54,25,67,short_or_gappy
+ps_e9f745dc403ebb12,GNB,Maize,XOF,3100,Cruzamento,11.6,-14.98,8,67,short_or_gappy
+ps_ea3053404ae6ac80,RWA,Maize,RWF,2359,Kigeme,-2.49,29.52,0,67,short_or_gappy
+ps_eab948d639c444bf,MWI,Maize,MWK,773,Chiradzulu Boma,-15.71,35.18,1,67,short_or_gappy
+ps_eaccdfdb69e7c5f4,MWI,Maize,MWK,779,Karonga Boma,-9.93,33.93,0,67,short_or_gappy
+ps_ead970f1c2515e73,NER,Rice (imported),XOF,597,Loga,13.61,3.24,67,67,eligible
+ps_eb507bc2835c936d,BEN,Rice (imported),XOF,1751,Kalalé,10.29,3.38,35,67,short_or_gappy
+ps_eb8d1a0b36e922b8,MWI,Maize,MWK,769,Chikhwawa,-16.77,35.28,5,67,short_or_gappy
+ps_eb9ee6cbe61f6c01,BEN,Rice (imported),XOF,2773,Ouègbo,6.8,2.17,38,67,short_or_gappy
+ps_ec15a89b04d5c79a,RWA,Rice (imported),RWF,1095,Nyakarambi,-2.27,30.68,0,67,short_or_gappy
+ps_ec4891eaab7ee052,SLE,Maize,SLL,1772,Freetown,8.47,-13.23,30,67,currency_review
+ps_ec518f815770db76,RWA,Rice (imported),RWF,2358,Ruyaga,-1.59,30.08,0,67,short_or_gappy
+ps_ec8138bc11ece012,ETH,Rice (imported),ETB,461,Jijiga,9.33,42.82,28,67,short_or_gappy
+ps_ec83caeed3b4bf2a,MLI,Rice (imported),XOF,885,Koury,12.18,-4.8,65,67,eligible
+ps_ecc62cd3eda735d3,MDG,Maize,MGA,7202,Esira,-24.33,46.7,0,67,short_or_gappy
+ps_ecd776270d3eead4,COD,Maize,CDF,3039,Nyiragongo,-1.51,29.32,0,0,short_or_gappy
+ps_ed08191148ef9826,NER,Maize,XOF,588,Kaou,15.6,5.38,6,67,short_or_gappy
+ps_ed0a76eb22c3372a,ZWE,Maize,ZWL,716,Nkayi Growth Point,-19.0,28.9,0,67,short_or_gappy
+ps_ed5b215a2ea8b8e6,MWI,Maize,MWK,801,Mzuzu,-11.45,33.92,0,67,short_or_gappy
+ps_ed7ffe9f3c2d7b0d,MWI,Maize,MWK,786,Malomo,-13.15,33.83,0,67,short_or_gappy
+ps_ee160149f83f2e8e,GNB,Maize,XOF,4577,Gamamudo,12.27,-14.73,2,67,short_or_gappy
+ps_ee315993f5842ff8,NER,Rice (imported),XOF,545,Aderbissinat,15.63,7.89,67,67,eligible
+ps_ee47d9a3904666c4,SLE,Rice (imported),SLL,1773,Koinadugu,9.52,-11.36,71,67,currency_review
+ps_ee515605a2ebc0e4,GNB,Maize,XOF,3105,Cacheu,12.28,-16.16,14,67,short_or_gappy
+ps_ee6cb48d2c3ff88c,MWI,Maize,MWK,2135,Tomali,-16.18,34.77,0,67,short_or_gappy
+ps_ee7fe4238f70c1ca,ZWE,Maize,ZWL,2171,Rushinga Growth Point,-16.64,32.02,0,67,short_or_gappy
+ps_eea5c2fc85a66a0d,MLI,Rice (imported),XOF,899,Ouolofobougou,12.65,-8.02,71,67,eligible
+ps_ef1938ea19e0ecfb,COD,Maize,CDF,2416,Kajiji,-7.65,18.49,4,0,short_or_gappy
+ps_ef33d34863ba1377,MWI,Maize,MWK,814,Ntcheu Boma,-14.82,34.63,0,67,short_or_gappy
+ps_ef445ee794f97f28,COD,Maize,CDF,2671,Mosantu premier,-6.19,26.89,8,0,short_or_gappy
+ps_ef545a6ab2c35c55,MDG,Rice (imported),MGA,7200,Beantake,-23.79,44.31,0,67,short_or_gappy
+ps_ef5550a9f95dee60,MWI,Maize,MWK,793,Monkey Bay,-14.09,34.91,5,67,short_or_gappy
+ps_ef60037ed7484ad8,MWI,Maize,MWK,2114,Nsikawanjala,-14.39,34.34,0,67,short_or_gappy
+ps_ef649c39c5ff05e4,CAF,Maize,XAF,2065,Yaloké,5.32,17.09,56,67,eligible
+ps_ef9a355c45fa3237,SEN,Rice (imported),XOF,418,Kaolack,14.16,-16.07,71,67,eligible
+ps_f00493993e69ff78,SEN,Rice (imported),XOF,698,Birkelane,14.13,-15.75,60,67,eligible
+ps_f00c136fddeabf49,MLI,Rice (imported),XOF,3642,Banamba,13.55,-7.45,3,67,short_or_gappy
+ps_f04b8c23b6c30993,ZWE,Maize,ZWL,5525,Nhakiwa,-17.37,31.8,0,67,short_or_gappy
+ps_f072c1e7d569ef04,GHA,Maize,GHS,1733,Nkwanta,8.26,0.52,0,67,short_or_gappy
+ps_f079f6b5a78e5c14,CAF,Maize,XAF,2219,Dekoa,6.32,19.08,2,67,short_or_gappy
+ps_f08df9c9a9119a28,NER,Rice (imported),XOF,608,Ourno,14.3,6.45,23,67,short_or_gappy
+ps_f0ac72a03f66ae83,MWI,Maize,MWK,2126,Limbuli,-16.07,35.71,0,67,short_or_gappy
+ps_f0b5a41cc05f3c88,MLI,Maize,XOF,880,Kayes Plateau,14.44,-11.43,65,67,eligible
+ps_f0d5ea3ff6ef122d,NER,Rice (imported),XOF,602,Maradi Commune,13.5,7.1,71,67,eligible
+ps_f0dbb39a9d397c1f,SOM,Rice (imported),SOS,2100,Dhuusamarreeb,5.54,46.39,34,67,short_or_gappy
+ps_f0e0dc771ce4654d,NER,Maize,XOF,598,Magaria,13.18,8.5,69,67,eligible
+ps_f0edaa28dd99fb60,MLI,Rice (imported),XOF,4105,Yélimané,15.12,-10.58,1,67,short_or_gappy
+ps_f122701e5a1ffedc,MWI,Maize,MWK,774,Chitipa Boma,-9.72,33.27,0,67,short_or_gappy
+ps_f1620a17db9b9a8f,CAF,Maize,XAF,2061,Bozoum,6.32,16.37,66,67,eligible
+ps_f190204058968bda,MDG,Rice (imported),MGA,7210,Tanandava,-24.21,45.49,0,67,short_or_gappy
+ps_f1a38aaddeabd93f,MLI,Maize,XOF,889,Loulouni,10.92,-5.67,67,67,eligible
+ps_f1ca388cd42f3354,COD,Rice (imported),CDF,2414,Bipongo,-5.78,20.74,1,0,short_or_gappy
+ps_f1cf80be238844ff,BEN,Rice (imported),XOF,2782,Zogbodomey,7.06,2.25,37,67,short_or_gappy
+ps_f218494ea534ac2a,MLI,Rice (imported),XOF,888,Lére,15.72,-4.9,3,67,short_or_gappy
+ps_f2227feed06192fa,ZWE,Maize,ZWL,5588,Gwelutshena,-18.98,29.05,0,67,short_or_gappy
+ps_f2273f6f982b4d54,MLI,Maize,XOF,2022,Temera,17.0,-0.95,3,67,short_or_gappy
+ps_f25e4d7e88019c8e,RWA,Rice (imported),RWF,2372,Nyabiheke (Camp),-1.6,30.26,42,67,short_or_gappy
+ps_f2a569ae508778fe,MWI,Maize,MWK,789,Mchinji Boma,-13.8,32.9,0,67,short_or_gappy
+ps_f2c8d80bf5875481,MWI,Maize,MWK,767,Bvumbwe,-15.93,35.08,0,67,short_or_gappy
+ps_f2d8f2ea3bbc015b,RWA,Maize,RWF,2363,Kabeza,-2.31,30.83,44,67,short_or_gappy
+ps_f2e49d2150d20c16,RWA,Maize,RWF,2367,Mugombwa (Camp),-2.67,29.85,0,67,short_or_gappy
+ps_f3168aa0fc626965,SEN,Rice (imported),XOF,422,Koungueul,13.98,-14.8,1,67,short_or_gappy
+ps_f31d01fc264ae828,GNB,Maize,XOF,4590,Safim,11.95,-15.65,1,67,short_or_gappy
+ps_f321a0eed2afd1cd,GHA,Rice (imported),GHS,215,Kumasi,6.68,-1.62,0,67,short_or_gappy
+ps_f324dc4750008465,BEN,Rice (imported),XOF,2769,Dogbo,6.8,1.79,37,67,short_or_gappy
+ps_f35dd3d32c3bc210,MWI,Maize,MWK,2227,Euthini,-11.45,33.42,0,67,short_or_gappy
+ps_f3baace663a83079,BEN,Rice (imported),XOF,2783,Zè,6.68,2.32,38,67,short_or_gappy
+ps_f3d1d8802ec89667,SOM,Rice (imported),SOS,2101,Wadajir,,,0,67,identity_review
+ps_f3d897b6303b9492,RWA,Rice (imported),RWF,2361,Kiyanzi,-2.35,30.76,4,67,short_or_gappy
+ps_f3da6c51c477fd68,MWI,Maize,MWK,2229,Bolero,-10.98,33.74,0,67,short_or_gappy
+ps_f3e0e0eb54ccd960,MDG,Maize,MGA,6557,Ampamata,-24.47,45.64,0,67,short_or_gappy
+ps_f403acad36758f29,MLI,Maize,XOF,899,Ouolofobougou,12.65,-8.02,71,67,eligible
+ps_f423f059c5b0bc18,MDG,Rice (imported),MGA,7206,Bekorobo,-23.73,45.77,0,67,short_or_gappy
+ps_f42952927e903d18,ZWE,Maize,ZWL,5437,Mangwande Business Centre,-19.31,29.45,0,67,short_or_gappy
+ps_f435b885c5405c9d,ZWE,Maize,USD,716,Nkayi Growth Point,-19.0,28.9,5,67,short_or_gappy
+ps_f43646bd15a1f78d,MDG,Maize,MGA,6576,Beheloka,-23.91,43.68,0,67,short_or_gappy
+ps_f46c3cf2966096aa,GNB,Rice (imported),XOF,4600,Xitole,11.73,-14.81,28,67,short_or_gappy
+ps_f48ce228a8ff94b8,JOR,Rice (imported),JOD,2092,Al Tafilah,30.79,35.69,71,67,eligible
+ps_f4a038d3dad59cc6,TCD,Maize,XAF,2284,Peni,8.8,17.3,1,67,short_or_gappy
+ps_f4b2eb337e8a9cab,SEN,Rice (imported),XOF,445,Thilmakha,15.03,-16.25,60,67,eligible
+ps_f4eb8b136816c67a,MWI,Maize,MWK,2193,Nsanje Boma,-16.93,35.26,0,67,short_or_gappy
+ps_f53e52431e145bc5,COD,Rice (imported),CDF,2274,Aru,2.86,30.82,5,0,short_or_gappy
+ps_f5468dfe680db3d7,RWA,Rice (imported),RWF,1068,Kabuga,-2.69,29.85,51,67,eligible
+ps_f54cf176178e5c4c,GNB,Rice (imported),XOF,4596,Sao Domingos,12.41,-16.2,9,67,short_or_gappy
+ps_f58091a68d94f7f3,RWA,Maize,RWF,1095,Nyakarambi,-2.27,30.68,0,67,short_or_gappy
+ps_f586fada41a6d4f5,BFA,Rice (imported),XOF,3375,Gayéri,12.64,0.52,71,67,eligible
+ps_f599224c4dc35ec5,NER,Maize,XOF,593,Kirtachi,12.79,2.48,69,67,eligible
+ps_f59c20727f98565b,MWI,Maize,MWK,816,Nthalire,-10.35,33.65,0,67,short_or_gappy
+ps_f5c8ef4f0ec225ae,NER,Maize,XOF,548,Arlit,18.74,7.39,65,67,eligible
+ps_f5fdbd476565c309,GMB,Maize,GMD,281,Brikama,13.27,-16.65,68,67,eligible
+ps_f602f0b88a8cda9d,BEN,Rice (imported),XOF,1766,Azovè,6.95,1.7,39,67,short_or_gappy
+ps_f604ef7562d996ab,NER,Maize,XOF,605,Mokko,13.18,3.27,69,67,eligible
+ps_f679b188c737b0a2,MDG,Rice (imported),MGA,738,Morafeno Bekily,-24.22,45.32,0,67,short_or_gappy
+ps_f685d76ca799e1f7,CAF,Maize,XAF,1856,Bangassou,4.73,22.82,27,67,short_or_gappy
+ps_f6ce627848958b71,TCD,Maize,XAF,2285,Maro,8.42,18.77,1,67,short_or_gappy
+ps_f6db77f7c97ce5fe,GMB,Maize,GMD,279,Bansang,13.43,-14.65,66,67,eligible
+ps_f6ea737fb6c330f2,GHA,Rice (imported),GHS,1726,Kintampo,8.06,-1.73,0,67,short_or_gappy
+ps_f725fb8608ac71f4,MRT,Maize,MRU,1625,Nouadhibou,20.91,-17.05,0,67,short_or_gappy
+ps_f72c1da8eba77978,NER,Maize,XOF,585,Ingall,16.79,6.93,68,67,eligible
+ps_f73c52ba7d93d514,MWI,Maize,MWK,831,Nambuma,-13.7,33.6,0,67,short_or_gappy
+ps_f74a45bf8256133a,MWI,Maize,MWK,2421,Dzaleka,-13.66,33.87,0,67,short_or_gappy
+ps_f76dfde54669f3b6,COD,Maize,CDF,1610,Dungu,-11.08,24.51,0,0,short_or_gappy
+ps_f77b0c265a31501e,RWA,Maize,RWF,2372,Nyabiheke (Camp),-1.6,30.26,0,67,short_or_gappy
+ps_f7aa127ed96fb3c4,ZWE,Maize,ZWL,5544,Torwood 2,-19.01,29.73,0,67,short_or_gappy
+ps_f7dfe5d9a2602dd0,MWI,Maize,MWK,805,Neno Boma,-15.4,34.65,0,67,short_or_gappy
+ps_f80310d6ed0757e6,NER,Maize,XOF,574,Galmi,13.96,5.67,68,67,eligible
+ps_f8633d141225f138,SOM,Rice (imported),SOS,2108,Jowhar,2.78,45.5,8,67,short_or_gappy
+ps_f8662ab0be08ace9,COD,Rice (imported),CDF,152,Goma,-1.68,29.22,38,0,short_or_gappy
+ps_f86d05f838035772,MLI,Rice (imported),XOF,904,Sikasso Médine,11.31,-5.67,71,67,eligible
+ps_f8833ea4716dbaf0,GNB,Maize,XOF,4584,Bissau-Caracol,11.85,-15.6,18,67,short_or_gappy
+ps_f8944bc64b944e5b,MDG,Rice (imported),MGA,7863,Mahabo Betroka,-23.66,46.14,0,67,short_or_gappy
+ps_f8ce41f4db1580f1,NER,Maize,XOF,615,Tanout,14.97,8.89,66,67,eligible
+ps_f92a1a7ebe9a4f05,GHA,Maize,GHS,223,Ejura,7.38,-1.37,0,67,short_or_gappy
+ps_f950924732aa193c,TJK,Maize,TJS,3059,Murghob,38.18,73.97,0,67,short_or_gappy
+ps_f96c1b6ee68c4a62,MWI,Maize,MWK,782,Liwonde,-15.07,35.23,15,67,short_or_gappy
+ps_f97d2006f904eff6,SEN,Rice (imported),XOF,417,Kaffrine,14.1,-15.55,69,67,eligible
+ps_f9d1e1325ddcf541,SLE,Rice (imported),SLL,1777,Tonkolili,8.98,-11.79,71,67,currency_review
+ps_f9d49eef64385a40,COD,Maize,CDF,2271,Aba,3.87,30.23,0,0,short_or_gappy
+ps_fa008b0d18580e3b,BEN,Rice (imported),XOF,1763,Pobè,6.98,2.66,37,67,short_or_gappy
+ps_fa53c98597cad23a,TCD,Rice (imported),XAF,2717,Massenya,11.4,16.17,30,67,short_or_gappy
+ps_fa562921b4f12561,ZWE,Maize,ZWL,2162,Suswe,-17.16,32.39,0,67,short_or_gappy
+ps_faa8b30315958ace,COD,Maize,CDF,2265,Dibumba,-6.41,20.79,10,0,short_or_gappy
+ps_fab62e7513cfba7d,RWA,Maize,RWF,2379,Kivuruga,-2.16,29.39,0,67,short_or_gappy
+ps_fac05cb32b74af37,MRT,Maize,MRU,1620,Mbagne,16.15,-13.78,0,67,short_or_gappy
+ps_fae2d4aaf86b8980,MWI,Maize,MWK,2232,Thyolo Boma,-16.07,35.15,0,67,short_or_gappy
+ps_fae4359d2ddaf29a,CAF,Maize,XAF,2058,Bimbo,4.33,18.52,67,67,eligible
+ps_faf1b09805485667,GNB,Rice (imported),XOF,4568,Bambadinca,12.02,-14.86,28,67,short_or_gappy
+ps_faf29732fced9381,RWA,Maize,RWF,2375,Ntungaruze,-1.6,30.27,31,67,short_or_gappy
+ps_fafa4dd7af0bd453,MWI,Maize,MWK,2193,Nsanje Boma,-16.93,35.26,0,67,short_or_gappy
+ps_fb033fb161fc25b3,MDG,Maize,MGA,738,Morafeno Bekily,-24.22,45.32,0,67,short_or_gappy
+ps_fb0df88c70869600,MWI,Maize,MWK,2231,Thekerani,-16.32,35.2,0,67,short_or_gappy
+ps_fb180411e87f3b33,MLI,Maize,XOF,864,Diakawèrè,14.44,-6.0,20,67,short_or_gappy
+ps_fb225297598d16d2,RWA,Rice (imported),RWF,2373,Bubare,-1.6,30.25,0,67,short_or_gappy
+ps_fb225dfea3cc39a5,KEN,Maize,KES,3360,Lodwar town,3.12,35.6,0,67,short_or_gappy
+ps_fb45d8856d12f6cc,MOZ,Rice (imported),MZN,2741,Malema,-14.95,37.41,8,67,short_or_gappy
+ps_fb66b3083fe9b4b7,GNB,Maize,XOF,4598,Nhacra,11.96,-15.54,1,67,short_or_gappy
+ps_fb6ca13126938a24,TJK,Maize,TJS,6754,Kushoniyon,37.75,68.73,0,67,short_or_gappy
+ps_fb88826091ea8149,MRT,Rice (imported),MRU,1626,Ouadane,20.93,-11.62,0,67,short_or_gappy
+ps_fb9039c8b9e40a73,RWA,Rice (imported),RWF,1106,Rukomo,-1.63,30.1,10,67,short_or_gappy
+ps_fb94c2b7811fc2c5,MDG,Maize,MGA,739,Fort-Dauphin,-25.03,46.97,0,67,short_or_gappy
+ps_fba04772ec1ae1de,ZWE,Maize,USD,2168,Mahuwe,-16.38,30.74,3,67,short_or_gappy
+ps_fbd584dad8016246,CAF,Maize,XAF,2209,Boali,4.67,18.21,39,67,short_or_gappy
+ps_fbeda9473705a5fc,ZWE,Maize,USD,2175,Nyamatikiti Business Centre,-16.74,32.11,1,67,short_or_gappy
+ps_fc176249fbeefffe,ZWE,Maize,ZWL,5475,Nyamhunga,-17.47,28.08,0,67,short_or_gappy
+ps_fc256dd7efac47fe,SOM,Rice (imported),SOS,4631,Marka (Shabelle Hoose),1.71,44.76,46,67,short_or_gappy
+ps_fc676ebff8037edb,COD,Rice (imported),CDF,2313,Nyanzale,-1.02,29.11,0,0,short_or_gappy
+ps_fcc131ca46914e7a,MDG,Rice (imported),MGA,7203,Ianabinda,-23.52,45.94,0,67,short_or_gappy
+ps_fcdef2cd9e7afd78,SEN,Rice (imported),XOF,436,Passy,13.98,-16.27,52,67,eligible
+ps_fd101d3e0b774b2d,MLI,Rice (imported),XOF,887,Lafiabougou,12.64,-8.04,56,67,eligible
+ps_fd131251c2abd2a6,SOM,Rice (imported),SLS,1419,Hargeysa,9.56,44.07,0,67,currency_review
+ps_fd4bb9a6bef9898b,COD,Maize,CDF,2797,Kasenyi,1.39,30.44,0,0,short_or_gappy
+ps_fd4e070dbf4d1188,SEN,Rice (imported),XOF,448,Touba,14.85,-15.88,61,67,eligible
+ps_fd6a23e496df053d,COD,Maize,CDF,1650,Butembo,-0.08,28.77,0,0,short_or_gappy
+ps_fd7a8cf89fbceba0,MDG,Rice (imported),MGA,732,Betioky,-23.72,44.38,0,67,short_or_gappy
+ps_fdf064ceada32325,RWA,Rice (imported),RWF,1068,Kabuga,-2.69,29.85,0,67,short_or_gappy
+ps_fe173a1471ef251d,BFA,Rice (imported),XOF,1803,Kaya,13.09,-1.08,30,67,short_or_gappy
+ps_fe37e770fc25e189,GHA,Rice (imported),GHS,1733,Nkwanta,8.26,0.52,0,67,short_or_gappy
+ps_fe5da252f4a23d18,RWA,Maize,RWF,2368,Mahama (Camp),-2.31,30.84,0,67,short_or_gappy
+ps_fea142e896278c09,NER,Rice (imported),XOF,582,Guidiguir,13.67,9.83,23,67,short_or_gappy
+ps_fed92670f17e1830,MDG,Maize,MGA,6872,Ampasimanjeva,-21.74,48.03,0,67,short_or_gappy
+ps_ff0974b32e398ad8,BFA,Rice (imported),XOF,1804,Leo,11.1,-2.1,29,67,short_or_gappy
+ps_ff30900ca15851f6,BEN,Rice (imported),XOF,1759,Savalou,7.93,1.97,39,67,short_or_gappy
+ps_ffa46b16dd8977b0,BFA,Rice (imported),XOF,137,Kongoussi,13.33,-1.53,32,67,short_or_gappy
+ps_ffb72bba467ce5d0,MWI,Maize,MWK,811,Sorgin,-16.54,35.01,0,67,short_or_gappy
+ps_fff52db7f2c33980,RWA,Rice (imported),RWF,1073,Kibirizi,-2.65,29.78,13,67,short_or_gappy
+ps_fff7d9edf81b3c0a,MRT,Rice (imported),MRU,1623,Ndiago,16.17,-16.5,24,67,short_or_gappy
+ps_fffcde777448cf9f,MWI,Maize,MWK,791,Mitundu,-14.25,33.77,37,67,short_or_gappy
