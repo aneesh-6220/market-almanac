@@ -838,6 +838,12 @@ function Method({ d }: { d: Investigation }) {
   return (
     <Panel id="method" title="9. Method, reproducibility and export">
       <p className="text-sm text-ink-2">{d.method.text}</p>
+      <p className="mt-3 text-sm text-ink-2">
+        For a separate cross-country study,{" "}
+        <Link className="text-rain underline" href="/benchmark">compare forecasts with and without inflation data</Link>
+        {" "}or <Link className="text-rain underline" href="/benchmark#anomaly">inspect detector agreement</Link>.
+        Neither comparison identifies what caused this movement.
+      </p>
       {d.evidence.rules?.screening && <p className="mt-2 text-sm text-ink-2" data-testid="screening-caveat">{d.evidence.rules.screening}</p>}
       <dl className="mt-4 grid grid-cols-1 gap-3 text-sm sm:grid-cols-3">
         <Def label="Configuration id" value={<code className="text-sm">{d.config_id}</code>} hint="same configuration and snapshot, same document" />
