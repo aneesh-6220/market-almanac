@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "head": "75e802f84aeec00ddf1b4018c38df74a154bbe40b75fd5fa4f826938a4babe64",
+  "issued": 3,
+  "matured": 0,
+  "pending": 3,
+  "missing": 0,
+  "revised": 0,
+  "matured_months": 0,
+  "minimum_months": 12,
+  "performance": null,
+  "forecasts": [
+    {
+      "id": "3ca338543b5a8b61c74b6d0c838d36873278896c5b80f2f9fe31ba8f02d93781",
+      "series_id": "ps_05bdfeee283ba9db",
+      "origin": "2026-12",
+      "target": "2027-01",
+      "median3": 500.0,
+      "no_change": 500.0,
+      "seasonal": 500.0,
+      "country": "NER",
+      "currency": "XOF",
+      "unit": "KG",
+      "status": "pending"
+    },
+    {
+      "id": "033a5fa41fbc679ef5285adefc30073d6f26b8ab7f3770f9fe8779eb0dababb9",
+      "series_id": "ps_084e86b566aa424a",
+      "origin": "2026-12",
+      "target": "2027-01",
+      "median3": 500.0,
+      "no_change": 500.0,
+      "seasonal": 500.0,
+      "country": "NER",
+      "currency": "XOF",
+      "unit": "KG",
+      "status": "pending"
+    },
+    {
+      "id": "3ca033b5858a97b855b23bfbdb2febb5dfac84fce451d836ecaab5954c8ac676",
+      "series_id": "ps_0e83e22c363f3768",
+      "origin": "2026-12",
+      "target": "2027-01",
+      "median3": 550.0,
+      "no_change": 633.0,
+      "seasonal": 450.0,
+      "country": "NER",
+      "currency": "XOF",
+      "unit": "KG",
+      "status": "pending"
+    }
+  ]
+}

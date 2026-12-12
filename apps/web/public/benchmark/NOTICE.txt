@@ -1,0 +1,9 @@
+Market Almanac benchmark 1.0. Adapted from WFP Global Food Prices via HDX HAPI,
+CC BY-IGO, https://data.humdata.org/dataset/global-wfp-food-prices .
+Transformations include filtering, monthly alignment, forecasts and aggregation.
+No endorsement by WFP, HDX or OCHA. Source licences remain separate from MIT software.
+CPI: International Monetary Fund, CPI dataset, https://data.imf.org ,
+https://www.imf.org/en/About/copyright-and-terms .
+Commodity prices: World Bank Commodity Price Data (Pink Sheet), including third-party
+sources named in the workbook, https://www.worldbank.org/en/research/commodity-markets .
+Consult upstream terms before further reuse. No provider endorsement.
