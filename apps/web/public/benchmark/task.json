@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "countries": [
+    "BEN",
+    "BFA",
+    "CAF",
+    "DJI",
+    "GIN",
+    "GMB",
+    "GNB",
+    "JOR",
+    "MLI",
+    "MOZ",
+    "MWI",
+    "NER",
+    "RWA",
+    "SEN",
+    "SOM",
+    "TCD",
+    "TGO"
+  ],
+  "commodities": [
+    "Maize",
+    "Rice (imported)"
+  ],
+  "start": "2023-01",
+  "end": "2026-06",
+  "methods": [
+    "no_change",
+    "seasonal",
+    "drift",
+    "median",
+    "smoothing",
+    "history",
+    "economic",
+    "world",
+    "peers",
+    "combined",
+    "placebo"
+  ]
+}

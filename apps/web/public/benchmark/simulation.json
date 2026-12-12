@@ -1,0 +1,32 @@
+[
+  {
+    "rho": 0,
+    "shift_sd": 0,
+    "rejection_rate": 0.103
+  },
+  {
+    "rho": 0,
+    "shift_sd": 0.25,
+    "rejection_rate": 0.379
+  },
+  {
+    "rho": 0,
+    "shift_sd": 0.5,
+    "rejection_rate": 0.812
+  },
+  {
+    "rho": 0.6,
+    "shift_sd": 0,
+    "rejection_rate": 0.206
+  },
+  {
+    "rho": 0.6,
+    "shift_sd": 0.25,
+    "rejection_rate": 0.327
+  },
+  {
+    "rho": 0.6,
+    "shift_sd": 0.5,
+    "rejection_rate": 0.62
+  }
+]
