@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { type Draft, toYaml } from "./workbench-client";
+import { type Draft, investigationDraft, toYaml } from "./workbench-client";
 
 const base: Draft = {
   id: "t-study-v1",
@@ -38,4 +38,17 @@ describe("toYaml", () => {
     expect(y).not.toContain("negative_controls");
     expect(y).toContain("descriptive:");
   });
+});
+
+it("keeps investigation commodity, price type, country and dates in a descriptive follow-up", () => {
+  const filters = new URLSearchParams("country=NER&commodity=64&type=Retail&start=2022-06&end=2025-06");
+  const yaml = toYaml(investigationDraft(filters)!);
+  expect(yaml).toContain("study_type: descriptive");
+  expect(yaml).toContain("countries: [NER]");
+  expect(yaml).toContain('price_types: ["Retail"]');
+  expect(yaml).toContain('commodity_codes: ["64"]');
+  expect(yaml).toContain("period_start: 2022-06-01");
+  expect(yaml).toContain("period_end: 2025-06-01");
+  filters.set("end", "2020-06");
+  expect(investigationDraft(filters)).toBeNull();
 });

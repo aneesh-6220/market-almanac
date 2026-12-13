@@ -20,15 +20,15 @@ export function HomeSearch() {
       className="mt-8 flex max-w-xl gap-2"
       onSubmit={(e) => {
         e.preventDefault();
-        router.push(q.trim().length >= 2 ? `/explorer?q=${encodeURIComponent(q.trim())}&country=` : "/explorer");
+        router.push(q.trim().length >= 2 ? `/monitor?q=${encodeURIComponent(q.trim())}` : "/monitor");
       }}
     >
       <label htmlFor="home-q" className="sr-only">
-        Search markets and commodities
+        Search countries, commodities, markets and studies
       </label>
-      <input id="home-q" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search a market or commodity, e.g. maize, Niamey" className={`${inputClass} h-11 w-full text-base`} />
+      <input id="home-q" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Country, food, market or study" className={`${inputClass} h-11 w-full text-base`} />
       <button type="submit" className="inline-flex h-11 items-center gap-2 rounded bg-ink px-4 text-sm font-medium text-bg hover:bg-ink-2">
-        <Search className="h-4 w-4" aria-hidden /> Explore
+        <Search className="h-4 w-4" aria-hidden /> Search
       </button>
     </form>
   );

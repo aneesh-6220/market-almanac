@@ -1,5 +1,6 @@
 "use client";
 
+import { useQueryClient } from "@tanstack/react-query";
 import { ArrowLeft, Download, FileText, Printer } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
@@ -11,6 +12,7 @@ import { loadingLabel } from "@/lib/api";
 import { month } from "@/lib/format";
 import {
   configParams,
+  contextPins,
   EXTENT_LABEL,
   exportUrl,
   FLAG_LABEL,
@@ -24,6 +26,10 @@ import {
 } from "@/lib/investigation-api";
 import { useUrlState } from "@/lib/url-state";
 
+import { SaveView } from "@/components/save-view";
+
+import { defaultSections, directionalCaveat, title } from "./bulletin";
+import { BulletinView } from "./bulletin-view";
 import { EconomicContext } from "./economic-context";
 
 type Tone = "good" | "neutral" | "warn" | "muted";
@@ -82,6 +88,8 @@ export function InvestigationView({ seriesId }: { seriesId: string }) {
             </button>
           )}
         </div>
+      ) : get("report") ? (
+        <BulletinView key={q.data.config_id} d={q.data} />
       ) : (
         <Document
           d={q.data}
@@ -111,8 +119,10 @@ function Document({
   refreshing: boolean;
   pinned: boolean;
 }) {
+  const cache = useQueryClient();
   const s = d.subject;
   const ep = d.episode;
+  const caveat = directionalCaveat(d);
   return (
     <article className={cn("space-y-6", refreshing && "opacity-70")}>
       <header className="border-b border-line pb-6">
@@ -122,7 +132,7 @@ function Document({
         <h1 className="mt-1 font-serif text-3xl leading-tight text-ink md:text-4xl">
           {s.commodity_name} in {s.market_name}, {month(d.config.event)}
         </h1>
-        <p className="mt-3 max-w-3xl text-lg text-ink-2">{d.question}</p>
+        <p className="mt-3 max-w-3xl text-lg text-ink-2">{caveat ? `${caveat} Directional summaries and explanations are withheld.` : d.question}</p>
         <div className="mt-4 flex flex-wrap gap-1.5">
           <Tag>{s.price_type} price</Tag>
           <Tag>
@@ -133,6 +143,28 @@ function Document({
           </Tag>
           {ep && <Tag tone={KIND_LABEL[ep.kind]?.tone ?? "muted"}>{KIND_LABEL[ep.kind]?.text ?? ep.kind}</Tag>}
           {ep?.data_concern && <Tag tone="warn">Possible recording or unit error</Tag>}
+        </div>
+        <div className="mt-4 flex flex-wrap items-center gap-3 text-sm print:hidden">
+          <Link className="inline-flex min-h-10 items-center gap-2 rounded bg-ink px-3 font-medium text-bg"
+            onClick={()=>{
+              // The canonical URL supplies the resolved dates. Reuse exactly this verified snapshot and window.
+              const pins = {...configParams(d), snapshot:d.config.snapshot_id, ...contextPins(d)};
+              cache.setQueryData(["investigation", d.config.series_id, pins],d);
+            }}
+            href={permalink("", d) + "&report=" + defaultSections}>
+            <FileText size={16} aria-hidden /> Create report
+          </Link>
+          <SaveView title={title(d)} href={permalink("", d)} />
+          <Link className="underline" href={`/monitor?country=${s.country_iso3}`}>{s.country_name} overview</Link>
+          {s.commodity_code && <Link className="underline" href={`/monitor?commodity=${encodeURIComponent(s.commodity_code)}`}>Across countries</Link>}
+          {s.market_code && <Link className="underline" href={`/monitor?country=${s.country_iso3}&market=${encodeURIComponent(s.market_code)}`}>Monitor this market</Link>}
+          <Link className="underline" href="/benchmark">Retail benchmark</Link>
+          {s.commodity_code && (
+            <Link className="underline" href={`/workbench?${new URLSearchParams({
+              country: s.country_iso3, commodity: s.commodity_code, type: s.price_type,
+              start: d.config.window.start, end: d.config.window.end,
+            })}`}>Study this commodity</Link>
+          )}
         </div>
         <ConfigBar key={d.config_id} d={d} onConfig={onConfig} />
         <p className="mt-2 max-w-3xl text-xs text-ink-3" data-testid="snapshot-note">
@@ -152,21 +184,38 @@ function Document({
       </header>
 
       <nav aria-label="Sections" className="flex flex-wrap gap-x-4 gap-y-1 text-sm print:hidden">
-        {SECTIONS.map(([id, label], i) => (
+        {SECTIONS.map(([id, label], i) => caveat && ["breadth", "evidence"].includes(id) ? null : (
           <a key={id} href={`#${id}`} className="text-ink-2 hover:text-ink">
             <span className="text-ink-3">{i + 1}.</span> {label}
           </a>
         ))}
       </nav>
 
-      <Glance d={d} />
+      {caveat ? (
+        <Panel id="glance" title="1. At a glance">
+          <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <Def label={month(d.config.event)} value={money(d.magnitude.event_price, d)} />
+            <Def label="1-month change" value={signedPct(d.magnitude.event_mom_pct)} />
+            <Def label="12-month change" value={signedPct(d.magnitude.event_yoy_pct)} />
+          </dl>
+        </Panel>
+      ) : <Glance d={d} />}
       <History d={d} />
       <OwnPast d={d} />
-      <Peers d={d} />
-      <Breadth d={d} />
+      {caveat ? (
+        <Panel id="peers" title="4. Comparable markets" note="No same-direction classification is shown. Compare observed histories directly.">
+          <div className="flex flex-wrap gap-3 text-sm">
+            {d.peers.rows.length === 0 && "No comparable markets."}
+            {d.peers.rows.map((r) => <Link className="underline" key={r.series_id} href={`/compare?s=${d.config.series_id},${r.series_id}`}>{r.market_name}</Link>)}
+          </div>
+        </Panel>
+      ) : <>
+        <Peers d={d} />
+        <Breadth d={d} />
+      </>}
       <Context d={d} />
       <EconomicContext d={d} asOf={asOf} onAsOf={onAsOf} />
-      <Evidence d={d} />
+      {!caveat && <Evidence d={d} />}
       <Method d={d} />
     </article>
   );
@@ -213,7 +262,7 @@ function ConfigBar({ d, onConfig }: { d: Investigation; onConfig: (p: Record<str
               onClick={() => onConfig({ event: e.peak.slice(0, 7), start: null, end: null })}
               className="rounded border border-line px-2 py-0.5 text-xs text-ink hover:bg-surface-2"
             >
-              {e.direction === "up" ? "Rise" : "Fall"} peaking {month(e.peak)} ({KIND_LABEL[e.kind]?.text.toLowerCase() ?? e.kind})
+              {signedPct(e.peak_yoy_pct)} at {month(e.peak)} ({KIND_LABEL[e.kind]?.text.toLowerCase() ?? e.kind})
             </button>
           ))}
         </div>
@@ -546,7 +595,7 @@ function Peers({ d }: { d: Investigation }) {
               </p>
             </div>
           )}
-          <PeerTable rows={d.peers.rows} label="Comparable markets" capped={d.peers.capped_at} total={d.peers.n_available ?? ex.n_peers} first="market" />
+          <PeerTable rows={d.peers.rows} label="Comparable markets" capped={d.peers.capped_at} total={d.peers.n_available ?? ex.n_peers} first="market" compare={d.config.series_id} />
         </>
       )}
     </Panel>
@@ -599,7 +648,7 @@ function peerOption(p: Palette, d: Investigation) {
   };
 }
 
-function PeerTable({ rows, label, capped, total, first }: { rows: PeerRow[]; label: string; capped: number; total: number; first: "market" | "commodity" }) {
+function PeerTable({ rows, label, capped, total, first, compare }: { compare?: string; rows: PeerRow[]; label: string; capped: number; total: number; first: "market" | "commodity" }) {
   const [all, setAll] = useState(false);
   const sorted = useMemo(
     () => [...rows].sort((a, b) => Number(b.elevated) - Number(a.elevated) || (b.z ?? -Infinity) - (a.z ?? -Infinity)),
@@ -628,6 +677,7 @@ function PeerTable({ rows, label, capped, total, first }: { rows: PeerRow[]; lab
                     {first === "market" ? r.market_name : r.commodity_name}
                   </Link>
                   <span className="block text-xs text-ink-3">
+                    {compare && <Link href={`/compare?s=${compare},${r.series_id}`} className="mr-2 inline-block py-1 text-rain underline print:hidden">Compare</Link>}
                     {first === "market" ? r.admin1_name : `${r.price_type}, ${r.unit}`}
                   </span>
                 </td>
@@ -856,6 +906,9 @@ function Method({ d }: { d: Investigation }) {
       </details>
 
       <div className="mt-5 flex flex-wrap gap-2 print:hidden">
+        {directionalCaveat(d) ? (
+          <Link className="text-sm underline" href={permalink("", d) + "&report=" + defaultSections}>Export the descriptive bulletin</Link>
+        ) : <>
         <LinkButton href={exportUrl(d, "md", { link })} download>
           <FileText className="h-3.5 w-3.5" aria-hidden /> Research brief (Markdown)
         </LinkButton>
@@ -867,6 +920,7 @@ function Method({ d }: { d: Investigation }) {
             <Download className="h-3.5 w-3.5" aria-hidden /> {TABLE_LABEL[t]} (CSV)
           </LinkButton>
         ))}
+        </>}
         <button type="button" onClick={() => window.print()} className="inline-flex h-8 items-center gap-1.5 rounded border border-line px-2.5 text-sm text-ink hover:bg-surface-2">
           <Printer className="h-3.5 w-3.5" aria-hidden /> Print or save as PDF
         </button>

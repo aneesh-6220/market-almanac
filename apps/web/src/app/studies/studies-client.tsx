@@ -1,5 +1,7 @@
 "use client";
 
+import { SaveView } from "@/components/save-view";
+
 import Link from "next/link";
 
 import { StudyView } from "@/components/study-view";
@@ -22,6 +24,7 @@ export function StudiesClient() {
         >
           ← All studies
         </button>
+        <SaveView title={"Study · "+id} />
         <StudyView id={id} />
       </div>
     );

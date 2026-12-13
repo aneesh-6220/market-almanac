@@ -71,6 +71,7 @@ def economic_context_snapshot() -> tuple[Any, dict[str, Any] | None]:
     database, which is what keeps this off the Neon egress budget.
     """
     from market_almanac.context.engine import unavailable
+    from market_almanac.context.release import selected_snapshot
     from market_almanac.context.store import ContextSnapshot, ContextStore
 
     s = get_settings()
@@ -78,18 +79,21 @@ def economic_context_snapshot() -> tuple[Any, dict[str, Any] | None]:
         return None, unavailable("economic context is available in live mode only", "demo_mode")
     store = ContextStore.for_settings(s)
     key = (str(s.data_dir), s.market_almanac_mode.value)
-    sid = store.latest_id(with_data=True)
+    sid = selected_snapshot(s)
     with _context_lock:
         hit = _context.get(key)
         if sid is None:
             _context.pop(key, None)
         elif hit is None or hit[0] != sid:
+            if s.context_auto_install and selected_snapshot(s, verify=True) != sid:
+                _context.pop(key, None)
+                return None, unavailable("the configured context snapshot did not verify", "not_installed")
             _context[key] = (sid, ContextSnapshot(store.path(sid)))
         hit = _context.get(key)
     if hit is not None:
         return hit[1], None
     any_id = store.latest_id()
-    if any_id is not None:
+    if any_id is not None and store.latest_id(with_data=True) is None:
         return None, unavailable(
             "this deployment holds the economic-context metadata (sources, hashes, retrieval instructions) but not the "
             "observations: their redistribution is not confirmed, so the public artefact withholds them",

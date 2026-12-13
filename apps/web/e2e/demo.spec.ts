@@ -27,9 +27,24 @@ test.describe("Market Almanac (synthetic demo)", () => {
     await page.goto("/explorer");
     const commodity = page.locator("#f-commodity");
     await expect(commodity.locator("option")).not.toHaveCount(1);
-    await commodity.selectOption({ index: 1 });
-    await expect(page).toHaveURL(/commodity=/);
     const table = page.getByRole("region", { name: "Price series table" });
+    await expect(table.getByRole("link").first()).toBeVisible();
+    // Hold the response so a stale market cannot be opened while the new selection loads.
+    let release!: () => void;
+    const pending = new Promise<void>((resolve) => { release = resolve; });
+    await page.route("**/global/countries/*/series?*commodity=*", async (route) => {
+      await pending;
+      await route.continue();
+    });
+    const request = page.waitForRequest("**/global/countries/*/series?*commodity=*");
+    try {
+      await commodity.selectOption({ index: 1 });
+      await request;
+      await expect(page).toHaveURL(/commodity=/);
+      await expect(table).toHaveCount(0);
+    } finally {
+      release();
+    }
     await table.getByRole("link").first().click();
     await expect(page).toHaveURL(/\/market\?series=ps_[0-9a-f]{16}/);
     await expect(
@@ -247,6 +262,26 @@ test.describe("Market Almanac (synthetic demo)", () => {
     await page.goto(`/investigate?series=${sid}&event=${doc.config.event}&start=${doc.config.window.start}&end=${doc.config.window.end}`);
     await waitForContent(page);
     await expect(page.getByText(doc.config_id, { exact: true })).toBeVisible();
+
+    await page.getByRole("link", { name: "Create report" }).click();
+    const preview = page.getByRole("article", { name: "Report preview" });
+    await expect(preview).toContainText("Synthetic demonstration");
+    await page.getByLabel("Research question").fill("Which months have gaps?");
+    await page.getByRole("checkbox", { name: "Economic context" }).uncheck();
+    await expect(page).toHaveURL(/report=hp(?:&|$)/);
+    await expect(preview).toContainText("Which months have gaps?");
+    await expect(preview.getByRole("heading", { name: "Economic context" })).toHaveCount(0);
+    const downloading = page.waitForEvent("download");
+    await page.getByRole("button", { name: "Report JSON" }).click();
+    const content = await (await (await downloading).createReadStream()).toArray();
+    const bulletin = JSON.parse(Buffer.concat(content).toString("utf8"));
+    expect(bulletin.selected).toBe("hp");
+    expect(bulletin.question).toBe("Which months have gaps?");
+    expect(bulletin.link).not.toContain("Which");
+    expect(new URL(bulletin.link).searchParams.get("snapshot")).toBe(doc.config.snapshot_id);
+    expect(bulletin.investigation.config_id).toBe(doc.config_id);
+    expect(bulletin.investigation.signals.map((r: { price: number | null }) => r.price))
+      .toEqual(doc.signals.map((r: { price: number | null }) => r.price));
     expect(errors).toEqual([]);
   });
 
@@ -255,6 +290,9 @@ test.describe("Market Almanac (synthetic demo)", () => {
     await page.goto(`/investigate?series=${page1.items[0].series_id}&event=${page1.items[0].peak}`);
     await waitForContent(page);
     await expect(page.getByRole("heading", { name: /^1\. At a glance/ })).toBeVisible();
+    await noHorizontalScroll(page);
+    await page.getByRole("link", { name: "Create report" }).click();
+    await expect(page.getByRole("article", { name: "Report preview" })).toBeVisible();
     await noHorizontalScroll(page);
   });
 
@@ -325,4 +363,32 @@ test.describe("Archived food price benchmark", () => {
       await noHorizontalScroll(page);
     }
   });
+});
+
+test("the public monitor works without an API, keeps exact filters and restores a watch @mobile", async ({ page }) => {
+  await page.route("**/api/v1/**", route => route.abort());
+  await page.goto("/monitor");
+  await page.getByRole("combobox", { name: "Country", exact: true }).selectOption("NER");
+  await page.getByRole("combobox", { name: "Exact commodity" }).selectOption("64");
+  await expect(page.getByRole("heading", { name: /Niger · Rice \(imported\)/ })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Comparable price ranges" })).toBeVisible();
+  const event = page.getByRole("link", { name: /^Investigate Rice/ }).first();
+  await expect(event).toHaveAttribute("href", /event=\d{4}-\d{2}&snapshot=.+&context=.+/);
+  await noHorizontalScroll(page);
+  await page.getByRole("button", { name: "Save view", exact: true }).click();
+  await page.getByRole("link", { name: "Saved", exact: true }).click();
+  await expect(page).toHaveURL(/\/workspace$/);
+  await page.reload();
+  await expect(page.getByRole("region", { name: "Watchlist" })).toContainText("Niger · Rice (imported)");
+  await noHorizontalScroll(page);
+});
+
+test("the monitor rejects a damaged release and retries without substituting data", async ({ page }) => {
+  await page.route("**/monitor/*.bin", route => route.fulfill({ body: "damaged" }));
+  await page.goto("/monitor");
+  await expect(page.locator("main").getByRole("alert")).toContainText("Could not verify");
+  await expect(page.locator("#prices")).toHaveCount(0);
+  await page.unroute("**/monitor/*.bin");
+  await page.getByRole("button", { name: "Retry" }).click();
+  await expect(page.locator("#prices li").first()).toBeVisible();
 });

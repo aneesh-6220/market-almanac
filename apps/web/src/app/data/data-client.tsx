@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 
 import { Empty, ErrorState, Field, Loading, Note, PageHeader, Panel, Select, Stat, Tag } from "@/components/ui";
 import type { Source } from "@/lib/api";
@@ -157,7 +157,15 @@ function CoverageTable() {
   );
 }
 
+const subscribe = () => () => {};
+
 export function DataClient() {
+  // Shared queries can resolve in the site header before this boundary hydrates.
+  const ready = useSyncExternalStore(subscribe, () => true, () => false);
+  return ready ? <DataContent /> : <Loading label="Loading data status" />;
+}
+
+function DataContent() {
   const status = useStatus();
   const sources = useSources();
   const { get, set } = useUrlState();

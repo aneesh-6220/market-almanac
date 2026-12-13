@@ -185,6 +185,17 @@ def global_status(settings: Annotated[Settings, Depends(settings_dep)]) -> dict[
     try:
         gp.check()
         stale = gp.stale_countries()
+        if layout == "partition" and settings.global_prices_auto_install:
+            from market_almanac.data.public_bundle import receipt
+            from market_almanac.globaldata.release import resolve_source
+
+            # Only report an installation when the receipt matches the selected archive and every active partition.
+            _, digest = resolve_source(settings)
+            record = receipt(settings.data_dir, "global-prices", digest)
+            if record.get("snapshots") == {k: v.snapshot_id for k, v in src.items()}:
+                out["archive_sha256"] = record["archive_sha256"]
+                for name, field in (("shock_catalog", "shock_sha256"), ("global_series_catalog", "catalog_sha256")):
+                    out[field] = record["file_hashes"].get(f"public/live/{name}.parquet")
         cs = gp.countries()
         out |= {
             "ready": not stale,

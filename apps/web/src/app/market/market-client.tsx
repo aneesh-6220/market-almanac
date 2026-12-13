@@ -1,5 +1,7 @@
 "use client";
 
+import { SaveView } from "@/components/save-view";
+
 import { Download } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
@@ -354,6 +356,8 @@ export function MarketClient() {
   return (
     <div>
       <PageHeader title={`${s.commodity_name} in ${s.market_name}`} lede={`${[s.admin1_name, detail.data.series.country_iso3].filter(Boolean).join(", ")} · ${s.price_type.toLowerCase()} price, ${s.currency} per ${s.unit}`}>
+        <SaveView title={`${s.commodity_name} · ${s.market_name} · ${s.currency}/${s.unit}`} />
+        {s.country_iso3 !== "XDM" && <LinkButton href={`/monitor?series=${s.series_id}`}>Monitor series</LinkButton>}
         <CopyButton label="Copy link" icon="share" text={() => window.location.href} />
         <LinkButton href={`/compare?s=${s.series_id}`}>Compare with other markets</LinkButton>
         <LinkButton href={`/investigate?series=${s.series_id}`}>Investigate a price movement</LinkButton>

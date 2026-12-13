@@ -1,6 +1,6 @@
 "use client";
 
-import { keepPreviousData, useQuery } from "@tanstack/react-query";
+import { useQuery } from "@tanstack/react-query";
 import { z } from "zod";
 
 import { apiGet, apiUrl } from "./api";
@@ -189,6 +189,8 @@ export const InvestigationSchema = z.object({
     series_id: z.string(),
     country_iso3: z.string(),
     country_name: z.string(),
+    commodity_code: str.optional(),
+    market_code: str.optional(),
     market_name: z.string(),
     admin1_name: str.optional(),
     admin2_name: str.optional(),
@@ -360,7 +362,6 @@ export const useShocks = (params: ShockParams) =>
   useQuery({
     queryKey: ["shocks", params],
     queryFn: () => apiGet("/api/v1/shocks", ShockPageSchema, params),
-    placeholderData: keepPreviousData,
     ...long,
   });
 
@@ -398,7 +399,7 @@ export const configParams = (d: Investigation): Required<Pick<InvestigationParam
 /** The economic-context pin of a document (its snapshot and, when set, the as-of month); empty when none was used. */
 export function contextPins(d: Investigation): { context?: string; as_of?: string } {
   const e = d.context.economic;
-  if (!e || !isAvailable(e) || e.status !== "ok") return {};
+  if (!e || !isAvailable(e)) return {};
   return { context: e.snapshot.snapshot_id, ...(e.as_of ? { as_of: e.as_of } : {}) };
 }
 

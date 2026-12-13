@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 
 import { signedPct } from "@/components/market-bits";
-import { cn, Empty, ErrorState, Field, inputClass, Loading, Note, PageHeader, Panel, Select, Tag } from "@/components/ui";
+import { Empty, ErrorState, Field, inputClass, Loading, Note, PageHeader, Panel, Select, Tag } from "@/components/ui";
 import { ApiError, loadingLabel } from "@/lib/api";
 import { month } from "@/lib/format";
 import { useGlobalCountries } from "@/lib/global-api";
@@ -20,7 +20,7 @@ import {
   WITHHELD_LABEL,
   zText,
 } from "@/lib/investigation-api";
-import { useUrlState } from "@/lib/url-state";
+import { useFilterState } from "@/lib/url-state";
 
 import { EXAMPLE } from "./example";
 
@@ -58,7 +58,7 @@ const COVERAGE_OPTIONS = [
 ];
 
 export function Discovery() {
-  const { get, set } = useUrlState();
+  const { get, set } = useFilterState();
   const country = get("country");
   const kind = get("kind") || "unusual";
   const direction = get("dir") || "up";
@@ -210,7 +210,6 @@ export function Discovery() {
               {d.stale_countries.length > 0 && <> · {d.stale_countries.length} countries have newer prices than these results</>}
             </>
           }
-          className={cn(shocks.isPlaceholderData && "opacity-60")}
         >
           <ShockTable items={d.items} />
           <Pager total={d.total} page={page} onPage={(p) => set({ page: p ? String(p) : null })} />

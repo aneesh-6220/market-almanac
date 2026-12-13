@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 
 import { ButtonLink, PageHeader } from "@/components/ui";
 
@@ -15,11 +16,13 @@ export default function Page() {
     <>
       <PageHeader
         title="Research workbench"
-        lede="Write a study as a specification: population, timing, hypotheses, inference and controls. The server checks it for scientific coherence; running it is a local, reproducible command. Nothing is executed on this site."
+        lede="Choose a question and population. Validate the design, then download the YAML and use the commands below to preview eligible groups and run the study locally. The public server only validates your specification."
       >
         <ButtonLink href="/workbench/benchmark">Design a benchmark run</ButtonLink>
       </PageHeader>
-      <WorkbenchClient />
+      <Suspense fallback={<p>Loading the study design…</p>}>
+        <WorkbenchClient />
+      </Suspense>
     </>
   );
 }

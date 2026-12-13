@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "release": "ac992af3b73508e1",
+  "prices": "global-prices-v2",
+  "created": "2026-11-19T22:56:13.957357+00:00",
+  "context": "20261120T134942_14798b",
+  "series": 112061,
+  "latest": "2026-11",
+  "checks": {
+    "countries": 95,
+    "observations": 3801021,
+    "context": "20261120T134942_14798b",
+    "shock_sha256": "4a45f48da85796a150507b91a87b63d0302ca0c026e0660b23ebd2323d6f5ffc",
+    "catalog_sha256": "d8a47a2acef3fccf36d50d20f0f5889d5f3e036750cfdffc9969307ed733dd97",
+    "method": "shock-1"
+  },
+  "examples": [
+    {
+      "food": "Maize",
+      "commodity": "51",
+      "country": "MWI",
+      "place": "Chitipa Boma",
+      "period": "2026-11",
+      "mom": -0.316379546,
+      "series": "ps_f122701e5a1ffedc",
+      "snapshot": "20261118T020255_86cad7",
+      "unit": "KG",
+      "currency": "MWK"
+    },
+    {
+      "food": "Rice (imported)",
+      "commodity": "64",
+      "country": "NGA",
+      "place": "Baga Road",
+      "period": "2026-11",
+      "mom": -0.229813904,
+      "series": "ps_c928bba7ff205ab4",
+      "snapshot": "20261118T020310_24fbe9",
+      "unit": "2.8 KG",
+      "currency": "NGN"
+    },
+    {
+      "food": "Millet",
+      "commodity": "73",
+      "country": "NGA",
+      "place": "Pulka",
+      "period": "2026-11",
+      "mom": 0.09032047,
+      "series": "ps_ce5ef7c259aa005e",
+      "snapshot": "20261118T020310_24fbe9",
+      "unit": "2.6 KG",
+      "currency": "NGN"
+    },
+    {
+      "food": "Wheat",
+      "commodity": "84",
+      "country": "AFG",
+      "place": "Kapisa",
+      "period": "2026-11",
+      "mom": 0.055837563,
+      "series": "ps_fc02ad13988366d6",
+      "snapshot": "20261118T015248_986651",
+      "unit": "KG",
+      "currency": "AFN"
+    }
+  ],
+  "sha": "cd58c0c40833db75c5b64bfc06f8de0df460b1e6206c3760a79da9125e2cc910",
+  "bytes": 3638136
+}

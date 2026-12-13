@@ -187,6 +187,7 @@ def build_shock_catalog(
     countries: list[str] | None = None,
     log: Callable[..., None] = print,
     workers: int = 1,
+    reuse: Path | None = None,
 ) -> dict[str, Any]:
     """Build the table and manifest from the installed price data (partitioned or single-snapshot layout)."""
     gp = GlobalPrices(settings)
@@ -200,6 +201,25 @@ def build_shock_catalog(
     frames, pins = [], {}
     t0 = time.monotonic()
     jobs = [(iso3, src[iso3], cat[cat["country_iso3"] == iso3]) for iso3 in sorted(countries or src)]
+    # A peer group never crosses countries. Reuse only exact pins under the identical method.
+    saved = []
+    prior = load_manifest(reuse) if reuse else None
+    if (
+        reuse
+        and prior
+        and prior.get("format") == SHOCK_FORMAT
+        and prior.get("method_version") == METHOD_VERSION
+        and hashlib.sha256((reuse / SHOCK_CATALOG).read_bytes()).hexdigest() == prior["file_sha256"]
+    ):
+        keep = {
+            c: src[c].snapshot_id
+            for c, entry in prior["countries"].items()
+            if c in src and src[c].snapshot_id == entry["snapshot_id"]
+        }
+        if keep:
+            cached = pd.read_parquet(reuse / SHOCK_CATALOG, columns=COLUMNS)
+            saved = [(iso, cached[cached["country_iso3"] == iso], keep[iso]) for iso, _, _ in jobs if iso in keep]
+            jobs = [job for job in jobs if job[0] not in keep]
     if workers > 1:
         from concurrent.futures import ProcessPoolExecutor
 
@@ -210,6 +230,7 @@ def build_shock_catalog(
         for job in jobs:
             results.append(_country_job(job))
             log(f"{job[0]}: {len(results[-1][1])} episodes ({time.monotonic() - t0:.0f} s)")
+    results.extend(saved)
     for iso3, df, sid in results:
         frames.append(df)
         pins[iso3] = {"snapshot_id": sid, "episodes": len(df)}
