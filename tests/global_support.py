@@ -107,6 +107,7 @@ def deployment(data_dir: Path, db_dir: Path) -> Iterator[TestClient]:
         "MARKET_ALMANAC_MODE": "live",
         "API_RATE_LIMIT_PER_MINUTE": "1000000",
         "GLOBAL_PRICES_AUTO_INSTALL": "0",
+        "CONTEXT_AUTO_INSTALL": "0",
     }
     old: dict[str, Any] = {k: os.environ.get(k) for k in env}
     os.environ.update(env)

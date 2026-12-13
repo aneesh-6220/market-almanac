@@ -125,7 +125,9 @@ def _prices_bootstrap_needed(s: Settings) -> bool:
     """Live deployments install the price artefact when the newest partitions and their catalog are missing."""
     from market_almanac.globaldata.release import is_installed
 
-    return s.market_almanac_mode.value == "live" and s.global_prices_auto_install and not is_installed(s)
+    return (
+        s.market_almanac_mode.value == "live" and s.global_prices_auto_install and not is_installed(s, require_pin=True)
+    )
 
 
 def _mark_prices_pending() -> None:
@@ -163,16 +165,15 @@ def _bootstrap_context() -> None:
 
     Best effort and non-blocking: investigations report the context as not installed until it is there, and a failure
     never affects the price layer."""
-    from market_almanac.context.release import install_context, pinned_release
-    from market_almanac.context.store import ContextStore
+    from market_almanac.context.release import install_context, pinned_release, selected_snapshot
 
     s = get_settings()
     try:
         if (
             s.market_almanac_mode.value != "live"
             or not s.context_auto_install
-            or ContextStore.for_settings(s).latest_id(with_data=True) is not None  # metadata-only: upgrade
             or not (s.context_bundle_url or pinned_release())
+            or selected_snapshot(s, verify=True) is not None
         ):
             return
         res = install_context(s)
@@ -260,7 +261,13 @@ def readiness(scope: str = "research") -> tuple[str, str | None]:
 
 # Routes that read only the price artefact (the global explorer and the series pages built on it).
 CONTEXT_PREFIX = "/api/v1/context"
-PRICE_SCOPED_PREFIXES = ("/api/v1/global", "/api/v1/series/", "/api/v1/compare")
+PRICE_SCOPED_PREFIXES = (
+    "/api/v1/global",
+    "/api/v1/series/",
+    "/api/v1/compare",
+    "/api/v1/shocks",
+    "/api/v1/investigations/",
+)
 
 
 class InstallGate(BaseHTTPMiddleware):
@@ -280,8 +287,12 @@ class InstallGate(BaseHTTPMiddleware):
             return await call_next(request)
         scope = "prices" if request.url.path.startswith(PRICE_SCOPED_PREFIXES) else "research"
         state, err = readiness(scope)
+        if state == "ready" and request.url.path.startswith("/api/v1/investigations/"):
+            # Investigations also read local macro and weather. Do not cache incomplete reports at startup.
+            scope = "research"
+            state, err = readiness(scope)
+        what = "price artefact" if scope == "prices" else "research data bundle"
         if state == "installing":
-            what = "price artefact" if scope == "prices" else "research data bundle"
             return JSONResponse(
                 {
                     "error": "data_installing",
@@ -292,7 +303,7 @@ class InstallGate(BaseHTTPMiddleware):
             )
         if state == "failed":
             return JSONResponse(
-                {"error": "data_unavailable", "detail": f"The research data could not be installed: {err}"},
+                {"error": "data_unavailable", "detail": f"The {what} could not be installed: {err}"},
                 status_code=503,
                 headers={"Retry-After": str(10 * INSTALL_RETRY_AFTER_SECONDS)},
             )

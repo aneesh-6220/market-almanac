@@ -1,0 +1,13 @@
+# Market Almanac release ledger
+
+AI-assisted implementation. Baseline main 2602dfd74b3cfdb9b6884bc403c9df87e5ee682d, feature codex/market-monitor.
+
+- M0 complete. Vercel and Render matched main. Ready, live, worker high water 381 MiB. All 95 global-prices-v2 IDs matched, economic-context-v2 20261120T134942_14798b present, six benchmark downloads byte-identical. Keep benchmark frozen. Local SQLite Chromium baseline 1366 / 390 px in dist/baseline.log. Niger discovery led to January 2025 rather than latest October 2026. Worked example brief and benchmark spec downloaded. No local watchlist.
+- M1 active. Build a static, hash-bound latest-food-series index from the pinned release. No new providers or automatic publication. Next run the builder then connect the filtered view to pinned investigations and test release guards. Refresh, report and local workspace in progress.
+
+## Product decision
+
+Prioritize applied analysts who must defend a local price comparison. [FAO FPMA](https://www.fao.org/giews/food-prices/price-tool/en/) compares periods, markets and seasons. [WFP Economic Explorer](https://dataviz.vam.wfp.org/GuineaBissau/economic/how-it-works) and [ALPS](https://vamresources.manuals.wfp.org/food-price-forecasting-and-alert-for-price-spikes) support screening and follow-up. Separate reporting lag, ordinary magnitude and historical flags here. [FEWS NET Explorer](https://fews.net/about-data-explorer) offers geographic and date filters, visualization, sharing and downloads. Its [market analysis](https://fews.net/topics/markets-and-trade) draws on [trade data](https://fews.net/data/markets-and-trade) beyond our observations. Name missing trade and access evidence explicitly. [World Bank monthly estimates](https://datacatalog.worldbank.org/search/dataset/0060166/monthly-food-price-estimates-by-product-and-market) use imputation. Preserve gaps here. Follow the open [Grapher](https://github.com/owid/owid-grapher) principle of inspectable data with charts. Connect one saved query to dated evidence and a reproducible bulletin without an account.
+
+- M1 candidate complete. Verified 95 country hashes and revision-aware context install, archive replay, interrupted synthetic retrieval, frozen pilot. The data release is unchanged. Monitor ac992af3b73508e1 has 112,061 food series, latest 2026-11. No prior release diff or automatic publication. POWER optional, local only.
+- M2–5 integrated on branch. Country and exact commodity scopes share /monitor. Local workspace, pinned bulletin, history and Workbench handoff implemented. Next M6 run browser and failure journeys, verify exports and pass CI before promoting. See docs/REFRESH.md.

@@ -43,6 +43,7 @@ from market_almanac.data.public_bundle import (
     BundleError,
     _write_bundle,
     install_bundle,
+    receipt,
 )
 
 RELEASE_FILE = Path(__file__).with_name("context_release.json")
@@ -252,18 +253,47 @@ def is_installed(settings: Any) -> bool:
         return False
 
 
+def selected_snapshot(settings: Any, *, verify: bool = False) -> str | None:
+    """Managed deployments serve exactly their installed pin, even on rollback to an older snapshot."""
+    store = ContextStore.for_settings(settings)
+    if not settings.context_auto_install:
+        return store.latest_id(with_data=True)
+    try:
+        _, digest = resolve_source(settings)
+    except BundleError:
+        return None
+    rel = pinned_release() or {}
+    record = receipt(Path(settings.data_dir), "context", digest, verify=verify)
+    sid = record.get("snapshot_id")
+    if not sid or record["format"] != CONTEXT_BUNDLE_FORMAT:
+        return None
+    if digest == rel.get("sha256") and any(
+        record.get(k) != rel.get(k) for k in ("snapshot_id", "observation_hash", "data_included")
+    ):
+        return None
+    if not (store.path(sid) / OBS_FILE).is_file():
+        return None
+    if verify:
+        m = store.manifest(sid)
+        if m["snapshot_id"] != sid or m["observation_hash"] != record["observation_hash"]:
+            return None
+    return str(sid)
+
+
 def install_context(settings: Any, source: str | None = None, sha256: str | None = None) -> dict[str, Any]:
     if settings.market_almanac_mode.value != "live":
         raise BundleError("the economic-context artefact is installed in live mode only")
     url, digest = resolve_source(settings, source, sha256)
-    res = install_bundle(url, Path(settings.data_dir), digest)
-    if res.get("format") != CONTEXT_BUNDLE_FORMAT:
-        raise BundleError(f"{url} is not an economic-context artefact (format {res.get('format')!r})")
+    res = install_bundle(url, Path(settings.data_dir), digest, expected_format=CONTEXT_BUNDLE_FORMAT)
     store = ContextStore.for_settings(settings)
-    sid = store.latest_id()
+    record = receipt(Path(settings.data_dir), "context", digest)
+    sid = record.get("snapshot_id")
     if sid is None:
         raise BundleError("the installed artefact holds no snapshot")
     problems = store.verify(sid)
     if problems:
         raise BundleError(f"installed snapshot {sid} does not verify: {problems[0]}")
-    return res | {"snapshot_id": sid, "has_data": is_installed(settings)}
+    manifest = store.manifest(sid)
+    if manifest["snapshot_id"] != sid or manifest["observation_hash"] != record["observation_hash"]:
+        raise BundleError("installed context identity differs from the archive")
+    return res | {"snapshot_id": sid, "has_data": (store.path(sid) / OBS_FILE).is_file()}

@@ -136,6 +136,7 @@ def test_app_cold_start_reports_503_then_ready_and_serves(artefact, tmp_path, mo
         "GLOBAL_PRICES_BUNDLE_URL": str(path),
         "GLOBAL_PRICES_BUNDLE_SHA256": digest,
         "GLOBAL_PRICES_AUTO_INSTALL": "1",
+        "CONTEXT_AUTO_INSTALL": "0",
         "API_RATE_LIMIT_PER_MINUTE": "1000000",
     }.items():
         monkeypatch.setenv(k, v)
@@ -160,6 +161,12 @@ def test_app_cold_start_reports_503_then_ready_and_serves(artefact, tmp_path, mo
             ready = client.get("/ready")
             body = ready.json()
             assert body["parts"]["prices"] == "ready", body
+            status = client.get(f"{G}/status").json()
+            assert status["archive_sha256"] == digest
+            assert (
+                status["shock_sha256"]
+                == hashlib.sha256((data / "public/live" / SHOCK_CATALOG).read_bytes()).hexdigest()
+            )
             sid = client.get(f"{G}/countries/TST/series").json()["items"][0]["series_id"]
             assert client.get(f"{G}/series/{sid}/observations").json()["total"] == 30
             shocks = client.get("/api/v1/shocks", params={"kind": "all", "direction": "any"})

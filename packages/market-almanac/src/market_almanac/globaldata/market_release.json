@@ -1,0 +1,8 @@
+{
+ "context_release.json": "bb2f8e9e27f447aeb91ae341896a5b1c994e1d35a2a32b5af67c4e3ea75c574f",
+ "coverage_markets.json": "c618371be9fde899d52e01678da7a6c5dbf5b960a743311b46c9783e09c7fb17",
+ "coverage_registry.json": "ad1693d6d641f2326e4180356b5a32210abc7988929b439b78701937fc20ac42",
+ "global_series_catalog.parquet": "d8a47a2acef3fccf36d50d20f0f5889d5f3e036750cfdffc9969307ed733dd97",
+ "prices_release.json": "9e74152fb2f6d16ed1d0415121fe35b32494e6767ce6af48e794ae3d7fe5676f",
+ "shock_catalog.parquet": "4a45f48da85796a150507b91a87b63d0302ca0c026e0660b23ebd2323d6f5ffc"
+}

@@ -186,8 +186,19 @@ class ContextStore:
         digest = observation_hash(obs, ("series_key", "period"))
         latest = self.latest_id(with_data=True)
         parent = self.manifest(latest) if latest else None
-        if parent and parent.get("observation_hash") == digest:
-            return WriteOutcome("unchanged", parent["snapshot_id"], parent)
+        if latest and parent and parent.get("observation_hash") == digest:
+            # Identical observations can still have revised definitions, bases or source terms.
+            before = ContextSnapshot(self.path(latest))
+
+            def metadata(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+                return [{k: v for k, v in item.items() if k != "retrieved_at"} for item in items]
+
+            if (
+                before.definitions() == (definitions or {})
+                and before.series_table().reset_index(drop=True).to_json() == series.to_json()
+                and metadata(parent["sources"]) == metadata(sources)
+            ):
+                return WriteOutcome("unchanged", parent["snapshot_id"], parent)
         created = (now or datetime.now(UTC)).astimezone(UTC)
         sid = f"{created.strftime('%Y%m%dT%H%M%S')}_{digest[:6]}"
         if (self.root / sid).exists():

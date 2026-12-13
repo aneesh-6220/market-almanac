@@ -113,7 +113,8 @@ def prices_bundle_files(data_dir: Path, mode: str) -> Iterator[Path]:
         if m is None:
             continue
         d = store.path("prices", c, m.snapshot_id).parent
-        yield from sorted(p.relative_to(data_dir) for p in d.iterdir() if p.is_file())
+        for name in ("data.parquet", "manifest.json"):
+            yield (d / name).relative_to(data_dir)
     for name in (GLOBAL_CATALOG, GLOBAL_CATALOG_MANIFEST, SHOCK_CATALOG, SHOCK_MANIFEST):
         if (data_dir / "public" / mode / name).is_file():
             yield Path("public") / mode / name
@@ -264,7 +265,24 @@ def _safe_member(member: tarfile.TarInfo) -> PurePosixPath:
     return p
 
 
-def install_bundle(source: str, data_dir: Path, expected_sha256: str | None = None) -> dict[str, Any]:
+def receipt(data_dir: Path, name: str, digest: str, *, verify: bool = False) -> dict[str, Any]:
+    """Resolve only the selected installation. At startup recheck all files against the verified archive inventory."""
+    try:
+        record = json.loads((data_dir / "bundles" / f"live-{name}-installed.json").read_text())
+        if record["archive_sha256"] == digest.strip().lower() and record.get("file_hashes"):
+            if verify:
+                for rel, expected in record["file_hashes"].items():
+                    if Path(rel).is_absolute() or ".." in Path(rel).parts or _sha256(data_dir / rel) != expected:
+                        return {}
+            return record
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    return {}
+
+
+def install_bundle(
+    source: str, data_dir: Path, expected_sha256: str | None = None, *, expected_format: str | None = None
+) -> dict[str, Any]:
     """Verify and install a bundle into ``data_dir``. Idempotent; never overwrites differing files."""
     data_dir = Path(data_dir)
     with tempfile.TemporaryDirectory(prefix="st_bundle_") as tmp:
@@ -286,6 +304,8 @@ def install_bundle(source: str, data_dir: Path, expected_sha256: str | None = No
         manifest = json.loads(man_path.read_text())
         if manifest.get("format") not in SUPPORTED_FORMATS:
             raise BundleError(f"unsupported bundle format {manifest.get('format')!r}")
+        if expected_format and (manifest["format"] != expected_format or manifest.get("mode") != "live"):
+            raise BundleError(f"expected live {expected_format} artefact, got {manifest.get('format')!r}")
         listed = {e["path"]: e for e in manifest["files"]}
         present = {p.relative_to(stage).as_posix() for p in stage.rglob("*") if p.is_file()} - {MANIFEST_NAME}
         if present != set(listed):
@@ -320,9 +340,13 @@ def install_bundle(source: str, data_dir: Path, expected_sha256: str | None = No
             PRICES_BUNDLE_FORMAT: "global-prices-installed",
             CONTEXT_BUNDLE_FORMAT: "context-installed",
         }[manifest["format"]]
-        (record / f"{manifest['mode']}-{marker}.json").write_text(
-            json.dumps({k: v for k, v in manifest.items() if k != "files"} | {"archive_sha256": digest}, indent=1)
-        )
+        info = {k: v for k, v in manifest.items() if k != "files"} | {"archive_sha256": digest}
+        if manifest["format"] in (PRICES_BUNDLE_FORMAT, CONTEXT_BUNDLE_FORMAT):
+            info["file_hashes"] = {k: v["sha256"] for k, v in listed.items()}
+        path = record / f"{manifest['mode']}-{marker}.json"
+        tmp_record = path.with_suffix(".tmp")
+        tmp_record.write_text(json.dumps(info, indent=1))
+        os.replace(tmp_record, path)
     return {
         "mode": manifest["mode"],
         "format": manifest["format"],

@@ -161,30 +161,47 @@ def test_demo_style_unavailable_states_are_explicit(world: Path, tmp_path_factor
         assert eco["status"] == "not_installed" and eco["reason"]
 
 
-def test_startup_upgrades_a_metadata_only_snapshot_but_never_refetches_data(
-    world: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+@pytest.mark.parametrize("metadata_only", [False, True])
+def test_startup_upgrades_a_different_snapshot_and_serves_exact_pin(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, metadata_only: bool
 ) -> None:
-    """A metadata-only snapshot is upgraded from the pinned artefact; a snapshot with data is not fetched again."""
     from market_almanac.config import get_settings
+    from market_almanac.context import release
     from market_almanac_api import main as api_main
+    from market_almanac_api.deps import economic_context_snapshot
 
     snap = cs.build_snapshot(tmp_path / "src")
+    source = tmp_path / "bundle"
+    shutil.copytree(snap.dir, source / "context" / "live" / snap.snapshot_id)
+    bundle = release.build_context_bundle(source, "live", tmp_path / "dist")
     data = tmp_path / "data"
-    dest = data / "context" / "live" / snap.snapshot_id
+    dest = data / "context" / "live" / "20261201T120000_aaaaaa"
     shutil.copytree(snap.dir, dest)
-    (dest / "observations.parquet").unlink(missing_ok=True)  # metadata only: nothing with data
+    if metadata_only:
+        (dest / "observations.parquet").unlink()
     monkeypatch.setenv("DATA_DIR", str(data))
     monkeypatch.setenv("MARKET_ALMANAC_MODE", "live")
-    monkeypatch.setenv("CONTEXT_BUNDLE_URL", "https://invalid.example/never-fetched.tar.gz")
-    monkeypatch.setenv("CONTEXT_BUNDLE_SHA256", "0" * 64)
+    monkeypatch.setenv("CONTEXT_AUTO_INSTALL", "1")
+    monkeypatch.setenv("CONTEXT_BUNDLE_URL", bundle["archive"])
+    monkeypatch.setenv("CONTEXT_BUNDLE_SHA256", bundle["sha256"])
     get_settings.cache_clear()
     called: list[str] = []
-    monkeypatch.setattr("market_almanac.context.release.install_context", lambda *a, **k: called.append("x") or {})
+    install = release.install_context
+
+    def track(settings: Any) -> dict[str, Any]:
+        called.append("install")
+        return install(settings)
+
+    monkeypatch.setattr(release, "install_context", track)
     try:
+        assert economic_context_snapshot()[0] is None
         api_main._bootstrap_context()
-        assert called == ["x"]  # metadata only: the pinned artefact is installed
-        shutil.copyfile(snap.dir / "observations.parquet", dest / "observations.parquet")
+        assert called == ["install"]
+        assert economic_context_snapshot()[0].dir.name == snap.snapshot_id
+        assert dest.exists()
         api_main._bootstrap_context()
+        assert called == ["install"]  # the verified installation survives restart
+        (data / "context" / "live" / snap.snapshot_id / "observations.parquet").write_bytes(b"corrupt")
+        assert release.selected_snapshot(get_settings(), verify=True) is None
     finally:
         get_settings.cache_clear()
-    assert called == ["x"]  # with data: nothing more is downloaded
