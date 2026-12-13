@@ -286,3 +286,43 @@ test.describe("Market Almanac (synthetic demo)", () => {
     await expect(page).toHaveURL(/\/lab/);
   });
 });
+
+test.describe("Archived food price benchmark", () => {
+  test("offline results and subset export work without the API", async ({ page }) => {
+    const errors = trackPageErrors(page);
+    const calls: string[] = [];
+    await page.route("**/api/**", (route) => {
+      calls.push(route.request().url());
+      return route.abort();
+    });
+    await page.goto("/benchmark");
+    await expect(page.getByRole("heading", { name: "Food price benchmark" })).toBeVisible();
+    await expect(page.getByTestId("synthetic-band")).toHaveCount(0);
+    await page.getByLabel("Country (ISO3)").selectOption({ index: 1 });
+    await expect(page.getByRole("table", { name: "Absolute log error by group" })).toBeVisible();
+    await page.getByRole("link", { name: "Design a benchmark run" }).click();
+    await page.getByRole("button", { name: "Does CPI help?" }).click();
+    const save = page.getByRole("button", { name: "Download study.json" });
+    await page.getByRole("button", { name: "Clear countries" }).click();
+    await expect(save).toBeDisabled();
+    await page.getByRole("button", { name: "Select all" }).click();
+    const downloading = page.waitForEvent("download");
+    await save.click();
+    const download = await downloading;
+    expect(download.suggestedFilename()).toBe("study.json");
+    const content = await (await download.createReadStream()).toArray();
+    const spec = JSON.parse(Buffer.concat(content).toString("utf8"));
+    expect(spec.methods.sort()).toEqual(["economic", "history", "no_change"]);
+    expect(spec.countries.length).toBeGreaterThan(0);
+    expect(calls).toEqual([]);
+    expect(errors).toEqual([]);
+  });
+
+  test("tables stay within the viewport @mobile", async ({ page }) => {
+    for (const path of ["/benchmark", "/workbench/benchmark"]) {
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await noHorizontalScroll(page);
+    }
+  });
+});

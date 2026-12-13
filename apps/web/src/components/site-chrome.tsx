@@ -17,6 +17,7 @@ const NAV = [
   { href: "/forecasts", label: "Forecasts" },
   { href: "/atlas", label: "Global" },
   { href: "/forecastability", label: "Forecastability" },
+  { href: "/benchmark", label: "Benchmark" },
   { href: "/studies", label: "Studies" },
   { href: "/workbench", label: "Workbench" },
   { href: "/lab", label: "Research Lab" },
@@ -93,7 +94,7 @@ export function SiteHeader() {
               href={n.href}
               aria-current={path.startsWith(n.href) ? "page" : undefined}
               className={cn(
-                "rounded px-2.5 py-1.5 text-sm",
+                "whitespace-nowrap rounded px-1.5 py-1.5 text-sm",
                 path.startsWith(n.href) ? "bg-surface-2 text-ink" : "text-ink-2 hover:text-ink",
               )}
             >
@@ -129,6 +130,13 @@ export function SiteHeader() {
 
 /** Persistent band shown on every page while the API serves synthetic demo data. */
 export function ModeBand() {
+  // Published benchmark files are static and independent of the API's demo/live switch.
+  const path = usePathname();
+  if (path === "/benchmark" || path === "/workbench/benchmark") return null;
+  return <ApiBand />;
+}
+
+function ApiBand() {
   const { data, isError } = useStatus();
   if (isError) {
     return (
@@ -143,8 +151,8 @@ export function ModeBand() {
   if (data.synthetic) {
     return (
       <div className="synthetic-band border-b border-warn/40 px-4 py-1.5 text-center text-sm text-ink" role="status" data-testid="synthetic-band">
-        <strong className="font-semibold">Demo mode.</strong> Every number on this site describes synthetic data for the
-        fictional country Demoland. Nothing here is evidence about real markets.
+        <strong className="font-semibold">Demo mode.</strong> The API serves synthetic data for the
+        fictional country Demoland. Archived benchmark results are separate.
       </div>
     );
   }

@@ -1,8 +1,11 @@
 from __future__ import annotations
 
+import os
+import re
+import sys
 from typing import Any
 
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, Response
 from sqlalchemy import desc, func, select, text
 from sqlalchemy.orm import Session
 
@@ -17,7 +20,16 @@ router = APIRouter()
 
 
 @router.get("/health", response_model=Health, tags=["system"])
-def health(db: Session = Depends(db_dep), settings: Settings = Depends(settings_dep)) -> Health:
+def health(response: Response, db: Session = Depends(db_dep), settings: Settings = Depends(settings_dep)) -> Health:
+    revision = os.getenv("RENDER_GIT_COMMIT", "")
+    if re.fullmatch("[0-9a-f]{40}", revision):
+        response.headers["X-Market-Almanac-Revision"] = revision
+        if sys.platform == "linux":
+            import resource
+
+            # Linux ru_maxrss is KiB for this process only. This excludes any sibling workers.
+            peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+            response.headers["X-Worker-Peak-MiB"] = str((peak + 1023) // 1024)
     try:
         db.execute(text("SELECT 1"))
         dbs = "ok"

@@ -8,6 +8,14 @@ source.
 
 ![Market page: millet in Ansongo, Mali](docs/screenshots/market-millet-ansongo.png)
 
+## Retail benchmark 1.0
+
+[Explore the benchmark](https://market-almanac-app.vercel.app/benchmark) · [Reproduce the study](docs/benchmark/README.md) · [Draft paper](docs/benchmark/paper.md)
+
+Across 10,289 matched monthly forecasts, delayed headline CPI showed no reliable gain over
+price history. The study is exploratory. The new Workbench exports local research tasks.
+Three January 2027 forecasts form a separate pilot with no matured performance yet.
+
 ## What you can do with it
 
 - **Explore any market in 95 countries** (`/explorer`): pick a country, commodity and market, read its
