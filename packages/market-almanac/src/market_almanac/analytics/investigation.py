@@ -536,6 +536,8 @@ def investigate(
             "series_id": series_id,
             "country_iso3": meta.get("country_iso3"),
             "country_name": country_name or meta.get("country_iso3"),
+            "commodity_code": meta.get("commodity_code"),
+            "market_code": meta.get("market_code"),
             "market_name": meta.get("market_name"),
             "admin1_name": meta.get("admin1_name"),
             "admin2_name": meta.get("admin2_name"),

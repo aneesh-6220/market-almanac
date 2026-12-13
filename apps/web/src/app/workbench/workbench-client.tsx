@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 
 import {
@@ -48,6 +50,7 @@ export interface Draft {
   confirmatory: boolean;
   countries: string[];
   categories: string;
+  scope?: { code: string; priceType: string; start: string; end: string };
   horizons: number[];
   testStart: string;
   robustness: string[];
@@ -68,8 +71,14 @@ export function toYaml(d: Draft): string {
     `evidence_class: ${d.confirmatory ? "confirmatory" : "exploratory"}`,
     "population:",
     `  countries: ${list(d.countries)}`,
-    "  price_types: [Retail]",
+    d.scope ? `  price_types: [${q(d.scope.priceType)}]` : "  price_types: [Retail]",
   ];
+  if (d.scope) {
+    L.push(`  commodity_codes: [${q(d.scope.code)}]`);
+    if (d.studyType === "descriptive") {
+      L.push("  min_observations: 36", "  min_coverage: 0.7", "  require_coordinates: false", "  min_eligible_series_per_group: 3");
+    }
+  }
   const cats = d.categories
     .split(",")
     .map((c) => c.trim())
@@ -115,6 +124,7 @@ export function toYaml(d: Draft): string {
   } else {
     L.push(
       "descriptive:",
+      ...(d.scope ? [`  period_start: ${d.scope.start}-01`, `  period_end: ${d.scope.end}-01`] : []),
       "  statistics: [trend, seasonality, volatility, dispersion, comovement]",
       "inference:",
       "  bootstrap: none",
@@ -200,14 +210,43 @@ function Preview({ rows, picked }: { rows: RegistryRow[]; picked: string[] }) {
   );
 }
 
+export function investigationDraft(params: Pick<URLSearchParams, "get">): Draft | null {
+  const country = params.get("country") ?? "";
+  const code = params.get("commodity") ?? "";
+  const priceType = params.get("type") ?? "";
+  const start = params.get("start") ?? "";
+  const end = params.get("end") ?? "";
+  const period = /^(19|20)\d{2}-(0[1-9]|1[012])$/;
+  if (!/^[A-Z]{3}$/.test(country) || !/^[a-z0-9_-]{1,30}$/i.test(code) || !/^[a-z -]{1,32}$/i.test(priceType)
+    || !period.test(start) || !period.test(end) || start > end) return null;
+  return {
+    id: `patterns-${country.toLowerCase()}-v1`,
+    title: `${country} · ${priceType} prices for commodity ${code}, ${start} to ${end}`,
+    question: "How did nominal prices vary over time and across markets within each comparable group?",
+    hypothesis: "No hypothesis tested. This analysis describes observed prices.",
+    estimand: "Within each unit and currency group, summarise log-linear trends, seasonal amplitudes, volatility, dispersion and correlations of monthly log changes.",
+    studyType: "descriptive", confirmatory: false, countries: [country], scope: { code, priceType, start, end },
+    categories: "", horizons: [1, 3], testStart: "", robustness: [], controls: [], seed: 20261118,
+  };
+}
+
 export function WorkbenchClient() {
+  const query = useSearchParams();
+  const initial = investigationDraft(query);
+  if (!initial && query.has("commodity")) {
+    return <Note tone="warn">The study link has invalid data filters. <Link className="underline" href="/workbench">Start a fresh design</Link></Note>;
+  }
+  return <StudyForm key={query.toString()} initial={initial} />;
+}
+
+function StudyForm({ initial }: { initial: Draft | null }) {
   const reg = useRegistry();
-  const [d, setD] = useState<Draft>({
+  const [d, setD] = useState<Draft>(initial ?? {
     id: "my-study-v1",
     title:
-      "Does market-local weather improve maize price forecasts in East Africa?",
+      "Does market-local weather improve cereal and tuber price forecasts in East Africa?",
     question:
-      "Do market-local rainfall and temperature anomalies improve 1- and 3-month maize price forecasts beyond price history?",
+      "Do market-local rainfall and temperature anomalies improve 1- and 3-month cereal and tuber price forecasts beyond price history?",
     hypothesis:
       "Adding market-local weather anomalies to price history lowers country-balanced forecast loss.",
     estimand:
@@ -260,6 +299,11 @@ export function WorkbenchClient() {
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <div className="space-y-6">
+        {d.scope && <Note>
+          This follow-up uses {d.scope.priceType} series for exact commodity code {d.scope.code}, grouped separately by unit and currency.
+          {d.studyType === "descriptive" && <> It covers {d.scope.start} to {d.scope.end}. The local preview selects groups with at least three eligible series using their full histories. Some windows may lack observations.</>}
+          {" "}The event does not establish a hypothesis. <Link className="underline" href="/workbench">Reset filters</Link>
+        </Note>}
         <Panel title="1. Question">
           <div className="space-y-3">
             <Field label="Study id (lower-case, versioned)" htmlFor="wb-id">
@@ -552,10 +596,11 @@ export function WorkbenchClient() {
                 <p className="break-all font-mono text-xs text-ink-3">
                   sha256 {result.spec_hash}
                 </p>
-                <p>Run it locally from a clone of the repository:</p>
+                <p>Download the specification. From your local repository with the required data installed, check sample sizes before running it.</p>
                 <pre className="overflow-x-auto rounded bg-surface-2 p-3 text-xs">
                   {(result.run_locally ?? []).map((c) => `${c}`).join("\n")}
                 </pre>
+                <p>Review the results and exclusions alongside the run manifest. <Link className="underline" href="/studies">Browse completed studies</Link> or <Link className="underline" href="/benchmark#files">reproduce the retail benchmark</Link>.</p>
               </div>
             )}
             {result && !result.valid && (

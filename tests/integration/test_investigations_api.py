@@ -83,6 +83,8 @@ def test_investigation_document(client, unusual):
     assert r.status_code == 200, r.text
     d = r.json()
     s = d["subject"]
+    for key in ("market_code", "commodity_code"):
+        assert s[key] and s[key] == unusual[key]
     assert s["series_id"] == unusual["series_id"] and s["currency"] and s["unit"]
     assert d["config"]["format"] == "investigation-1" and len(d["config_id"]) == 16
     assert d["question"].startswith("Was the ")

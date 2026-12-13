@@ -82,6 +82,14 @@ export function Prospective({ data = prospective }: { data?: Registry }) {
         The first qualifying observed price determines the score. Revised cases are included in matured counts.{" "}
         <a className="text-rain underline" href="https://github.com/aneesh-6220/market-almanac/tree/main/docs/benchmark/ledger">Inspect the original records</a>.
       </p>
+      {data.forecasts.some((r) => r.target === "2027-01" && r.country === "NER") && (
+        <p className="mb-2 text-sm text-ink-2">
+          The <a className="text-rain underline" href="https://github.com/aneesh-6220/market-almanac/blob/b8b7f1c938dabd0d380c93ba178a6c9a87e0beae/docs/benchmark/ledger/00000001.json">first issue</a>
+          {" "}records 12 December 2026 at 23:25:31 UTC and input snapshot <code className="break-all">20261118T020240_33e3d9</code>.
+          January 2027 is one month after the December origin and three months after the October price cutoff.
+          The three markets cannot represent Niger. The ledger preserves later target revisions separately.
+        </p>
+      )}
       {data.performance && data.matured_months >= data.minimum_months ? (
         <p className="text-sm">Mean absolute log error, weighting each month equally, across {data.matured_months} target months.
           {" "}Three-month median {dec(data.performance.median3)}, no change {dec(data.performance.no_change)},
@@ -96,7 +104,7 @@ export function Prospective({ data = prospective }: { data?: Registry }) {
         <div className="mt-4">
           <ResultsTable title="Issued forecasts" columns={["Series", "Origin", "Target", "Unit", "Median (3)", "No change", "Seasonal", "Status"]}>
             {data.forecasts.slice(0, 20).map((r) => (
-              <tr key={r.id}><th scope="row">{r.country} · {r.series_id}</th><td>{r.origin}</td><td>{r.target}</td>
+              <tr key={r.id}><th scope="row">{r.country} · <Link className="underline" href={`/market?series=${r.series_id}`}>{r.series_id}</Link></th><td>{r.origin}</td><td>{r.target}</td>
                 <td>{r.currency}/{r.unit}</td><td>{r.median3}</td><td>{r.no_change}</td><td>{r.seasonal}</td><td>{r.status}</td>
               </tr>
             ))}

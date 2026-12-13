@@ -1,5 +1,7 @@
 "use client";
 
+import { SaveView } from "@/components/save-view";
+
 import { Download, Plus, X } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
@@ -147,6 +149,7 @@ export function CompareClient() {
         title="Compare markets"
         lede="Put the same commodity in different markets side by side. Levels are compared only where unit and currency match; otherwise movements are compared as indices."
       >
+        {ids.length >= 2 && <SaveView title={"Compare · "+(meta.map(m=>m.market_name).join(", ")||ids.join(", "))} />}
         {ids.length >= 2 && <CopyButton label="Copy link" icon="share" text={() => window.location.href} />}
       </PageHeader>
 

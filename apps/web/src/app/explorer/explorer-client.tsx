@@ -1,5 +1,7 @@
 "use client";
 
+import { SaveView } from "@/components/save-view";
+
 import { GitCompareArrows, Search } from "lucide-react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
@@ -172,6 +174,10 @@ export function ExplorerClient() {
       {countriesQ.isLoading && <Loading label={loadingLabel(countriesQ, "Loading countries")} />}
       {cov && (
         <div className="mb-5 space-y-2 text-sm text-ink-2" data-testid="country-summary">
+          <div className="flex flex-wrap items-center gap-4">
+            <SaveView title={`Explorer · ${cov.name} · ${chosen?.commodity_name||"all commodities"}`} />
+            {country!=="XDM"&&<Link className="text-rain underline" href={`/monitor?country=${country}&commodity=${commodity}&market=${market}`}>Monitor these markets</Link>}
+          </div>
           <p>
             <strong className="font-medium text-ink">{cov.name}</strong> <TierTag status={cov.status} /> · {cov.markets.toLocaleString()} markets, {cov.commodities} commodities,{" "}
             {cov.series.toLocaleString()} series ({cov.usable_series.toLocaleString()} with at least a year of prices), {cov.observations.toLocaleString()} stored records,{" "}

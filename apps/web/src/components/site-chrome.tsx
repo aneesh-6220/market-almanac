@@ -11,9 +11,11 @@ import { useStatus } from "@/lib/queries";
 import { cn } from "./ui";
 
 const NAV = [
+  { href: "/monitor", label: "Monitor" },
   { href: "/explorer", label: "Explore" },
   { href: "/compare", label: "Compare" },
   { href: "/investigate", label: "Investigate" },
+  { href: "/workspace", label: "Workspace" },
   { href: "/forecasts", label: "Forecasts" },
   { href: "/atlas", label: "Global" },
   { href: "/forecastability", label: "Forecastability" },
@@ -73,7 +75,14 @@ function Wordmark() {
       <svg width="26" height="20" viewBox="0 0 26 20" aria-hidden>
         <rect x="1" y="12" width="3" height="7" rx="1" fill="var(--rain)" />
         <rect x="5.5" y="15" width="3" height="4" rx="1" fill="var(--rain)" opacity="0.6" />
-        <path d="M1 9 L8 9 L12 8 L15 3 L19 5 L25 2" fill="none" stroke="var(--grain)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+        <path
+          d="M1 9 L8 9 L12 8 L15 3 L19 5 L25 2"
+          fill="none"
+          stroke="var(--grain)"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
       </svg>
       <span className="font-serif text-xl tracking-tight">Market Almanac</span>
     </Link>
@@ -87,8 +96,12 @@ export function SiteHeader() {
     <header className="border-b border-line bg-surface/80 backdrop-blur print:hidden">
       <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-4 px-4 md:px-6">
         <Wordmark />
-        <nav aria-label="Main" className="hidden items-center gap-0.5 xl:flex">
-          {NAV.map((n) => (
+        <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex">
+          {NAV.filter((n) =>
+            ["/monitor", "/explorer", "/compare", "/investigate", "/workspace", "/studies", "/benchmark", "/data"].includes(
+              n.href,
+            ),
+          ).map((n) => (
             <Link
               key={n.href}
               href={n.href}
@@ -106,17 +119,22 @@ export function SiteHeader() {
           <ThemeToggle />
           <button
             type="button"
-            className="rounded px-2 py-1.5 text-sm text-ink-2 xl:hidden"
+            className="rounded px-2 py-1.5 text-sm text-ink-2"
             aria-expanded={open}
             aria-controls="mobile-nav"
             onClick={() => setOpen((o) => !o)}
           >
-            Menu
+            <span className="lg:hidden">Menu</span>
+            <span className="hidden lg:inline">All tools</span>
           </button>
         </div>
       </div>
       {open && (
-        <nav id="mobile-nav" aria-label="Main" className="border-t border-line px-4 py-2 xl:hidden">
+        <nav
+          id="mobile-nav"
+          aria-label="Main"
+          className="border-t border-line grid gap-x-5 px-4 py-2 sm:grid-cols-3 lg:mx-auto lg:max-w-7xl"
+        >
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="block py-2 text-sm text-ink">
               {n.label}
@@ -132,7 +150,7 @@ export function SiteHeader() {
 export function ModeBand() {
   // Published benchmark files are static and independent of the API's demo/live switch.
   const path = usePathname();
-  if (path === "/benchmark" || path === "/workbench/benchmark") return null;
+  if (path === "/monitor" || path === "/workspace" || path === "/benchmark" || path === "/workbench/benchmark") return null;
   return <ApiBand />;
 }
 
@@ -150,9 +168,13 @@ function ApiBand() {
   if (!data) return null;
   if (data.synthetic) {
     return (
-      <div className="synthetic-band border-b border-warn/40 px-4 py-1.5 text-center text-sm text-ink" role="status" data-testid="synthetic-band">
-        <strong className="font-semibold">Demo mode.</strong> The API serves synthetic data for the
-        fictional country Demoland. Archived benchmark results are separate.
+      <div
+        className="synthetic-band border-b border-warn/40 px-4 py-1.5 text-center text-sm text-ink"
+        role="status"
+        data-testid="synthetic-band"
+      >
+        <strong className="font-semibold">Demo mode.</strong> The API serves synthetic data for the fictional country Demoland.
+        Archived benchmark results are separate.
       </div>
     );
   }
@@ -172,12 +194,15 @@ export function SiteFooter() {
           <p className="mt-2 max-w-xs">Open-source food-price intelligence and forecast accountability. MIT-licensed code.</p>
         </div>
         <p>
-          Data: WFP via HDX HAPI · NASA POWER · IFPRI MapSPAM · World Bank · IMF · FAOSTAT. Each source keeps its own licence;
-          see <Link className="underline" href="/data">Data &amp; provenance</Link>.
+          Data: WFP via HDX HAPI · NASA POWER · IFPRI MapSPAM · World Bank · IMF · FAOSTAT. Each source keeps its own licence; see{" "}
+          <Link className="underline" href="/data">
+            Data &amp; provenance
+          </Link>
+          .
         </p>
         <p>
-          Forecasts here are statistical predictions with stated uncertainty. They are not trading advice and do not
-          establish causes.
+          Forecasts here are statistical predictions with stated uncertainty. They are not trading advice and do not establish
+          causes.
         </p>
       </div>
     </footer>
