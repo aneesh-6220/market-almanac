@@ -127,7 +127,7 @@ def run(root, out, spec=None, census=False):
         raise ValueError("incomplete schedule")
     (out / "predictions.csv.gz").write_bytes(gzip.compress(rows.to_csv(index=False).encode(), mtime=0))
     counts = rows.status.value_counts()
-    results = summarize(rows, task["methods"], months)
+    results = summarize(rows, task["methods"], months, reference=task == validate(None, meta))
     summary = dict(
         version="1.0",
         observations=inventory.observations.sum(),
@@ -142,10 +142,6 @@ def run(root, out, spec=None, census=False):
         **{k: int(counts.get(k, 0)) for k in ("scored", "withheld", "failed", "missing")},
         **results,
     )
-    if spec is not None and months != list(map(str, MONTHS[FIRST:])):
-        # The reference simulation and resampling design cover only the 42-month calendar.
-        summary["contrasts"] = [dict(baseline=c["baseline"], delta=c["delta"]) for c in summary["contrasts"]]
-        summary["robustness"].pop("blocks")
     write(out / "summary.json", summary)
     write(out / "simulation.json", simulation())
     manifest = dict(
@@ -183,7 +179,7 @@ def run(root, out, spec=None, census=False):
         },
     )
     write(out / "manifest.json", manifest)
-    print(summary["reasons"], results["contrasts"])
+    print(json.dumps({"counts": summary["reasons"], "contrasts": summary["contrasts"]}, allow_nan=False))
 
 
 if __name__ == "__main__":

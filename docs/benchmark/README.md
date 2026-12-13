@@ -56,7 +56,7 @@ uv run --frozen python -m market_almanac.benchmark run --spec study.json --out d
 Export study.json from /workbench/benchmark or copy [task.json](../../apps/web/public/benchmark/task.json).
 Choose unique arrays of country codes, exact commodities and reported methods. Retain
 no_change, history and economic. Start and end are inclusive target months. All arms still run to
-retain common support. Short windows omit bootstrap ranges. The simulation always describes
+retain common support. Only the exact reference task reports bootstrap ranges. The simulation always describes
 the reference calendar. Subsets are exploratory. Use an empty output folder per run.
 
 For a minimal synthetic example after installing dependencies, run

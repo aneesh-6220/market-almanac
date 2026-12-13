@@ -142,3 +142,11 @@ def test_pins_and_published_population(tmp_path):
     assert rows.loc[rows.status == "scored", list(METHODS)].notna().all().all()
     assert rows.loc[rows.status == "missing", "actual"].isna().all()
     assert len(rows.country.unique()) == report["eligible_countries"]
+
+
+def test_short_subset_never_exposes_degenerate_ranges():
+    rows = pd.read_csv(OUT / "predictions.csv.gz")
+    sub = rows[(rows.country == "NER") & rows.target.between("2024-01", "2024-06")]
+    result = summarize(sub, ["history", "economic", "no_change"], sorted(sub.target.unique()))
+    assert all(set(c) == {"baseline", "delta"} for c in result["contrasts"])
+    assert "blocks" not in result["robustness"]

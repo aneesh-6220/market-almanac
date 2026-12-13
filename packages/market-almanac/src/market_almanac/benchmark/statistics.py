@@ -54,7 +54,7 @@ def simulation():
     return out
 
 
-def summarize(rows, methods, months):
+def summarize(rows, methods, months, *, reference=False):
     if rows.duplicated(["series_id", "target"]).any():
         raise ValueError("duplicate forecast keys")
     if (rows.status == "failed").any():
@@ -126,11 +126,16 @@ def summarize(rows, methods, months):
             k: dict(n=len(z), delta=weights(z) @ d.loc[z.index] if len(z) else None)
             for k, z in [("large", r[growth]), ("small", r[~growth])]
         },
-        blocks={k: inference(monthly, k) for k in (3, 12)},
     )
+    # Never extrapolate the reference resampling design to a Workbench subset.
+    if reference and len(months) == 42:
+        robust["blocks"] = {k: inference(monthly, k) for k in (3, 12)}
+        contrasts = inference(monthly)
+    else:
+        contrasts = [dict(baseline=name, delta=w @ pair[name]) for name in pair.columns]
     return dict(
         methods=scores,
-        contrasts=inference(monthly),
+        contrasts=contrasts,
         groups=groups,
         robustness=robust,
         scored_series=r.series_id.nunique(),
