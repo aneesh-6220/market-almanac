@@ -3,7 +3,7 @@
 import { Dispersion } from "./dispersion";
 import { ArrowUpRight, Search } from "lucide-react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+import { updateQuery, useImmediateParams } from "@/lib/url-state";
 import { useMemo } from "react";
 import index from "../../../public/monitor/index.json";
 import { CopyButton, signedPct } from "@/components/market-bits";
@@ -58,7 +58,7 @@ function Select({
           const next = { ...values, page: "", series: "", [name]: e.target.value };
           if (name === "country" || name === "region")
             Object.assign(next, { market: "", ...(name === "region" ? { country: "" } : { region: "" }) });
-          window.history.replaceState(null, "", url(next));
+          updateQuery(url(next));
         }}
       >
         <option value="">{first}</option>
@@ -100,7 +100,7 @@ function Controls({ data, values }: { data: Monitor; values: Record<string, stri
           onSubmit={(e) => {
             e.preventDefault();
             const term = String(new FormData(e.currentTarget).get("q") || "").trim();
-            window.history.pushState(null, "", url({ ...values, q: term, page: "", series: "" }));
+            updateQuery(url({ ...values, q: term, page: "", series: "" }), true);
           }}
         >
           <label htmlFor="monitor-search" className="block text-sm font-medium">
@@ -345,7 +345,7 @@ function Summary({ rows, data, values }: { rows: Row[]; data: Monitor; values: R
             Reset
           </Link>
           <CopyButton label="Copy link" text={() => window.location.href} />
-          <SaveView title={title.slice(0, 300)} release={data.release} />
+          <SaveView href={url(values)} title={title.slice(0, 300)} release={data.release} />
         </div>
       </div>
       {!scope ? (
@@ -535,7 +535,7 @@ function Entry({ r, data }: { r: Row; data: Monitor }) {
 }
 
 function Results({ data }: { data: Monitor }) {
-  const params = useSearchParams();
+  const params = useImmediateParams();
   const values = Object.fromEntries(params);
   const rows = useMemo(() => filtered(data, new URLSearchParams(params)), [data, params]);
   const pages = Math.ceil(rows.length / size);
@@ -601,7 +601,7 @@ function Results({ data }: { data: Monitor }) {
                 key={i}
                 disabled={!n || n > pages}
                 onClick={() => {
-                  window.history.replaceState(null, "", url({ ...values, page: String(n) }));
+                  updateQuery(url({ ...values, page: String(n) }));
                   document.getElementById("prices")?.scrollIntoView();
                 }}
               >

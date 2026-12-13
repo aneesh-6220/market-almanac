@@ -8,7 +8,7 @@ import { SaveView, useSavedQuestion } from "@/components/save-view";
 import { inputClass } from "@/components/ui";
 import { download } from "@/lib/format";
 import { exportUrl, type Investigation, permalink } from "@/lib/investigation-api";
-import { useUrlState } from "@/lib/url-state";
+import { updateQuery, useImmediateParams } from "@/lib/url-state";
 
 import { bulletin, defaultSections, directionalCaveat, markdown, pricesCsv, sections } from "./bulletin";
 
@@ -64,7 +64,8 @@ function PricePlot({ d }: { d: Investigation }) {
 }
 
 export function BulletinView({ d }: { d: Investigation }) {
-  const { get } = useUrlState();
+  const params = useImmediateParams();
+  const get = (key: string) => params.get(key) ?? "";
   const saved = useSavedQuestion();
   const [draft, setDraft] = useState<string | null>(null);
   const [date] = useState(() => new Date().toISOString().slice(0, 10));
@@ -74,7 +75,7 @@ export function BulletinView({ d }: { d: Investigation }) {
   function update(selection: string, peer: string | null) {
     setDraft(question);
     const href = permalink("", d) + "&report=" + (selection || "summary") + (peer && selection.includes("p") ? "&peer=" + peer : "");
-    window.history.replaceState(null, "", href);
+    updateQuery(href);
   }
   return (
     <div className="grid min-w-0 items-start gap-7 lg:grid-cols-[18rem_minmax(0,1fr)] print:block">
