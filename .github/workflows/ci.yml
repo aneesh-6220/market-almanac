@@ -59,6 +59,18 @@ jobs:
       - name: Journeys over 3.8 million archived observations, 95 countries
         run: uv run pytest tests/integration/test_global_prices_real.py -q -p no:cacheprovider
 
+      - name: Refit retail benchmark against both pinned releases
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          uv run market-almanac context install
+          uv run python scripts/verify_food_benchmark.py --data .real-data
+          uv run python -m market_almanac.benchmark run --data .real-data --out dist/benchmark
+          uv run python scripts/verify_food_benchmark.py --data .real-data --out dist/benchmark
+          uv run python scripts/food_paper.py
+          git diff --exit-code -- docs/benchmark/paper.md docs/benchmark/loss.svg
+
   price-shocks:
     name: Price shocks (pinned release, real observations)
     runs-on: ubuntu-latest
