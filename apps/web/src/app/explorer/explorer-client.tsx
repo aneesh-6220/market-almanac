@@ -20,7 +20,7 @@ import {
   useGlobalSeries,
   type GlobalSeries,
 } from "@/lib/global-api";
-import { useUrlState } from "@/lib/url-state";
+import { useFilterState } from "@/lib/url-state";
 
 const MarketMap = dynamic(() => import("@/components/market-map").then((m) => m.MarketMap), {
   ssr: false,
@@ -35,7 +35,7 @@ export function TierTag({ status }: { status: string }) {
 }
 
 export function ExplorerClient() {
-  const { get, set } = useUrlState();
+  const { get, set, href } = useFilterState();
   const countriesQ = useGlobalCountries();
   const countries = useMemo(() => countriesQ.data?.countries ?? [], [countriesQ.data]);
   const fallback = countries.find((c) => c.forecast_evaluated)?.country_iso3 ?? countries[0]?.country_iso3 ?? "";
@@ -175,7 +175,7 @@ export function ExplorerClient() {
       {cov && (
         <div className="mb-5 space-y-2 text-sm text-ink-2" data-testid="country-summary">
           <div className="flex flex-wrap items-center gap-4">
-            <SaveView title={`Explorer · ${cov.name} · ${chosen?.commodity_name||"all commodities"}`} />
+            <SaveView href={href} title={`Explorer · ${cov.name} · ${chosen?.commodity_name||"all commodities"}`} />
             {country!=="XDM"&&<Link className="text-rain underline" href={`/monitor?country=${country}&commodity=${commodity}&market=${market}`}>Monitor these markets</Link>}
           </div>
           <p>

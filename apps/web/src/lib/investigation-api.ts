@@ -1,6 +1,6 @@
 "use client";
 
-import { keepPreviousData, useQuery } from "@tanstack/react-query";
+import { useQuery } from "@tanstack/react-query";
 import { z } from "zod";
 
 import { apiGet, apiUrl } from "./api";
@@ -362,7 +362,6 @@ export const useShocks = (params: ShockParams) =>
   useQuery({
     queryKey: ["shocks", params],
     queryFn: () => apiGet("/api/v1/shocks", ShockPageSchema, params),
-    placeholderData: keepPreviousData,
     ...long,
   });
 

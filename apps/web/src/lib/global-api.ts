@@ -1,6 +1,6 @@
 "use client";
 
-import { keepPreviousData, useQuery } from "@tanstack/react-query";
+import { useQuery } from "@tanstack/react-query";
 import { z } from "zod";
 
 import { apiGet, apiUrl } from "./api";
@@ -231,7 +231,6 @@ export const useGlobalMarkets = (iso3?: string, commodity?: string) =>
     queryKey: ["global-markets", iso3, commodity],
     queryFn: () => apiGet(`/api/v1/global/countries/${iso3}/markets`, GlobalMarketsSchema, { commodity }),
     enabled: !!iso3,
-    placeholderData: keepPreviousData,
     ...long,
   });
 export const useGlobalCommodities = (iso3?: string, market?: string) =>
@@ -239,7 +238,6 @@ export const useGlobalCommodities = (iso3?: string, market?: string) =>
     queryKey: ["global-commodities", iso3, market],
     queryFn: () => apiGet(`/api/v1/global/countries/${iso3}/commodities`, GlobalCommoditiesSchema, { market }),
     enabled: !!iso3,
-    placeholderData: keepPreviousData,
     ...long,
   });
 
@@ -261,7 +259,6 @@ export const useGlobalSeries = (iso3: string | undefined, params: GlobalSeriesPa
     queryKey: ["global-series", iso3, params],
     queryFn: () => apiGet(`/api/v1/global/countries/${iso3}/series`, GlobalSeriesPageSchema, params),
     enabled: !!iso3,
-    placeholderData: keepPreviousData,
     ...long,
   });
 
@@ -276,7 +273,6 @@ export const useObservations = (
   useQuery({
     queryKey: ["global-observations", id, params],
     queryFn: () => apiGet(`/api/v1/global/series/${id}/observations`, ObservationPageSchema, params),
-    placeholderData: keepPreviousData,
     ...one(id, when),
   });
 

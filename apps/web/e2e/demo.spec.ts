@@ -27,9 +27,24 @@ test.describe("Market Almanac (synthetic demo)", () => {
     await page.goto("/explorer");
     const commodity = page.locator("#f-commodity");
     await expect(commodity.locator("option")).not.toHaveCount(1);
-    await commodity.selectOption({ index: 1 });
-    await expect(page).toHaveURL(/commodity=/);
     const table = page.getByRole("region", { name: "Price series table" });
+    await expect(table.getByRole("link").first()).toBeVisible();
+    // Hold the response so a stale market cannot be opened while the new selection loads.
+    let release!: () => void;
+    const pending = new Promise<void>((resolve) => { release = resolve; });
+    await page.route("**/global/countries/*/series?*commodity=*", async (route) => {
+      await pending;
+      await route.continue();
+    });
+    const request = page.waitForRequest("**/global/countries/*/series?*commodity=*");
+    try {
+      await commodity.selectOption({ index: 1 });
+      await request;
+      await expect(page).toHaveURL(/commodity=/);
+      await expect(table).toHaveCount(0);
+    } finally {
+      release();
+    }
     await table.getByRole("link").first().click();
     await expect(page).toHaveURL(/\/market\?series=ps_[0-9a-f]{16}/);
     await expect(

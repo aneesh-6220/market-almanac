@@ -4,19 +4,25 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useMemo, useSyncExternalStore } from "react";
 
 /** Analysis state lives in the URL so every view is shareable. */
+type Patch = Record<string, string | null | undefined>;
+
+function patched(params: URLSearchParams, patch: Patch) {
+  const next = new URLSearchParams(params);
+  for (const [key, value] of Object.entries(patch)) {
+    if (value) next.set(key, value);
+    else next.delete(key);
+  }
+  return next.toString();
+}
+
 export function useUrlState() {
   const sp = useSearchParams();
   const router = useRouter();
   const path = usePathname();
   const get = useCallback((k: string) => sp.get(k) ?? "", [sp]);
   const set = useCallback(
-    (patch: Record<string, string | null | undefined>) => {
-      const next = new URLSearchParams(sp.toString());
-      for (const [k, v] of Object.entries(patch)) {
-        if (v) next.set(k, v);
-        else next.delete(k);
-      }
-      router.replace(`${path}?${next.toString()}`, { scroll: false });
+    (patch: Patch) => {
+      router.replace(`${path}?${patched(sp, patch)}`, { scroll: false });
     },
     [sp, router, path],
   );
@@ -37,7 +43,12 @@ function subscribe(notify: () => void) {
 
 export function useImmediateParams() {
   const route = useSearchParams();
-  const search = useSyncExternalStore(subscribe, () => window.location.search, () => route.toString());
+  const path = usePathname();
+  const search = useSyncExternalStore(
+    subscribe,
+    () => (window.location.pathname === path ? window.location.search : route.toString()),
+    () => route.toString(),
+  );
   return useMemo(() => new URLSearchParams(search), [search]);
 }
 
@@ -45,4 +56,15 @@ export function updateQuery(href: string, push = false) {
   if (push) window.history.pushState(null, "", href);
   else window.history.replaceState(null, "", href);
   window.dispatchEvent(new Event(changed));
+}
+
+// Client-only filters must clear the previous query's links in the same event.
+export function useFilterState() {
+  const params = useImmediateParams();
+  const path = usePathname();
+  const query = params.toString();
+  const href = query ? path + "?" + query : path;
+  const get = (key: string) => params.get(key) ?? "";
+  const set = (patch: Patch) => updateQuery(path + "?" + patched(params, patch));
+  return { get, set, href };
 }
