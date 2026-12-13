@@ -1,10 +1,17 @@
 # Market Almanac
 
-**Open-source food-price research platform with honest forecast evaluation.** Market Almanac
-collects the monthly market prices the World Food Programme publishes for every country on HDX,
-tracks their quality and coverage country by country, places them next to weather and crop data,
-and runs pre-registered, reproducible forecasting studies, with every number traceable to its
-source.
+Track reported food prices, compare local market evidence and export a reproducible investigation. The open-source tools serve analysts, economists and students. Market observations are uneven in space and time. They cannot establish the cause of a movement or household hardship.
+
+[Global market monitor](https://market-almanac-app.vercel.app/monitor) · [Niger imported rice](https://market-almanac-app.vercel.app/monitor?country=NER&commodity=64) · [Saved workspace](https://market-almanac-app.vercel.app/workspace) · [Refresh and verify](docs/REFRESH.md)
+
+## From observation to bulletin
+
+1. Choose a country or exact food definition in **Monitor**. The archive contains a latest observation per food series. Select a market name for its coverage or **History** for monthly data and seasonality. For older events use [Investigate](https://market-almanac-app.vercel.app/investigate). Latest reports are distinct from unusual peaks.
+2. **Save view** follows the address in this browser. **Workspace** keeps up to 50 local views, including comparisons and investigations. Backups contain private questions. Import merges validated JSON and keeps existing entries. Clearing site storage removes local views. There are no accounts, background alerts or device sync.
+3. Open **Investigate** to check prior prices, peer counts, context and data gaps. **Create report** selects sections, an optional peer and a local question. Print to PDF or export Markdown, JSON and CSV. The link records snapshot IDs but omits the private question. The service refuses unavailable historical pins. Keep the report JSON for the actual evidence. Reopen the saved URL on a matching installation and use the same selection and question. The export date reflects the current UTC date.
+4. **Study this commodity** carries the scope into a descriptive Workbench specification. Validate the YAML locally with `uv run market-almanac research validate path/to/study.yaml`. See [benchmark reproduction](docs/benchmark/README.md) for the separate registered comparison and local execution.
+
+The monitor can be used while the API starts. It is a public WFP archive even on a local demo installation. For synthetic investigations, start with the demo Explorer. See [the monthly release workflow](docs/REFRESH.md) for computation, validation and promotion. Useful contributions include screen-reader testing, reviewed benchmark mappings for precisely defined foods, and provider schema fixtures without credentials.
 
 ![Market page: millet in Ansongo, Mali](docs/screenshots/market-millet-ansongo.png)
 
