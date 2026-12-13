@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 export default function Page() {
   return (
-    <>
+    <div className="min-h-dvh">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="mb-2 text-xs font-semibold tracking-widest text-rain uppercase">WFP via HDX HAPI · Monthly archive</p>
@@ -28,6 +28,6 @@ export default function Page() {
       <Suspense fallback={<Loading label="Opening the monitor" />}>
         <MonitorClient />
       </Suspense>
-    </>
+    </div>
   );
 }
