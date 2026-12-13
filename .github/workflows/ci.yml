@@ -59,15 +59,24 @@ jobs:
       - name: Journeys over 3.8 million archived observations, 95 countries
         run: uv run pytest tests/integration/test_global_prices_real.py -q -p no:cacheprovider
 
-      - name: Refit retail benchmark against both pinned releases
+      - name: Verify managed market releases
+        run: |
+          uv run market-almanac context install
+          uv run python -m market_almanac.refresh verify --data .real-data
+      - name: Refit retail benchmark against its frozen v2 releases
         env:
           OPENBLAS_NUM_THREADS: "1"
           OMP_NUM_THREADS: "1"
         run: |
-          uv run market-almanac context install
-          uv run python scripts/verify_food_benchmark.py --data .real-data
-          uv run python -m market_almanac.benchmark run --data .real-data --out dist/benchmark
-          uv run python scripts/verify_food_benchmark.py --data .real-data --out dist/benchmark
+          # Reuse the price files only if both release hashes still match the benchmark.
+          inputs=.real-data
+          if ! uv run python -c 'from scripts.reproduce_food_benchmark import current_is_reference; raise SystemExit(not current_is_reference())'; then
+            uv run python -c 'from pathlib import Path; from scripts.reproduce_food_benchmark import install; p=Path("dist/reference"); p.mkdir(parents=True); install(p)'
+            inputs=dist/reference/data
+          fi
+          uv run python scripts/verify_food_benchmark.py --data "$inputs"
+          uv run python -m market_almanac.benchmark run --data "$inputs" --out dist/benchmark
+          uv run python scripts/verify_food_benchmark.py --data "$inputs" --out dist/benchmark
           uv run python scripts/food_paper.py
           git diff --exit-code -- docs/benchmark/paper.md docs/benchmark/loss.svg
 

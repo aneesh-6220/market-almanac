@@ -189,7 +189,7 @@ async def get_prices(settings: Settings, previous: Record) -> None:
     log = ingest.RunLog(root)
     disc = discovery.latest_discovery(root)
     if disc is None:
-        disc = await discovery.discover_hdx(settings)
+        disc = await discovery.discover_hdx(settings, market_directory=False)
         discovery.save_discovery(root, disc)
     codes = sorted(disc["countries"])
     if not set(previous) <= set(codes):

@@ -84,7 +84,8 @@ def test_recovery_clean_install_and_immutable_pilot(tmp_path: Path, monkeypatch:
     )
     calls = []
 
-    async def discover(_):
+    async def discover(_, *, market_directory):
+        assert not market_directory
         return dict(countries={c: {"name": c} for c in old})
 
     async def fetch(country):
@@ -116,3 +117,18 @@ def test_recovery_clean_install_and_immutable_pilot(tmp_path: Path, monkeypatch:
     (candidate / "revisions.json").write_text("{}")
     with pytest.raises(ValueError, match="mismatch"):
         job.run(base, work, "trial")
+
+
+def test_price_refresh_does_not_depend_on_market_directory(monkeypatch: pytest.MonkeyPatch, tmp_path: Path):
+    import asyncio
+
+    class Provider:
+        async def _paginate(self, path, params, use_cache):
+            assert path == "/metadata/data-availability" and not use_cache
+            assert params == {"subcategory": "food-prices-market-monitor"}
+            return [dict(location_code="NER", location_name="Niger", **params)]
+
+    monkeypatch.setattr("market_almanac.providers.build_providers", lambda s: {"hdx_hapi": Provider()})
+    record = asyncio.run(job.discovery.discover_hdx(job.local(tmp_path), market_directory=False))
+    assert record["market_rows"] is None
+    assert "markets_listed" not in record["countries"]["NER"]

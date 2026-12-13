@@ -1,0 +1,12 @@
+{
+  "prices": {
+    "url": "https://github.com/aneesh-6220/market-almanac/releases/download/global-prices-v2/market-almanac-global-prices-live-20261119T225613Z.tar.gz",
+    "sha256": "e736b0279b3a0b983e079448c9bfd0bdeedf9e28294f9dc05e2e3b9b650f7540",
+    "bytes": 29489666
+  },
+  "context": {
+    "url": "https://github.com/aneesh-6220/market-almanac/releases/download/economic-context-v2/market-almanac-economic-context-live-20261120T135040Z.tar.gz",
+    "sha256": "2cc2eac8e49f67682854026c9a6cf8f5e47b4892a978162f957475c4fd1b8820",
+    "bytes": 860620
+  }
+}

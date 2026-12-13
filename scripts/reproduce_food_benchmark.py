@@ -19,10 +19,21 @@ from market_almanac.data.public_bundle import install_bundle
 PUBLIC = Path("apps/web/public/benchmark")
 
 
+def current_is_reference():
+    from market_almanac.context import release as context
+    from market_almanac.globaldata import release as prices
+
+    archives = json.loads((HERE / "archives.json").read_text())
+    return all(
+        (module.pinned_release() or {}).get("sha256") == archives[name]["sha256"]
+        for name, module in (("prices", prices), ("context", context))
+    )
+
+
 def install(folder):
-    for family, filename in [("globaldata", "prices_release.json"), ("context", "context_release.json")]:
-        pin = json.loads((HERE.parent / family / filename).read_text())
-        path = folder / filename.replace("_release.json", ".tar.gz")
+    # A monitoring release must never change the input vintage of this published experiment.
+    for name, pin in json.loads((HERE / "archives.json").read_text()).items():
+        path = folder / f"{name}.tar.gz"
         if not path.exists():
             with urlopen(pin["url"], timeout=90) as f:
                 data = f.read(pin["bytes"] + 1)

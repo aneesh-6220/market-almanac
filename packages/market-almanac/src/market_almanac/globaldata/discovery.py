@@ -63,18 +63,31 @@ def latest_discovery(global_dir: Path) -> dict[str, Any] | None:
     return json.loads(files[-1].read_text()) if files else None
 
 
-async def discover_hdx(settings: Any) -> dict[str, Any]:
+async def discover_hdx(settings: Any, *, market_directory: bool = True) -> dict[str, Any]:
     from market_almanac.providers import build_providers
 
     hdx = build_providers(settings)["hdx_hapi"]
-    av = await hdx._paginate("/metadata/data-availability", {}, use_cache=False)  # type: ignore[attr-defined]
-    mk = await hdx._paginate("/metadata/wfp-market", {}, use_cache=False)  # type: ignore[attr-defined]
+    av = await hdx._paginate(  # type: ignore[attr-defined]
+        "/metadata/data-availability", {"subcategory": FOOD_PRICE_SUBCATEGORY}, use_cache=False
+    )
+    endpoints = ["/api/v2/metadata/data-availability"]
+    mk = []
+    if market_directory:
+        mk = await hdx._paginate("/metadata/wfp-market", {}, use_cache=False)  # type: ignore[attr-defined]
+        endpoints.append("/api/v2/metadata/wfp-market")
     rec = summarise_discovery(av, mk)
+    if not market_directory:
+        # Price refresh derives observed markets and coordinates from the actual price partitions.
+        # The optional provider directory also lists non-reporters. Never conflate absence with zero.
+        for country in rec["countries"].values():
+            for field in ("markets_listed", "markets_with_coordinates", "markets_within_chirps_band"):
+                country.pop(field)
+        rec.pop("metadata_only_locations")
     rec.update(
         provider="hdx_hapi",
         retrieved_at=datetime.now(UTC).isoformat(),
-        source_endpoints=["/api/v2/metadata/data-availability", "/api/v2/metadata/wfp-market"],
+        source_endpoints=endpoints,
         availability_rows=len(av),
-        market_rows=len(mk),
+        market_rows=len(mk) if market_directory else None,
     )
     return rec
