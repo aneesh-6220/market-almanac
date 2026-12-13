@@ -12,7 +12,16 @@ the Parquet data lake on a volume) and the Next.js web app.
 > mixed requests at 32 concurrent clients (one worker: 78 req/s, p95 0.68 s, no errors). Run the
 > CI `docker` job or `docker compose up --build` before relying on the images.
 >
-> **No public deployment exists yet.** Nothing has been deployed and no URL is live.
+> That early local verification predates the [public deployment](RELEASE_v1.4.md).
+
+For release verification, compare the full Git SHA in the benchmark page's
+`market-almanac-revision` meta tag and the health endpoint's `X-Market-Almanac-Revision`
+header against remote main. These fields require valid host metadata from
+[Vercel](https://vercel.com/docs/environment-variables/system-environment-variables)
+and [Render](https://render.com/docs/environment-variables). Missing metadata leaves
+the revision unverified. On Render Linux, `X-Worker-Peak-MiB` is the responding
+process's peak resident memory rounded up. Other workers and container overhead are
+outside that measurement. Check readiness separately after startup.
 
 ## Docker Compose (single host)
 

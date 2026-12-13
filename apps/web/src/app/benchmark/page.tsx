@@ -10,7 +10,9 @@ import data from "../../../public/benchmark/summary.json";
 import { Prospective, Screening } from "./monitoring";
 import { Groups, ResultsTable } from "./tables";
 
+const revision = process.env.VERCEL_GIT_COMMIT_SHA;
 export const metadata: Metadata = {
+  other: revision && /^[0-9a-f]{40}$/.test(revision) ? { "market-almanac-revision": revision } : {},
   title: "Food price benchmark",
   description: "Compare one-month retail food price forecasts on shared observations, inspect exclusions and download replication files.",
 };

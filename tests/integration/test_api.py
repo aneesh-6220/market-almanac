@@ -16,6 +16,20 @@ def client(seeded_env):  # type: ignore[no-untyped-def]
     return TestClient(create_app())
 
 
+def test_health_deployment_evidence(client, monkeypatch):
+    import sys
+
+    monkeypatch.setenv("RENDER_GIT_COMMIT", "a" * 40)
+    healthy = client.get("/health")
+    assert healthy.headers["X-Market-Almanac-Revision"] == "a" * 40
+    if sys.platform == "linux":
+        assert int(healthy.headers["X-Worker-Peak-MiB"]) > 0
+    monkeypatch.setenv("RENDER_GIT_COMMIT", "invalid")
+    fallback = client.get("/health")
+    assert "X-Market-Almanac-Revision" not in fallback.headers
+    assert healthy.json() == fallback.json()
+
+
 def test_health_and_status(client):
     assert client.get("/health").json()["status"] == "ok"
     s = client.get("/api/v1/status").json()

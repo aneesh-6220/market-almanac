@@ -19,7 +19,7 @@ uv sync --frozen --python 3.12
 export DATABASE_URL=sqlite:///./dist/reproduction.db
 uv run --frozen python scripts/reproduce_food_benchmark.py
 uv run --frozen python scripts/food_paper.py
-uv run --frozen pytest tests/test_food_benchmark.py tests/test_prospective.py tests/test_benchmark_anomaly.py
+MARKET_ALMANAC_REAL_DATA_DIR=dist/rebuild/data uv run --frozen pytest tests/test_food_benchmark.py tests/test_prospective.py tests/test_benchmark_anomaly.py
 ```
 
 The master script retrieves at most 29,489,666 and 860,620 archive bytes plus a one-byte
@@ -30,7 +30,7 @@ place the exact releases in dist/rebuild/prices.tar.gz and context.tar.gz first.
 older snapshots elsewhere are ignored. Use a fresh --folder if a previous bundle conflicts.
 The reference run on Apple Silicon with cached archives took about 18 s and peak child RSS
 was 304,087,040 bytes. This work belongs offline. Production serves precomputed static files.
-Public performance endpoints and startup logic in FastAPI are unchanged.
+The FastAPI health check adds revision and worker peak memory headers on Render. Startup and query logic are unchanged.
 
 * [WFP via HDX HAPI, global-prices-v2](https://github.com/aneesh-6220/market-almanac/releases/tag/global-prices-v2), CC BY-IGO. Adaptation without endorsement. SHA-256 `e736b0279b3a0b983e079448c9bfd0bdeedf9e28294f9dc05e2e3b9b650f7540`.
 * [IMF and World Bank, economic-context-v2](https://github.com/aneesh-6220/market-almanac/releases/tag/economic-context-v2), SHA-256 `2cc2eac8e49f67682854026c9a6cf8f5e47b4892a978162f957475c4fd1b8820`. See [existing operator attestation](../RELEASE_v1.4.md), [source restrictions](../DATA_SOURCES.md) and [notices](../../apps/web/public/benchmark/NOTICE.txt). These inputs retain provider-specific conditions and third-party notices. Code is MIT. The data are provider-derived archives, not pristine survey returns.
