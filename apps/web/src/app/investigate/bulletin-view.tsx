@@ -1,5 +1,7 @@
 "use client";
 
+import { StudioLink } from "@/components/studio-link";
+
 import Link from "next/link";
 import { useState } from "react";
 
@@ -118,6 +120,7 @@ export function BulletinView({ d }: { d: Investigation }) {
         </div>
         <p className="text-xs text-ink-2">JSON includes source data for hidden sections. Withheld directional evidence is omitted. Print, Markdown and JSON include your question.</p>
         <div className="flex flex-wrap items-center gap-2">
+          <StudioLink country={d.subject.country_iso3} food={d.subject.commodity_name} id={d.config.series_id} type={d.subject.price_type} window={d.config.window} />
           <SaveView title={`Bulletin · ${b.title}`} question={question} href={b.link.slice(window.location.origin.length)} />
           <CopyButton icon="share" label="Copy report link" text={() => b.link} />
         </div>

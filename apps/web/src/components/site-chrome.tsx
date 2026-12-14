@@ -22,6 +22,7 @@ const NAV = [
   { href: "/benchmark", label: "Benchmark" },
   { href: "/studies", label: "Studies" },
   { href: "/workbench", label: "Workbench" },
+  { href: "/workbench/studio", label: "Research Studio" },
   { href: "/lab", label: "Research Lab" },
   { href: "/data", label: "Data" },
   { href: "/methodology", label: "Methodology" },
@@ -150,7 +151,7 @@ export function SiteHeader() {
 export function ModeBand() {
   // Published benchmark files are static and independent of the API's demo/live switch.
   const path = usePathname();
-  if (path === "/monitor" || path === "/workspace" || path === "/benchmark" || path === "/workbench/benchmark") return null;
+  if (path === "/monitor" || path === "/workspace" || path === "/benchmark" || path === "/workbench/studio" || path === "/workbench/benchmark") return null;
   return <ApiBand />;
 }
 

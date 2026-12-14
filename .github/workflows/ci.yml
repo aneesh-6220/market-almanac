@@ -75,6 +75,7 @@ jobs:
             inputs=dist/reference/data
           fi
           uv run python scripts/verify_food_benchmark.py --data "$inputs"
+          uv run python scripts/verify_studio.py --data "$inputs" --out .real-data/studio-verification.json
           uv run python -m market_almanac.benchmark run --data "$inputs" --out dist/benchmark
           uv run python scripts/verify_food_benchmark.py --data "$inputs" --out dist/benchmark
           uv run python scripts/food_paper.py

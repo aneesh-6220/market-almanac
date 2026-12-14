@@ -1,5 +1,7 @@
 "use client";
 
+import { StudioLink } from "@/components/studio-link";
+
 import { useQueryClient } from "@tanstack/react-query";
 import { ArrowLeft, Download, FileText, Printer } from "lucide-react";
 import Link from "next/link";
@@ -154,6 +156,7 @@ function Document({
             href={permalink("", d) + "&report=" + defaultSections}>
             <FileText size={16} aria-hidden /> Create report
           </Link>
+          <StudioLink country={s.country_iso3} food={s.commodity_name} id={d.config.series_id} type={s.price_type} window={d.config.window} />
           <SaveView title={title(d)} href={permalink("", d)} />
           <Link className="underline" href={`/monitor?country=${s.country_iso3}`}>{s.country_name} overview</Link>
           {s.commodity_code && <Link className="underline" href={`/monitor?commodity=${encodeURIComponent(s.commodity_code)}`}>Across countries</Link>}

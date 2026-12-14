@@ -18,7 +18,8 @@ export default function Page() {
         title="Research workbench"
         lede="Choose a question and population. Validate the design, then download the YAML and use the commands below to preview eligible groups and run the study locally. The public server only validates your specification."
       >
-        <ButtonLink href="/workbench/benchmark">Design a benchmark run</ButtonLink>
+        <ButtonLink href="/workbench/studio">Research Studio</ButtonLink>
+        <ButtonLink variant="quiet" href="/workbench/benchmark">Design a benchmark run</ButtonLink>
       </PageHeader>
       <Suspense fallback={<p>Loading the study design…</p>}>
         <WorkbenchClient />

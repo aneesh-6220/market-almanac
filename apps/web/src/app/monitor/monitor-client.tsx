@@ -1,5 +1,8 @@
 "use client";
 
+import { StudioLink } from "@/components/studio-link";
+
+
 import { Dispersion } from "./dispersion";
 import { ArrowUpRight, Search } from "lucide-react";
 import Link from "next/link";
@@ -17,6 +20,7 @@ const button =
   "inline-flex min-h-10 items-center gap-2 rounded border border-line bg-surface px-3 text-sm font-medium hover:bg-surface-2";
 const size = 20;
 const studies = [
+  ["Research Studio · price transmission and dispersion", "/workbench/studio"],
   ["Retail benchmark · imported rice, maize and CPI", "/benchmark"],
   ["Niger rice · prospective forecasts", "/benchmark#prospective"],
   ["Sahel production weather · millet and sorghum", "/lab"],
@@ -417,6 +421,7 @@ function Summary({ rows, data, values }: { rows: Row[]; data: Monitor; values: R
             >
               Historical episodes
             </Link>
+            {country && commodity && <StudioLink country={country} food={data.foods[commodity]} />}
             <Link className={link} href="/benchmark">
               Retail benchmark · 13 countries
             </Link>
@@ -515,6 +520,7 @@ function Entry({ r, data }: { r: Row; data: Monitor }) {
               Retrieved {country.retrieved}. Provider publication {r.published || "unknown"}.{" "}
               {r.eligible ? "Catalog eligible" : "Catalog ineligible"}.
             </p>
+            <StudioLink country={r.country} food={r.food} id={r.series} type={r.type} />
             <SaveView
               title={r.food + " · " + r.place + " · " + r.country + " · " + r.type + " " + r.unit}
               href={url({ series: r.series })}

@@ -1,0 +1,287 @@
+{
+  "spec": {
+    "spec_version": "ma-research-spec/1",
+    "id": "west-africa-rice",
+    "title": "Imported rice and Thai export quotations",
+    "question": "How do changes in imported retail rice prices align with current and earlier Thai export price changes?",
+    "hypothesis": "Associations may vary by lag, country and time window.",
+    "estimand": "Sum of contemporaneous and three lagged slopes for the monthly median market log change in each country.",
+    "study_type": "associational",
+    "population": {
+      "countries": [
+        "BEN",
+        "BFA",
+        "MLI",
+        "NER"
+      ],
+      "price_types": [
+        "Retail"
+      ],
+      "min_observations": 90,
+      "min_coverage": 0.8,
+      "require_coordinates": false
+    },
+    "dataset": {
+      "version": 1,
+      "release": "ac992af3b73508e1",
+      "commodity": "Rice (imported)",
+      "start": "2017-01",
+      "end": "2026-09",
+      "series": [],
+      "unit": "KG",
+      "currency": "XOF",
+      "flag": "actual",
+      "balanced": false,
+      "indicators": [
+        "world",
+        "cpi",
+        "fx"
+      ],
+      "exposure": "world",
+      "lags": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cutoff": "",
+      "delay": 2
+    }
+  },
+  "spec_hash": "2ab8ee9d4d0219cff91aaa1cc506ee4c6a1466e6db875fbbc11c5a96a8c43ca1",
+  "summary": {
+    "rows": 13104,
+    "series": 112,
+    "observed": 12240,
+    "candidates": 289,
+    "missing": {
+      "month": 0,
+      "price": 864,
+      "dlog": 1416,
+      "log_price": 864,
+      "pct": 1416,
+      "yoy": 2684,
+      "index100": 864,
+      "ma3": 1886,
+      "sd12": 5293,
+      "world": 0,
+      "dlog_world": 112,
+      "cpi": 0,
+      "dlog_cpi": 112,
+      "fx": 0,
+      "dlog_fx": 112,
+      "lag_0": 112,
+      "lag_1": 224,
+      "lag_2": 336,
+      "lag_3": 448,
+      "code": 0,
+      "commodity": 0,
+      "currency": 0,
+      "flag": 0,
+      "id": 0,
+      "lat": 0,
+      "lon": 0,
+      "market": 0,
+      "type": 0,
+      "unit": 0,
+      "country": 0,
+      "reason": 0,
+      "relative": 1416
+    },
+    "pairs": 2344
+  },
+  "models": [
+    {
+      "group": "BFA · KG · XOF · Retail · actual",
+      "n": 113,
+      "coefficients": {
+        "intercept": 0.0009260725880674738,
+        "lag_0": 0.004439158105491503,
+        "lag_1": -0.011357815169831845,
+        "lag_2": 0.015452111082411653,
+        "lag_3": 0.009662524461394914
+      },
+      "cumulative": 0.018195978479466225,
+      "diagnostics": {
+        "condition": 1.3919840691308007,
+        "max_vif": 1.0773776417332015,
+        "rank": 5,
+        "rmse": 0.007136220764019064,
+        "residual_ar1": -0.19272099915847452,
+        "adjacent_pairs": 112,
+        "half_rmse": [
+          0.001439102669663285,
+          0.010032580984187646
+        ],
+        "max_cook": 0.5179187530568002,
+        "influential_month": "2025-01",
+        "max_leverage": 0.15351762171166253,
+        "first": "2017-05",
+        "last": "2026-09"
+      },
+      "sensitivity": {
+        "first_half": {
+          "withheld": "Insufficient variation or absorbed predictor"
+        },
+        "second_half": {
+          "n": 57,
+          "cumulative": 0.030494350966866025
+        },
+        "drop_influential": {
+          "n": 112,
+          "cumulative": -0.008298908071496705
+        },
+        "shortest_lag_only": {
+          "n": 113,
+          "cumulative": 0.00024028236679086746
+        },
+        "ten_markets": {
+          "n": 109,
+          "cumulative": 0.009501941280527332
+        },
+        "mean_outcome": {
+          "n": 113,
+          "cumulative": 0.04331702393367883
+        },
+        "matched_unadjusted": {
+          "n": 113,
+          "cumulative": 0.018195978479466225
+        },
+        "with_dlog_cpi_dlog_fx": {
+          "n": 113,
+          "cumulative": 0.02010348968252542
+        }
+      }
+    },
+    {
+      "group": "MLI · KG · XOF · Retail · actual",
+      "n": 110,
+      "coefficients": {
+        "intercept": 0.003412582786111677,
+        "lag_0": 0.06664024128858764,
+        "lag_1": 0.010305167862975409,
+        "lag_2": -0.0256889688228658,
+        "lag_3": 0.0029990872350040944
+      },
+      "cumulative": 0.05425552756370135,
+      "diagnostics": {
+        "condition": 1.3757135909612275,
+        "max_vif": 1.080496157012537,
+        "rank": 5,
+        "rmse": 0.01778480316028352,
+        "residual_ar1": -0.2908296722872584,
+        "adjacent_pairs": 107,
+        "half_rmse": [
+          0.012215586775870754,
+          0.02198585651325035
+        ],
+        "max_cook": 0.19364485943228196,
+        "influential_month": "2023-01",
+        "max_leverage": 0.15496794826934193,
+        "first": "2017-05",
+        "last": "2026-09"
+      },
+      "sensitivity": {
+        "first_half": {
+          "n": 55,
+          "cumulative": 0.021434991430080583
+        },
+        "second_half": {
+          "n": 55,
+          "cumulative": 0.07694635817956359
+        },
+        "drop_influential": {
+          "n": 109,
+          "cumulative": 0.015883482411528174
+        },
+        "shortest_lag_only": {
+          "n": 110,
+          "cumulative": 0.07177549094205338
+        },
+        "ten_markets": {
+          "n": 104,
+          "cumulative": -0.0008873466210274682
+        },
+        "mean_outcome": {
+          "n": 110,
+          "cumulative": 0.09043029734716213
+        },
+        "matched_unadjusted": {
+          "n": 110,
+          "cumulative": 0.05425552756370135
+        },
+        "with_dlog_cpi_dlog_fx": {
+          "n": 110,
+          "cumulative": 0.05216047677398107
+        }
+      }
+    },
+    {
+      "group": "NER · KG · XOF · Retail · actual",
+      "n": 113,
+      "coefficients": {
+        "intercept": 0.0008527221547806376,
+        "lag_0": 0.08053607719975958,
+        "lag_1": 0.054701939356483986,
+        "lag_2": 0.06299645534392757,
+        "lag_3": 0.045956896787562915
+      },
+      "cumulative": 0.24419136868773406,
+      "diagnostics": {
+        "condition": 1.3919840691308007,
+        "max_vif": 1.0773776417332015,
+        "rank": 5,
+        "rmse": 0.019289020718416577,
+        "residual_ar1": 0.15571253497664775,
+        "adjacent_pairs": 112,
+        "half_rmse": [
+          0.006398478716315873,
+          0.026629026854366675
+        ],
+        "max_cook": 1.3164095366433772,
+        "influential_month": "2023-08",
+        "max_leverage": 0.15351762171166253,
+        "first": "2017-05",
+        "last": "2026-09"
+      },
+      "sensitivity": {
+        "first_half": {
+          "n": 56,
+          "cumulative": 0.0008004806450744852
+        },
+        "second_half": {
+          "n": 57,
+          "cumulative": 0.4367150980912215
+        },
+        "drop_influential": {
+          "n": 112,
+          "cumulative": 0.11865008324774029
+        },
+        "shortest_lag_only": {
+          "n": 113,
+          "cumulative": 0.07544790979461244
+        },
+        "ten_markets": {
+          "n": 113,
+          "cumulative": 0.24419136868773406
+        },
+        "mean_outcome": {
+          "n": 113,
+          "cumulative": 0.3275486997227514
+        },
+        "matched_unadjusted": {
+          "n": 113,
+          "cumulative": 0.24419136868773406
+        },
+        "with_dlog_cpi_dlog_fx": {
+          "n": 113,
+          "cumulative": 0.19222788381001163
+        }
+      }
+    }
+  ],
+  "withheld": [
+    "BEN · KG · XOF · Retail · actual · Insufficient complete months (need 36 and six per parameter)"
+  ],
+  "status": "exploratory · inference withheld"
+}
