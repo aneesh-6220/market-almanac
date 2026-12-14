@@ -66,7 +66,9 @@ async def validate(request: Request) -> dict[str, Any]:
         "study_type": spec.study_type,
         "evidence_class": spec.evidence_class,
         "countries": spec.population.countries,
-        "run_locally": [
+        "run_locally": [f"uv run python -m market_almanac.studio {spec.id}.json --out result"]
+        if spec.dataset
+        else [
             f"uv run market-almanac research preview {spec.id}.yaml",
             *(
                 [f"uv run market-almanac research freeze {spec.id}.yaml"]

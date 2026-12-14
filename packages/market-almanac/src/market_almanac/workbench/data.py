@@ -133,6 +133,8 @@ def select_groups(elig: pd.DataFrame, spec: ResearchSpec) -> pd.DataFrame:
 
 def preview(settings: Any, spec: ResearchSpec) -> dict[str, Any]:
     """What a specification would analyse: counts only, so it can be inspected before freezing."""
+    if spec.dataset is not None:
+        raise ValueError("Run this dataset with python -m market_almanac.studio spec.json --out result")
     pop = load_prices(settings, [c for c in spec.population.countries if c not in spec.population.exclude_countries])
     elig = eligibility_table(pop.prices, spec) if len(pop.prices) else pd.DataFrame()
     groups = select_groups(elig, spec)

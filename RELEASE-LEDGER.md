@@ -31,3 +31,9 @@ Different evidence and start points preclude general speedup claims. Monitoring 
 ### Independent pilot script
 
 Give an analyst, a student and a researcher the public home URL and one task each. Ask them to find a recent Niger staple movement, distinguish breadth from rarity and explain the peer denominator. Have them compare imported rice with CPI and an international quotation, then reproduce a sourced bulletin on a second device. Ask them to save a market and return after the next approved data release to identify corrections. Ask a researcher to download a benchmark task and reproduce it offline. Record time, clicks, unassisted completion, date or unit errors and missing evidence. Check the stored snapshot, report and denominators against the source before revealing the expected answer. Record no private notes or identifying details without consent.
+
+## Research Studio · 14 December 2026
+
+- M0 verified clean local, remote and both deployed SHAs at ecd8dc1ebf6f1fef4db0da30deb47bf2867afe7c. All 95 price IDs and 3,801,021 observations matched v2. Context 20261120T134942_14798b. Render ready after warm-up, 339 MiB high water. No development database traffic to Neon.
+- M1–3 engine on codex/research-studio. Workbench dataset v1, static edition ac992af3b73508e1, index SHA-256 84dcf683bbca270429b01b5af4ac53cb8049470d525a20d9f3d456bf4099f098 rebuilt byte for byte from installed public archives. Exploratory four-country spec at docs/research/specs/transmission.json. First test reproduced 13,104 slots and 112 series, three regressions and one withholding. No validated empirical inference. Eight focused Studio and verification tests passed. Refresh staged separately in dist/studio-20261214 from the original main revision. No promotion with incomplete HDX results.
+- Next generate the public study on committed code, check independently on v2, verify UI and integration, then CI and host checks. AI-assisted, no human validation.

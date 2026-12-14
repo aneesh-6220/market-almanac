@@ -30,6 +30,8 @@ from typing import Any, Literal
 import yaml
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
+from market_almanac.studio.schema import Dataset
+
 SPEC_VERSION = "ma-research-spec/1"
 FAMILIES = ("A", "B", "C", "D")
 FAMILY_MEANING = {
@@ -225,6 +227,7 @@ class ResearchSpec(BaseModel):
     study_type: Literal["descriptive", "associational", "predictive", "causal"]
     evidence_class: Literal["exploratory", "confirmatory"] = "exploratory"
     population: Population
+    dataset: Dataset | None = Field(default=None, exclude_if=lambda v: v is None)
     timing: Timing = Timing()
     predictive: Predictive | None = None
     associational: Associational | None = None
@@ -278,7 +281,24 @@ def coherence_problems(s: ResearchSpec) -> list[str]:
         )
         return p
     blocks = {"predictive": s.predictive, "associational": s.associational, "descriptive": s.descriptive}
-    if blocks[s.study_type] is None:
+    if s.dataset is not None:
+        p.extend(s.dataset.problems(s.study_type))
+        if s.evidence_class != "exploratory" or any(blocks.values()) or s.robustness or s.negative_controls:
+            p.append("Studio datasets use their own exploratory method, never combine Workbench estimators")
+        unsupported = s.population.model_fields_set - {
+            "countries",
+            "price_types",
+            "min_coverage",
+            "min_observations",
+            "require_coordinates",
+        }
+        if unsupported and any(getattr(s.population, k) != Population.model_fields[k].default for k in unsupported):
+            p.append("Unsupported population filter in Studio. Select explicit series instead.")
+        if len(s.population.price_types) != 1 or s.population.price_types[0] not in ("Retail", "Wholesale"):
+            p.append("Choose exactly one of Retail or Wholesale")
+        if any(getattr(s, k) != ResearchSpec.model_fields[k].default for k in ("timing", "inference", "compute")):
+            p.append("Studio uses dataset delay and bounded computation. Inference withheld.")
+    elif blocks[s.study_type] is None:
         p.append(f"study_type '{s.study_type}' needs a '{s.study_type}' block")
     for name, blk in blocks.items():
         if name != s.study_type and blk is not None:

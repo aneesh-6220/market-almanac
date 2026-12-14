@@ -1,0 +1,20 @@
+{
+  "spec_version": "ma-research-spec/1",
+  "id": "west-africa-rice",
+  "title": "Imported rice and Thai export quotations",
+  "question": "How do changes in imported retail rice prices align with current and earlier Thai export price changes?",
+  "hypothesis": "Associations may vary by lag, country and time window.",
+  "estimand": "Sum of contemporaneous and three lagged slopes for the monthly median market log change in each country.",
+  "study_type": "associational",
+  "population": {
+    "countries": ["NER","MLI","BFA","BEN"], "price_types": ["Retail"],
+    "min_coverage": 0.8, "min_observations": 90, "require_coordinates": false
+  },
+  "dataset": {
+    "version": 1, "release": "ac992af3b73508e1", "commodity": "Rice (imported)",
+    "start": "2017-01", "end": "2026-09", "series": [],
+    "unit": "KG", "currency": "XOF", "flag": "actual", "balanced": false,
+    "indicators": ["world","cpi","fx"], "exposure": "world", "lags": [0,1,2,3],
+    "cutoff": "", "delay": 2
+  }
+}
