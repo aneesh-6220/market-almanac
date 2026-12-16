@@ -4,6 +4,10 @@ Track reported food prices, compare local market evidence and export a reproduci
 
 [Global market monitor](https://market-almanac-app.vercel.app/monitor) · [Niger imported rice](https://market-almanac-app.vercel.app/monitor?country=NER&commodity=64) · [Saved workspace](https://market-almanac-app.vercel.app/workspace) · [Refresh and verify](docs/REFRESH.md)
 
+## Research Studio
+
+[Build a research dataset](https://market-almanac-app.vercel.app/workbench/studio) from 3,437 imported rice and maize series in 42 countries. Inspect selection, missing months and spatial dispersion, export CSV, and run the pinned design locally for Parquet, distributed lags and a reproducible package. [Methods and SDK](docs/STUDIO.md) · [Four-country study](apps/web/public/studio/study.md) · [Verification and revisions](docs/studio-audit.md) · [Forecast extensions](docs/benchmark/extensions.md)
+
 ## From observation to bulletin
 
 1. Choose a country or exact food definition in **Monitor**. The archive contains a latest observation per food series. Select a market name for its coverage or **History** for monthly data and seasonality. For older events use [Investigate](https://market-almanac-app.vercel.app/investigate). Latest reports are distinct from unusual peaks.

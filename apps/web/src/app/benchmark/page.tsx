@@ -199,6 +199,7 @@ export default function Page() {
     <>
       <PageHeader title="Food price benchmark"
         lede="Does headline inflation improve one-month retail price forecasts beyond price history or simply carrying the last price forward?">
+        <ButtonLink variant="quiet" href="/workbench/studio">Research Studio</ButtonLink>
         <ButtonLink href="/workbench/benchmark">Design a benchmark run</ButtonLink>
       </PageHeader>
       <div className="mb-6 flex flex-wrap justify-between gap-3 text-sm">

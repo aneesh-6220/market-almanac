@@ -2,7 +2,7 @@ import { z } from "zod";
 
 const paths = new Set([
   "/monitor", "/explorer", "/market", "/investigate", "/compare", "/atlas", "/studies",
-  "/benchmark", "/workbench", "/workbench/benchmark", "/forecasts", "/forecastability", "/lab",
+  "/benchmark", "/workbench", "/workbench/benchmark", "/workbench/studio", "/forecasts", "/forecastability", "/lab",
   "/methodology", "/data",
 ]);
 

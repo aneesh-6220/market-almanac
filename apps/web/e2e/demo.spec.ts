@@ -392,3 +392,21 @@ test("the monitor rejects a damaged release and retries without substituting dat
   await page.getByRole("button", { name: "Retry" }).click();
   await expect(page.locator("#prices li").first()).toBeVisible();
 });
+
+test("Studio runs on pinned data and refuses an earlier information set", async ({page})=>{
+  const api: string[] = [];
+  page.on("request", request => {
+    if(request.url().includes("/api/v1/")) api.push(request.url());
+  });
+  await page.goto("/workbench/studio");
+  await expect(page.getByRole("button",{name:"Download panel CSV"})).toBeVisible();
+  await page.getByRole("link",{name:"Imported rice transmission"}).click();
+  await expect(page.getByText("13,104",{exact:true})).toBeVisible();
+  await page.getByRole("button",{name:"View transmission results"}).click();
+  await expect(page.getByText(/cumulative coefficient 0.2442/)).toBeVisible();
+  await page.getByRole("link",{name:"Cutoff-aware features"}).click();
+  await page.getByLabel("Cutoff · month end").fill("2020-01");
+  await expect(page.getByText(/Earlier cutoffs/)).toBeVisible();
+  await expect(page.getByRole("button",{name:"Download panel CSV"})).toHaveCount(0);
+  expect(api).toEqual([]);
+});

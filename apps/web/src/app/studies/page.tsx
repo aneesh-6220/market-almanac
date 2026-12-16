@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 
-import { Loading, PageHeader } from "@/components/ui";
+import { ButtonLink, Loading, PageHeader } from "@/components/ui";
 
 import { StudiesClient } from "./studies-client";
 
@@ -17,7 +17,9 @@ export default function Page() {
       <PageHeader
         title="Study library"
         lede="Published studies with their specifications, provenance and results. Confirmatory studies were frozen before estimation; exploratory and descriptive studies are labelled as such."
-      />
+      >
+        <ButtonLink href="/workbench/studio#evidence">Exploratory transmission study</ButtonLink>
+      </PageHeader>
       <Suspense fallback={<Loading label="Loading studies" />}>
         <StudiesClient />
       </Suspense>

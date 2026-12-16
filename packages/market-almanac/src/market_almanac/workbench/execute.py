@@ -248,6 +248,8 @@ def _run_group(args: tuple[dict[str, Any], dict[str, pd.DataFrame], str, str, st
 def execute(
     settings: Any, spec: ResearchSpec, *, workers: int = 4, variants: list[str] | None = None
 ) -> dict[str, Any]:
+    if spec.dataset is not None:
+        raise ValueError("Run this dataset with python -m market_almanac.studio spec.json --out result")
     if spec.study_type != "predictive":
         from market_almanac.workbench.other_modes import execute_other
 

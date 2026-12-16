@@ -197,6 +197,7 @@ export function WorkspaceClient() {
       <div>
         <div className="mb-3 flex flex-wrap items-center gap-3">
           <span className="mr-auto font-medium">{workspace.views.length} saved · This browser only</span>
+          <ButtonLink variant="quiet" href="/workbench/studio">Research Studio</ButtonLink>
           <button className={button} onClick={() => input.current?.click()}><Upload size={16} aria-hidden /> Import workspace</button>
           <input ref={input} hidden type="file" accept=".json,application/json" aria-label="Workspace JSON" onChange={(event) => {
             const file = event.target.files?.[0];

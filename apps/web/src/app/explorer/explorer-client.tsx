@@ -1,5 +1,7 @@
 "use client";
 
+import { StudioLink } from "@/components/studio-link";
+
 import { SaveView } from "@/components/save-view";
 
 import { GitCompareArrows, Search } from "lucide-react";
@@ -175,6 +177,7 @@ export function ExplorerClient() {
       {cov && (
         <div className="mb-5 space-y-2 text-sm text-ink-2" data-testid="country-summary">
           <div className="flex flex-wrap items-center gap-4">
+            <StudioLink country={country} food={chosen?.commodity_name} />
             <SaveView href={href} title={`Explorer · ${cov.name} · ${chosen?.commodity_name||"all commodities"}`} />
             {country!=="XDM"&&<Link className="text-rain underline" href={`/monitor?country=${country}&commodity=${commodity}&market=${market}`}>Monitor these markets</Link>}
           </div>
